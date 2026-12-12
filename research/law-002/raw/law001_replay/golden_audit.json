@@ -1,0 +1,123 @@
+{
+ "schema": "rlt-law-001b/golden_audit/v1",
+ "total_expected": 371,
+ "lean_vectors": 371,
+ "passed": 371,
+ "mismatches": [],
+ "extra_ids": [],
+ "provenance_counts": {
+  "literal": 109,
+  "py_function": 244,
+  "inline_expr": 18
+ },
+ "provenance_by_family": {
+  "age": {
+   "py_function": 26
+  },
+  "alg": {
+   "inline_expr": 1,
+   "literal": 3
+  },
+  "aym": {
+   "literal": 2
+  },
+  "fsek": {
+   "literal": 3
+  },
+  "hi": {
+   "literal": 2
+  },
+  "hmk": {
+   "literal": 3
+  },
+  "hmkb": {
+   "py_function": 30
+  },
+  "hr": {
+   "literal": 24
+  },
+  "ihbar": {
+   "py_function": 48
+  },
+  "isk": {
+   "py_function": 7,
+   "inline_expr": 2,
+   "literal": 1
+  },
+  "izin": {
+   "py_function": 36
+  },
+  "kdv": {
+   "inline_expr": 4
+  },
+  "m90": {
+   "literal": 7
+  },
+  "m90grid": {
+   "py_function": 16
+  },
+  "miras": {
+   "py_function": 20
+  },
+  "ot": {
+   "literal": 12
+  },
+  "rep": {
+   "literal": 3,
+   "py_function": 45
+  },
+  "tb": {
+   "literal": 12
+  },
+  "tbk": {
+   "py_function": 16,
+   "literal": 3,
+   "inline_expr": 1
+  },
+  "tck7": {
+   "literal": 4
+  },
+  "tkhk": {
+   "literal": 3
+  },
+  "tmk": {
+   "inline_expr": 5,
+   "literal": 1
+  },
+  "ttk": {
+   "literal": 4,
+   "inline_expr": 3
+  },
+  "vuk": {
+   "inline_expr": 2
+  },
+  "yg": {
+   "literal": 22
+  }
+ },
+ "docstring_claims": [
+  "84"
+ ],
+ "shared_assumptions": [
+  {
+   "family": "age_00..age_25",
+   "evidence": "TrLaw/Eval.lean ageVectors computes `if age < 12 … (36*1)/2 … (afterAge*5)/6` inline; it references no TrLaw definition (library call found: True). verify_golden.py repeats the same formula. The 26 vectors therefore compare two transcriptions of one formula and exercise no proved definition."
+  },
+  {
+   "family": "hmkb_00..hmkb_29",
+   "evidence": "verify_golden.py py_hmk copies the model's fixed day-of-year holiday set (1,113,121,139,196,242,302) and the `d % 7 in (0,6)` weekend rule, so it shares the calendar assumption shown wrong for 11 of 13 years by the independent calendar oracle."
+  },
+  {
+   "family": "miras_00..miras_19",
+   "evidence": "verify_golden.py hard-codes the reserved-share fractions (5/8,5/8,9/16,3/4), the same constants as TMK4721Miras.sakliPayOrani; agreement does not test their derivation (the independent oracle re-derives them from TMK m.499/m.506 and agrees)."
+  },
+  {
+   "family": "m90grid_00..m90grid_15",
+   "evidence": "Python re-encodes the decision table of m90OkumaDegerlendir as nested ifs; it is a transcription of the Lean case split, not an independent legal source."
+  },
+  {
+   "family": "literal families (ot, m90, tb, hr, yg, …)",
+   "evidence": "expected value is a literal string chosen by the authors; parity shows the Lean evaluator reproduces those literals, i.e. a regression snapshot, not a differential test."
+  }
+ ]
+}

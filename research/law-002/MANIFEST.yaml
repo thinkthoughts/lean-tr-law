@@ -1,0 +1,111 @@
+schema: rlt-law-002/manifest/v1
+task: RLT-LAW-002 — upstream evolution and independent verification
+repository: https://github.com/thinkthoughts/lean-tr-law
+upstream: https://github.com/pCwOrM/lean-tr-law
+branch: rlt-law-002
+contribution_branch: rlt-law-002-axiom-gate    # one commit on the registered source; no upstream PR opened
+registered_source_commit: 5b76ad730745121fca4562f63d661b8e0169c7e9   # starting HEAD of rlt-law-002 == upstream main at registration
+registered_source_date: "2026-12-12T17:32:07+03:00"
+package_version: {lakefile.toml: 0.3.3, CITATION.cff: 0.4.1}
+toolchain: leanprover/lean4:v4.21.0   # 6741444a63eec253a7eae7a83f1beb3de015023d, not upgraded
+lake_dependencies: []
+python: 3.10.12                       # pytest 8.3.4 for the contribution tests only
+date: 2026-12-12
+replay: "PYTHON=python3.10 research/law-002/replay.sh --check [WORK_DIR]"
+upstream_files_modified: none        # verified by audit/preservation.py against the registered commit
+
+prior_research:
+  task: RLT-LAW-001B
+  source_commit: f4612836a857dbeb182e958987fbe898bc8335a9
+  research_commit: fe056b62d6c1f99886f844a6fc78d25df3aa963e
+  branch: rlt-law-001                  # not modified
+  reuse: >-
+    audit/Inventory.lean, inventory.py, axiom_gate.py, gen_all_axioms.py and tests/test_axiom_gate.py are
+    byte-identical copies; kernel/run_kernel_checks.sh, controls/run_controls.py and audit/preservation.py
+    are path-adapted copies; the differential oracle and anchor audit are executed from git objects at
+    fe056b62 (raw/law001_replay/)
+
+post_registration_upstream:
+  commit: 8e1c4e2361b85a8fb7eba60155f03964e198734a
+  note: recorded drift only (TreatyAudit page-chrome stripping); not assessed; contribution patch applies cleanly
+
+external_inputs:
+  treaty_pdfs: {source: data/treaty_corpus_audit.json URLs, count: 6, verification: SHA-256 and byte size, committed: false}
+  resmi_gazete_jsonl: {dataset: morfagen/ResmiGazete_Jsonl, revision: 03b69066e0bb0d651a336ed24620bdbe43ed866d, years: [2022, 2023, 2024, 2025, 2026], committed: false, sha256: corpus/rg_rederive.json}
+
+external_tools:            # see kernel/tools.lock for binary digests (identical to RLT-LAW-001B)
+  lean4checker: {url: https://github.com/leanprover/lean4checker, tag: v4.21.0, commit: ad292fe49208e0cbacf3c75533fdf81f42754f3f}
+  lean4export:  {url: https://github.com/leanprover/lean4export, tag: v4.21.0, commit: c77b4f275cb7e7f43bf015f90ff56d721ac3ddd5, format: NDJSON 3.1.0}
+  nanoda_lib:   {url: https://github.com/ammkrn/nanoda_lib, commit: 7aa17cf6d5aca6a298db935f5a317076db2d1e25, note: still master HEAD on 2026-12-12}
+  nanoda_patched: {base: nanoda_lib@7aa17cf, patch: kernel/nanoda_string_mk.patch, role: EXPLORATORY ONLY, gates: none}
+  pdftotext: {version: poppler 24.02.0, role: PDF text extraction independent of upstream pypdf}
+
+trusted_computing_base:
+  002C_inventory_and_axioms: [Lean elaborated environment, Lean.collectAxioms, independent worklist collector (audit/Inventory.lean), audit/axiom_gate.py]
+  002C_corpus: [CorpusDump.lean (#eval over Lean tables), Python re-implementation of refResolves, poppler pdftotext, independent MADDE extractor]
+  002D_lean_controls: [Lean elaborator (decide), Environment.addDeclCore -> C++ kernel]
+  002D_gate_controls: [upstream tools/lean_audit.py executed unmodified with subprocess.run replaced for Verify.lean only]
+  002E_kernel: [lean4checker replay (C++ kernel), lean4export + nanoda (Rust)]
+
+finding_classification:     # details: findings_comparison.tsv
+  F1: PARTIALLY_RESOLVED
+  F2: PARTIALLY_RESOLVED
+  F3: BLOCKED
+  F4: UNRESOLVED
+  F5: UNRESOLVED
+  F6: RESOLVED
+  F7: UNRESOLVED
+  F8: UNRESOLVED
+  F9: UNRESOLVED
+  F10: PARTIALLY_RESOLVED
+
+gates:
+  A_source_registration: PASS
+  S1_build_and_verify_replay: PASS
+  C_inventory_reconciliation: PASS            # 443 written = 433 public + 10 private; 0 duplicates / omissions / unexpected identities
+  C_public_axiom_coverage_upstream: PASS      # 433/433 (422/422 confirmed at 99a9d4b)
+  C_written_axiom_coverage_upstream: FAIL     # 433/443
+  C_independent_exhaustive_axiom_gate: PASS   # 443/443 within {propext, Classical.choice, Quot.sound}
+  C_catalog_identity_and_lines: FAIL
+  C_treaty_refs_python_vs_lean: PASS          # 205/205
+  C_treaty_pdf_provenance: PASS               # 6/6 SHA-256
+  C_treaty_unit_verbatim: PARTIAL             # 139/199 under poppler, 6 units with page chrome
+  C_treaty_validator_rejects_fabricated_refs: FAIL   # AX23, AX24 accepted by kernel
+  C_rg_builder_reproduction_pinned: PASS      # data/docs JSON + Lean byte-identical at HF 03b69066
+  C_rg_independent_rederivation: PASS         # 250/250 laws, 16,388 records
+  C_rg_source_pinned_upstream: FAIL           # builder fetches resolve/main
+  C_rg_official_authentication: BLOCKED
+  D_upstream_nc_attribution: FAIL             # 26/27 (NC01)
+  D_kernel_vs_tactic_separation_and_positive_controls: PASS   # 54/54 positive; channels separated
+  D_axiom_gate_controls_upstream: FAIL        # 5/17 (8/17 with count pin)
+  D_axiom_gate_controls_independent: PASS     # 17/17
+  D_axiom_gate_controls_patched: PASS         # 17/17, reasons 15/15
+  D_e2e_wrapped_sorry_upstream_detects: FAIL
+  E_lean4checker_recheck: PASS
+  E_separately_implemented_kernel_unmodified: BLOCKED   # nanoda 396/433
+  F_patch_fails_before_passes_after: PASS     # 13 failed/5 passed -> 26 passed (incl. upstream suite)
+  G_source_preservation: PASS
+  G_deterministic_replay: PASS
+
+counts:
+  trlaw_constants: 10401
+  theorem_kind_constants: 1363
+  auto_derived: 895
+  structure_projections: 25
+  written_theorems: 443
+  written_public: 433
+  written_private: 10
+  written_original_trlaw: 368
+  written_adapted_cc0: 75
+  upstream_verify_reports: 433
+  axiom_histogram: {none: 166, propext: 143, "propext+Quot.sound": 90, "Classical.choice+propext+Quot.sound": 44}
+  lean_controls: 54
+  gate_controls: 17
+  treaty_refs: 205
+  treaty_units: 199
+  rg_laws: 250
+  rg_records: 16388
+  nanoda_pinned_public: {accepted: 396, rejected: 37}
+  differential_cases_replayed: 8203
+  golden_vectors_replayed: 371
+  statements_vs_rlt_law_001b: {unchanged: 394, changed: 2, removed: 0, added: 47}

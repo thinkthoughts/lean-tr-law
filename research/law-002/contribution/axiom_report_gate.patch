@@ -1,0 +1,330 @@
+From d243770894f366ed662b149b681af4076614cc07 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sat, 12 Dec 2026 08:45:07 -0700
+Subject: [PATCH] audit: reconcile #print axioms reports by identity; parse
+ wrapped lists strictly
+
+tools/lean_audit.py inspected Verify.lean output one line at a time and only
+counted report lines. Lean 4.21 wraps long axiom lists across lines, so a
+report such as
+
+  'TrLaw.X.long_name' depends on axioms: [sorryAx,
+   Classical.choice]
+
+matched no `[...]` on its first line and was never checked; the audit then
+exited 0 with "Violations: 0". The count-only check also accepted duplicate,
+missing, renamed, truncated and malformed reports.
+
+The gate now:
+- joins wrapped axiom lists and rejects unterminated or malformed ones;
+- reconciles every report against the `#print axioms` commands in
+  Verify.lean: duplicates, missing reports and unexpected names are violations;
+- rejects unrecognised lines and malformed axiom-free reports.
+
+verified_axiom_checks keeps its meaning (number of parsed reports; 433 at
+5b76ad7). tests/test_axiom_report_gate.py drives audit_lean_files with
+synthetic Verify.lean output and needs no Lean toolchain; 13 of its 18 tests
+fail against the previous gate.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01BTdQDQhZsUiWqcUaTprVLH
+---
+ tests/test_axiom_report_gate.py | 162 ++++++++++++++++++++++++++++++++
+ tools/lean_audit.py             | 105 +++++++++++++++++++--
+ 2 files changed, 259 insertions(+), 8 deletions(-)
+ create mode 100644 tests/test_axiom_report_gate.py
+
+diff --git a/tests/test_axiom_report_gate.py b/tests/test_axiom_report_gate.py
+new file mode 100644
+index 0000000..32af241
+--- /dev/null
++++ b/tests/test_axiom_report_gate.py
+@@ -0,0 +1,162 @@
++"""Regression tests for the `#print axioms` report gate in tools/lean_audit.py.
++
++These tests need no Lean toolchain: `subprocess.run` is replaced so that
++`audit_lean_files` receives a synthetic Verify.lean output built from the real
++`#print axioms` commands in TrLaw/Verify.lean. Each adversarial output must be
++reported as a violation; well-formed output (including Lean's wrapped multiline
++axiom lists) must be accepted.
++"""
++import subprocess
++import sys
++from pathlib import Path
++
++import pytest
++
++ROOT = Path(__file__).resolve().parent.parent
++sys.path.insert(0, str(ROOT))
++
++import tools.lean_audit as lean_audit  # noqa: E402
++
++VERIFY_SRC = (ROOT / "TrLaw" / "Verify.lean").read_text(encoding="utf-8")
++NAMES = [l.split()[2] for l in VERIFY_SRC.splitlines() if l.startswith("#print axioms ")]
++STD = "depends on axioms: [propext]"
++
++
++def report(name, rest=STD):
++    return f"'{name}' {rest}"
++
++
++def baseline_lines():
++    return [report(n) for n in NAMES]
++
++
++def run_gate(monkeypatch, stdout, returncode=0):
++    def fake_run(args, **kwargs):
++        assert args[-1] == "TrLaw/Verify.lean"
++        return subprocess.CompletedProcess(args, returncode, stdout, "")
++
++    monkeypatch.setattr(lean_audit.subprocess, "run", fake_run)
++    return lean_audit.audit_lean_files(run_expensive_checks=False)
++
++
++def axiom_violations(res):
++    return [v for v in res["violations"] if "xiom" in v or "Verify.lean" in v]
++
++
++def test_fixture_matches_verify_lean():
++    assert len(NAMES) >= 400
++    assert len(set(NAMES)) == len(NAMES)
++
++
++def test_baseline_accepted(monkeypatch):
++    res = run_gate(monkeypatch, "\n".join(baseline_lines()) + "\n")
++    assert axiom_violations(res) == []
++    assert res["verified_axiom_checks"] == len(NAMES)
++
++
++def test_wrapped_standard_axiom_list_accepted(monkeypatch):
++    lines = baseline_lines()
++    lines[3] = f"'{NAMES[3]}' depends on axioms: [Classical.choice,\n propext,\n Quot.sound]"
++    lines[4] = f"'{NAMES[4]}' does not depend on any axioms"
++    res = run_gate(monkeypatch, "\n".join(lines) + "\n")
++    assert axiom_violations(res) == []
++    assert res["verified_axiom_checks"] == len(NAMES)
++
++
++def test_single_line_sorry_rejected(monkeypatch):
++    lines = baseline_lines()
++    lines[0] = report(NAMES[0], "depends on axioms: [propext, sorryAx]")
++    res = run_gate(monkeypatch, "\n".join(lines) + "\n")
++    assert any("sorryAx" in v for v in axiom_violations(res))
++
++
++def test_multiline_forbidden_axiom_rejected(monkeypatch):
++    # Exact shape of Lean v4.21.0 output when the list exceeds the line width.
++    lines = baseline_lines()
++    lines[0] = f"'{NAMES[0]}' depends on axioms: [Classical.choice,\n propext,\n sorryAx]"
++    res = run_gate(monkeypatch, "\n".join(lines) + "\n")
++    assert any("sorryAx" in v for v in axiom_violations(res))
++
++
++def test_duplicate_identity_rejected(monkeypatch):
++    # Count-preserving: one report duplicated, another theorem silently unchecked.
++    lines = baseline_lines()
++    lines[1] = lines[0]
++    res = run_gate(monkeypatch, "\n".join(lines) + "\n")
++    assert res["verified_axiom_checks"] == len(NAMES)
++    v = axiom_violations(res)
++    assert any("duplicate" in x and NAMES[0] in x for x in v)
++    assert any("no report" in x and NAMES[1] in x for x in v)
++
++
++def test_missing_declaration_rejected(monkeypatch):
++    lines = baseline_lines()
++    del lines[7]
++    res = run_gate(monkeypatch, "\n".join(lines) + "\n")
++    assert any("no report" in x and NAMES[7] in x for x in axiom_violations(res))
++
++
++def test_unexpected_identity_rejected(monkeypatch):
++    lines = baseline_lines()
++    lines[2] = report("TrLaw.Logic.not_a_checked_theorem")
++    res = run_gate(monkeypatch, "\n".join(lines) + "\n")
++    v = axiom_violations(res)
++    assert any("not_a_checked_theorem" in x for x in v)
++    assert any("no report" in x and NAMES[2] in x for x in v)
++
++
++def test_truncated_axiom_list_rejected(monkeypatch):
++    lines = baseline_lines()
++    lines[-1] = f"'{NAMES[-1]}' depends on axioms: [propext, Quot.so"
++    res = run_gate(monkeypatch, "\n".join(lines))
++    assert any("truncated" in x and NAMES[-1] in x for x in axiom_violations(res))
++
++
++def test_truncated_report_stream_rejected(monkeypatch):
++    lines = baseline_lines()[: len(NAMES) // 2]
++    res = run_gate(monkeypatch, "\n".join(lines) + "\n")
++    assert sum("no report" in x for x in axiom_violations(res)) == len(NAMES) - len(lines)
++
++
++def test_empty_output_rejected(monkeypatch):
++    res = run_gate(monkeypatch, "")
++    assert len(axiom_violations(res)) == len(NAMES)
++
++
++def test_malformed_axiom_free_report_rejected(monkeypatch):
++    lines = baseline_lines()
++    lines[5] = report(NAMES[5], "does not depend on any axioms except sorryAx")
++    res = run_gate(monkeypatch, "\n".join(lines) + "\n")
++    assert any("axiom-free" in x and NAMES[5] in x for x in axiom_violations(res))
++
++
++def test_unrecognised_output_line_rejected(monkeypatch):
++    lines = baseline_lines()
++    lines.insert(10, "sorryAx")
++    res = run_gate(monkeypatch, "\n".join(lines) + "\n")
++    assert any("unrecognised" in x for x in axiom_violations(res))
++
++
++def test_nonzero_exit_rejected(monkeypatch):
++    res = run_gate(monkeypatch, "\n".join(baseline_lines()) + "\n", returncode=1)
++    assert any("Verify.lean failed" in x for x in res["violations"])
++
++
++@pytest.mark.parametrize(
++    "text,expected",
++    [
++        ("'A.b'' depends on axioms: [propext]", [("A.b'", {"propext"})]),
++        ("'A.b' does not depend on any axioms", [("A.b", set())]),
++        ("'A.b' depends on axioms: [Classical.choice,\n propext,\n Quot.sound]",
++         [("A.b", {"Classical.choice", "propext", "Quot.sound"})]),
++    ],
++)
++def test_parse_axiom_reports(text, expected):
++    reports, errors = lean_audit.parse_axiom_reports(text)
++    assert errors == []
++    assert [(n, set(a)) for n, a in reports] == expected
++
++
++def test_duplicate_print_command_rejected():
++    _, v = lean_audit.check_axiom_reports(report("A.b") + "\n" + report("A.b") + "\n", ["A.b", "A.b"])
++    assert any("checked 2 times" in x for x in v)
+diff --git a/tools/lean_audit.py b/tools/lean_audit.py
+index 56e5d53..f5be2a4 100644
+--- a/tools/lean_audit.py
++++ b/tools/lean_audit.py
+@@ -47,6 +47,100 @@ FORBIDDEN_PATTERNS = [
+ 
+ THEOREM_RE = re.compile(r"^\s*(?:private\s+|protected\s+)?(?:theorem|lemma)\s+([A-Za-z0-9_.']+)", re.MULTILINE)
+ ALLOWED_AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
++VERIFY_LEAN = TRLAW_DIR / "Verify.lean"
++
++# `#print axioms X` output. Lean 4 quotes the constant name with ASCII apostrophes (names may
++# themselves end in `'`) and wraps long axiom lists across several lines, e.g.
++#   'TrLaw.M.some_long_name' depends on axioms: [Classical.choice,
++#    propext,
++#    sorryAx]
++_PRINT_AXIOMS_CMD = re.compile(r"^#print\s+axioms\s+(\S+)\s*$", re.MULTILINE)
++_REPORT_START = re.compile(
++    r"^(?:\S+\.lean:\d+:\d+:\s*(?:info|warning):\s*)?"
++    r"'(?P<name>.+?)' (?P<rest>(?:depends on axioms:|does not depend on any axioms).*)$"
++)
++_NO_AXIOMS = "does not depend on any axioms"
++_AXIOM_LIST = re.compile(r"^depends on axioms:\s*\[(?P<body>[^\[\]]*)\]$")
++_AXIOM_IDENT = re.compile(r"^[^\s,\[\]']+$")
++
++
++def expected_axiom_report_names(verify_src: str) -> List[str]:
++    """Constant names named by `#print axioms` commands in Verify.lean, in source order."""
++    return _PRINT_AXIOMS_CMD.findall(strip_comments(verify_src))
++
++
++def parse_axiom_reports(stdout: str):
++    """Strictly parse `#print axioms` output. Returns (reports, errors).
++
++    Each report is (name, frozenset_of_axioms). Multiline axiom lists are joined up to the
++    closing bracket. Any non-blank line that is neither a report nor a continuation, any
++    list that never closes, and any text after `does not depend on any axioms` is an error.
++    """
++    reports: List[Any] = []
++    errors: List[str] = []
++    lines = stdout.splitlines()
++    i = 0
++    while i < len(lines):
++        line = lines[i].rstrip()
++        i += 1
++        if not line.strip():
++            continue
++        m = _REPORT_START.match(line)
++        if not m:
++            errors.append(f"unrecognised #print axioms output line {i}: {line[:160]!r}")
++            continue
++        name, rest = m.group("name"), m.group("rest")
++        if rest.startswith(_NO_AXIOMS):
++            if rest != _NO_AXIOMS:
++                errors.append(f"malformed axiom-free report for `{name}`: {line[:160]!r}")
++            else:
++                reports.append((name, frozenset()))
++            continue
++        while "]" not in rest and i < len(lines) and lines[i].strip() and not _REPORT_START.match(lines[i].rstrip()):
++            rest += " " + lines[i].strip()
++            i += 1
++        am = _AXIOM_LIST.match(rest.strip())
++        if not am:
++            errors.append(f"malformed or truncated axiom list for `{name}`: {rest[:160]!r}")
++            continue
++        items = [a.strip() for a in am.group("body").split(",")]
++        if not all(_AXIOM_IDENT.match(a) for a in items):
++            errors.append(f"malformed axiom identifier in report for `{name}`: {rest[:160]!r}")
++            continue
++        reports.append((name, frozenset(items)))
++    return reports, errors
++
++
++def check_axiom_reports(stdout: str, expected: List[str]):
++    """Reconcile `#print axioms` output against the commands that produced it.
++
++    Returns (reports, violations). Violations cover parse errors, non-standard axioms
++    (including inside wrapped lists), duplicate commands or reports, reports for
++    undeclared identities, and commands that produced no report.
++    """
++    violations: List[str] = []
++    reports, errors = parse_axiom_reports(stdout)
++    violations.extend(f"AxiomReport: {e}" for e in errors)
++    exp_seen: Dict[str, int] = {}
++    for n in expected:
++        exp_seen[n] = exp_seen.get(n, 0) + 1
++    for n, c in sorted(exp_seen.items()):
++        if c > 1:
++            violations.append(f"AxiomReport: `{n}` is checked {c} times in Verify.lean")
++    got_seen: Dict[str, int] = {}
++    for name, axioms in reports:
++        got_seen[name] = got_seen.get(name, 0) + 1
++        extra = axioms - ALLOWED_AXIOMS
++        if extra:
++            violations.append(f"Non-standard axioms detected: {sorted(extra)} in `{name}`")
++    for n, c in sorted(got_seen.items()):
++        if c > 1 and exp_seen.get(n, 0) < c:
++            violations.append(f"AxiomReport: duplicate report for `{n}`")
++        if n not in exp_seen:
++            violations.append(f"AxiomReport: report for `{n}`, which Verify.lean does not check")
++    for n in sorted(set(exp_seen) - set(got_seen)):
++        violations.append(f"AxiomReport: no report for `{n}`")
++    return reports, violations
+ ORIGINAL_TRLAW_MARKERS = (
+     "Hierarchy.lean",
+     "AYM.lean",
+@@ -180,14 +274,9 @@ def audit_lean_files(run_expensive_checks: bool = True) -> Dict[str, Any]:
+     if verify_out.returncode != 0:
+         violations.append(f"Verify.lean failed (rc={verify_out.returncode}): {verify_out.stderr}")
+ 
+-    axiom_lines = [l.strip() for l in verify_out.stdout.splitlines() if "depends on axioms" in l or "does not depend on any axioms" in l]
+-    for line in axiom_lines:
+-        m = re.search(r"depends on axioms:\s*\[([^\]]+)\]", line)
+-        if m:
+-            used = {a.strip() for a in m.group(1).split(",") if a.strip()}
+-            extra = used - ALLOWED_AXIOMS
+-            if extra:
+-                violations.append(f"Non-standard axioms detected: {extra} in `{line}`")
++    expected_reports = expected_axiom_report_names(VERIFY_LEAN.read_text(encoding="utf-8"))
++    axiom_lines, report_violations = check_axiom_reports(verify_out.stdout, expected_reports)
++    violations.extend(report_violations)
+ 
+     anchor_res = verify_source_anchors()
+     for err in anchor_res["errors"]:
+-- 
+2.43.0
+

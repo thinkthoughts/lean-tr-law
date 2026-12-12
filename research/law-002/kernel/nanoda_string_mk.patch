@@ -1,0 +1,13 @@
+diff --git a/src/util.rs b/src/util.rs
+index cdb8cc7..588cdaf 100644
+--- a/src/util.rs
++++ b/src/util.rs
+@@ -762,7 +762,7 @@ impl<'a> LeanDag<'a> {
+             quot_lift: self.find_name("Quot.lift"),
+             quot_ind: self.find_name("Quot.ind"),
+             string: self.find_name("String"),
+-            string_of_list: self.find_name("String.ofList"),
++            string_of_list: self.find_name("String.mk"),
+             nat: self.find_name("Nat"),
+             nat_zero: self.find_name("Nat.zero"),
+             nat_succ: self.find_name("Nat.succ"),

@@ -1,0 +1,65 @@
+{
+ "schema": "rlt-law-002/corpus_check/v1",
+ "treaty": {
+  "refs": 205,
+  "lean_resolved": 205,
+  "T1_python_vs_lean_disagreements": [],
+  "T2_offset_mismatches": [],
+  "T3_target_not_in_article_list": [],
+  "T4_lexically_accepted_non_citation_candidates": [
+   {
+    "srcDoc": "echrEn",
+    "srcUnit": 25,
+    "tgtArt": 2,
+    "quoteSpan": "Article 26, paragraph 2",
+    "quoteOffset": 406
+   },
+   {
+    "srcDoc": "echrEn",
+    "srcUnit": 31,
+    "tgtArt": 4,
+    "quoteSpan": "Article 46, paragraph 4",
+    "quoteOffset": 340
+   },
+   {
+    "srcDoc": "echrEn",
+    "srcUnit": 42,
+    "tgtArt": 2,
+    "quoteSpan": "Article 44, paragraph 2",
+    "quoteOffset": 100
+   },
+   {
+    "srcDoc": "iccpr",
+    "srcUnit": 32,
+    "tgtArt": 4,
+    "quoteSpan": "article 30, paragraph 4",
+    "quoteOffset": 379
+   },
+   {
+    "srcDoc": "iccpr",
+    "srcUnit": 52,
+    "tgtArt": 5,
+    "quoteSpan": "article 48, para graph 5, the Secretary-General of the United Nations shall inform all",
+    "quoteOffset": 45
+   }
+  ],
+  "source_units": 199
+ },
+ "resmi_gazete": {
+  "lean_parsedLaws_length": 250,
+  "lean_totalLawsParsed_literal": 250,
+  "json_laws_parsed": 250,
+  "R1_count_parity": true,
+  "lean_consecutive": 236,
+  "lean_consecutive_from_1": 236,
+  "json_laws_consecutive_from_1": 236,
+  "R2_consecutive_not_from_1": [],
+  "duplicate_kanun_numbers": [],
+  "aym_ledger_pairs": 254,
+  "json_aym_annulment_pairs": 254,
+  "sample_laws_checked": 40,
+  "sample_laws_mismatch_vs_lean": [],
+  "R3_note": "totalLawsParsed is a literal; no Lean theorem relates it to parsedLaws.length",
+  "standalone_amendment_split_in_lean": false
+ }
+}

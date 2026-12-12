@@ -1,0 +1,202 @@
+{
+ "schema": "rlt-law-002/compare_001/v1",
+ "r001": "fe056b62d6c1f99886f844a6fc78d25df3aa963e",
+ "statements": {
+  "law001_written": 396,
+  "law002_written": 443,
+  "unchanged_statements": 394,
+  "changed_statements": [
+   "TrLaw.Acts.YargitayIctihatTMK1.hgk_kanun_boslugunu_doldurur",
+   "TrLaw.Acts.YargitayIctihatTMK1.yibk_kanun_boslugunu_doldurur"
+  ],
+  "removed": [],
+  "added": 47,
+  "added_private": [
+   "_private.TrLaw.Logic.OpenTexture.0.TrLaw.Logic.YorumOzeti.hukmeDonustur_eq_multi_branch",
+   "_private.TrLaw.Logic.OpenTexture.0.TrLaw.Logic.YorumOzeti.ozetle_nonempty_flag",
+   "_private.TrLaw.Logic.OpenTexture.0.TrLaw.Logic.YorumOzeti.ozetle_varAcikDoku",
+   "_private.TrLaw.Logic.OpenTexture.0.TrLaw.Logic.YorumOzeti.ozetle_varBelirsiz_iff",
+   "_private.TrLaw.Logic.OpenTexture.0.TrLaw.Logic.YorumOzeti.ozetle_varCatisma",
+   "_private.TrLaw.Logic.OpenTexture.0.TrLaw.Logic.YorumOzeti.ozetle_varEksikOlgu",
+   "_private.TrLaw.Logic.OpenTexture.0.TrLaw.Logic.YorumOzeti.ozetle_varIhlal",
+   "_private.TrLaw.Logic.OpenTexture.0.TrLaw.Logic.YorumOzeti.ozetle_varSaglandi"
+  ]
+ },
+ "differential": {
+  "isk_m17_ihbar": {
+   "law001": {
+    "MATCH": 119,
+    "MATCH_READING_B_ONLY": 2
+   },
+   "law002": {
+    "MATCH": 119,
+    "MATCH_READING_B_ONLY": 2
+   },
+   "identical": true
+  },
+  "isk_m53_izin": {
+   "law001": {
+    "MATCH": 820
+   },
+   "law002": {
+    "MATCH": 820
+   },
+   "identical": true
+  },
+  "tbk_m344_kira": {
+   "law001": {
+    "MATCH": 14,
+    "ROUNDING_ONLY": 516,
+    "TEMPORAL_CAP_NOT_MODELLED": 74
+   },
+   "law002": {
+    "MATCH": 14,
+    "ROUNDING_ONLY": 516,
+    "TEMPORAL_CAP_NOT_MODELLED": 74
+   },
+   "identical": true
+  },
+  "kdv_rates": {
+   "law001": {
+    "MATCH": 15,
+    "ROUNDING_ONLY": 197,
+    "TEMPORAL_RATE_NOT_MODELLED": 92
+   },
+   "law002": {
+    "MATCH": 15,
+    "ROUNDING_ONLY": 197,
+    "TEMPORAL_RATE_NOT_MODELLED": 92
+   },
+   "identical": true
+  },
+  "tmk_tenkis": {
+   "law001": {
+    "MATCH": 190,
+    "ROUNDING_ONLY": 210
+   },
+   "law002": {
+    "MATCH": 190,
+    "ROUNDING_ONLY": 210
+   },
+   "identical": true
+  },
+  "hmk_rollover_calendar": {
+   "law001": {
+    "MATCH": 2730,
+    "MISMATCH": 1885
+   },
+   "law002": {
+    "MATCH": 2730,
+    "MISMATCH": 1885
+   },
+   "identical": true
+  },
+  "echr_art35_time_limit": {
+   "law001": {
+    "MATCH": 491,
+    "MISMATCH": 15
+   },
+   "law002": {
+    "MATCH": 491,
+    "MISMATCH": 15
+   },
+   "identical": true
+  },
+  "tkhk_m48_cayma": {
+   "law001": {
+    "MATCH": 788,
+    "MISMATCH": 14
+   },
+   "law002": {
+    "MATCH": 788,
+    "MISMATCH": 14
+   },
+   "identical": true
+  },
+  "tck_m31_age": {
+   "law001": {
+    "MATCH": 31
+   },
+   "law002": {
+    "MATCH": 31
+   },
+   "identical": true
+  }
+ },
+ "golden": {
+  "total_expected": {
+   "law001": 365,
+   "law002": 371
+  },
+  "passed": {
+   "law001": 365,
+   "law002": 371
+  },
+  "provenance_counts": {
+   "law001": {
+    "literal": 103,
+    "py_function": 244,
+    "inline_expr": 18
+   },
+   "law002": {
+    "literal": 109,
+    "py_function": 244,
+    "inline_expr": 18
+   }
+  },
+  "docstring_claims": {
+   "law001": [
+    "84"
+   ],
+   "law002": [
+    "84"
+   ]
+  }
+ },
+ "anchors_table_identical": true,
+ "controls": {
+  "changed_verdicts": {
+   "AX09": {
+    "law001": "MODEL_DIVERGENCE",
+    "law002": "PASS_PROVED"
+   },
+   "AX10": {
+    "law001": "MODEL_DIVERGENCE",
+    "law002": "PASS_PROVED"
+   }
+  },
+  "new_cases": [
+   "AX19",
+   "AX20",
+   "AX21",
+   "AX22",
+   "AX23",
+   "AX24",
+   "AX25",
+   "AX26",
+   "AX27",
+   "NC26",
+   "NC27"
+  ]
+ },
+ "upstream_verify": {
+  "report_lines": {
+   "law001": 393,
+   "law002": 433
+  },
+  "unique_names": {
+   "law001": 392,
+   "law002": 433
+  },
+  "duplicates": {
+   "law001": [
+    "TrLaw.Logic.Law.specialis_pair"
+   ],
+   "law002": []
+  },
+  "missing_count": {
+   "law001": 4,
+   "law002": 10
+  }
+ }
+}

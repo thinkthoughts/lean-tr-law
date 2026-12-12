@@ -1,0 +1,21 @@
+# axiom_report_gate.patch on 5b76ad730745121fca4562f63d661b8e0169c7e9
+## BEFORE: upstream tools/lean_audit.py + new tests/test_axiom_report_gate.py
+FAILED tests/test_axiom_report_gate.py::test_multiline_forbidden_axiom_rejected
+FAILED tests/test_axiom_report_gate.py::test_duplicate_identity_rejected
+FAILED tests/test_axiom_report_gate.py::test_missing_declaration_rejected
+FAILED tests/test_axiom_report_gate.py::test_unexpected_identity_rejected
+FAILED tests/test_axiom_report_gate.py::test_truncated_axiom_list_rejected
+FAILED tests/test_axiom_report_gate.py::test_truncated_report_stream_rejected
+FAILED tests/test_axiom_report_gate.py::test_empty_output_rejected
+FAILED tests/test_axiom_report_gate.py::test_malformed_axiom_free_report_rejected
+FAILED tests/test_axiom_report_gate.py::test_unrecognised_output_line_rejected
+FAILED tests/test_axiom_report_gate.py::test_parse_axiom_reports['A.b'' depends on axioms: [propext]-expected0]
+FAILED tests/test_axiom_report_gate.py::test_parse_axiom_reports['A.b' does not depend on any axioms-expected1]
+FAILED tests/test_axiom_report_gate.py::test_parse_axiom_reports['A.b' depends on axioms: [Classical.choice,\n propext,\n Quot.sound]-expected2]
+FAILED tests/test_axiom_report_gate.py::test_duplicate_print_command_rejected
+13 failed, 5 passed
+## AFTER: patched tools/lean_audit.py; new tests + upstream tests/test_lean_tr_law.py (real Lean output)
+26 passed
+## later upstream 8e1c4e2361b85a8fb7eba60155f03964e198734a: patch applies cleanly
+git apply --check: OK
+18 passed

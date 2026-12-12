@@ -1,0 +1,433 @@
+'TrLaw.Acts.Anayasa1982.core_refs_sound' does not depend on any axioms
+'TrLaw.Acts.Anayasa1982.anayasa_m11_over_kanun' does not depend on any axioms
+'TrLaw.Acts.Anayasa1982.anayasa_m90_5_over_kanun' does not depend on any axioms
+'TrLaw.Acts.Anayasa1982.kanun_over_cbk_m104_17' does not depend on any axioms
+'TrLaw.Acts.Anayasa1982.cbk_vs_kanun_resolved_consistent' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.Anayasa1982.aym_270_still_active_day_1269' depends on axioms: [propext]
+'TrLaw.Acts.Anayasa1982.aym_270_repaired_complete' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.AnayasaM90AIHS.m90_aihs_refs_sound' does not depend on any axioms
+'TrLaw.Acts.AnayasaM90AIHS.m90_aihs_refs_expanded' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.AnayasaM90AIHS.yasam_uc_belgede_dokunulmaz' does not depend on any axioms
+'TrLaw.Acts.AnayasaM90AIHS.iskence_uc_belgede_dokunulmaz' does not depend on any axioms
+'TrLaw.Acts.AnayasaM90AIHS.geriye_yurumezlik_uc_belgede_dokunulmaz' does not depend on any axioms
+'TrLaw.Acts.AnayasaM90AIHS.ortak_cekirdek_ay_ve_aihs_korur' depends on axioms: [propext]
+'TrLaw.Acts.AnayasaM90AIHS.aihs_cekirdek_iccpr_icinde' depends on axioms: [propext]
+'TrLaw.Acts.AnayasaM90AIHS.ifade_ohal_sinirli_askiya_alinabilir' does not depend on any axioms
+'TrLaw.Acts.AnayasaM90AIHS.ay90_5_aihs_kanunu_yener' does not depend on any axioms
+'TrLaw.Acts.AnayasaM90AIHS.ay90_5_anayasa_altinda' does not depend on any axioms
+'TrLaw.Acts.AnayasaM90AIHS.ay90_5_catisma_tutarli' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.AnayasaM90AIHS.m148_eksik_olgu_ihlal_olmaz' depends on axioms: [propext]
+'TrLaw.Acts.AnayasaM90AIHS.m148_ic_hukuk_tukenmezse_ihlal' depends on axioms: [propext]
+'TrLaw.Acts.AnayasaM90AIHS.m148_30_gun_asimi_ihlal' depends on axioms: [propext]
+'TrLaw.Acts.AnayasaM90AIHS.m148_olcululuk_acik_doku_korunur' depends on axioms: [propext]
+'TrLaw.Acts.AnayasaM90AIHS.m148_suresinde_ve_acik_saglandi' depends on axioms: [propext]
+'TrLaw.Acts.AnayasaM90AIHS.m148_acik_doku_asla_ihlal_degil' depends on axioms: [propext]
+'TrLaw.Acts.AnayasaM90AIHS.m148_sure_grid_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Acts.AnayasaM90AIHS.m148_sure_grid_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Acts.AnayasaM90AIHS.m90_okuma_uzayi_16_hucre' does not depend on any axioms
+'TrLaw.Acts.AnayasaM90AIHS.m90_okuma_usul_eksik_ihlal' depends on axioms: [propext]
+'TrLaw.Acts.AnayasaM90AIHS.m90_okuma_temel_hak_disi_belirsiz' depends on axioms: [propext]
+'TrLaw.Acts.AnayasaM90AIHS.m90_okuma_uyumlu_daima_saglandi' depends on axioms: [propext]
+'TrLaw.Acts.AnayasaM90AIHS.m90_okuma_uzayi_catisma_uretir' does not depend on any axioms
+'TrLaw.Acts.AnayasaReplay.ilk_dort_madde_1982den_beri_degismez' depends on axioms: [propext]
+'TrLaw.Acts.AnayasaReplay.m90_5_2004_oncesi_yok' depends on axioms: [propext]
+'TrLaw.Acts.AnayasaReplay.m90_5_2004_ve_sonrasi_aktif' depends on axioms: [propext]
+'TrLaw.Acts.AnayasaReplay.m148_3_2010_oncesi_yok' depends on axioms: [propext]
+'TrLaw.Acts.AnayasaReplay.m148_3_2010_ve_sonrasi_aktif' depends on axioms: [propext]
+'TrLaw.Acts.AnayasaReplay.m104_17_2017_oncesi_yok' depends on axioms: [propext]
+'TrLaw.Acts.AnayasaReplay.m104_17_2017_ve_sonrasi_aktif' depends on axioms: [propext]
+'TrLaw.Acts.AnayasaReplay.anayasa_replay_monoton' depends on axioms: [propext]
+'TrLaw.Acts.AnayasaReplay.anayasa_2026_tum_kurumlar_aktif' does not depend on any axioms
+'TrLaw.Acts.AnayasaReplay.anayasa_1982_yalniz_cekirdek_aktif' does not depend on any axioms
+'TrLaw.Acts.AnayasaReplay.ay90_5_bireysel_basvurudan_once_geldi' does not depend on any axioms
+'TrLaw.Acts.AnayasaReplay.bireysel_basvuru_cbk_oncesi_geldi' does not depend on any axioms
+'TrLaw.Acts.FSEK5846TKHK6502.fsek_tkhk_refs_sound' does not depend on any axioms
+'TrLaw.Acts.FSEK5846TKHK6502.fsek_m31_resmi_mevzuat_daima_serbest' depends on axioms: [propext]
+'TrLaw.Acts.FSEK5846TKHK6502.fsek_m27_70_yil_icinde_korunur' depends on axioms: [propext]
+'TrLaw.Acts.FSEK5846TKHK6502.fsek_m27_70_yil_sonrasi_kamu_mali' depends on axioms: [propext]
+'TrLaw.Acts.FSEK5846TKHK6502.fsek_m27_grid_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Acts.FSEK5846TKHK6502.fsek_m27_grid_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Acts.FSEK5846TKHK6502.cayma_14_gun_ici_saglandi' depends on axioms: [propext]
+'TrLaw.Acts.FSEK5846TKHK6502.cayma_14_gun_sonrasi_bilgilendirmeli_ihlal' depends on axioms: [propext]
+'TrLaw.Acts.FSEK5846TKHK6502.cayma_bilgilendirme_yoksa_365_gun' depends on axioms: [propext]
+'TrLaw.Acts.FSEK5846TKHK6502.cayma_365_gun_sonrasi_ihlal' depends on axioms: [propext]
+'TrLaw.Acts.FSEK5846TKHK6502.cayma_suresi_bilgilendirmesiz_uzar' depends on axioms: [propext]
+'TrLaw.Acts.FSEK5846TKHK6502.tkhk_alti_ay_karine_saglandi' depends on axioms: [propext]
+'TrLaw.Acts.FSEK5846TKHK6502.tkhk_tasinmaz_tasinirdan_uzun' does not depend on any axioms
+'TrLaw.Acts.HumanRightsTreatyBody.treaty_body_refs_sound' does not depend on any axioms
+'TrLaw.Acts.HumanRightsTreatyBody.treaty_body_refs_expanded' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.HumanRightsTreatyBody.iccpr_subset_gc29' depends on axioms: [propext]
+'TrLaw.Acts.HumanRightsTreatyBody.aihs_subset_iccpr_subset_gc29' depends on axioms: [propext]
+'TrLaw.Acts.HumanRightsTreatyBody.gc29_strictly_wider_than_iccpr' does not depend on any axioms
+'TrLaw.Acts.HumanRightsTreatyBody.gc29_mutlak_hak_asla_askiya_alinamaz' depends on axioms: [propext]
+'TrLaw.Acts.HumanRightsTreatyBody.gc29_bm_bildirimsiz_ihlal' depends on axioms: [propext]
+'TrLaw.Acts.HumanRightsTreatyBody.gc29_ayrimcilik_ihlal' depends on axioms: [propext]
+'TrLaw.Acts.HumanRightsTreatyBody.gc29_olcululuk_acik_doku' does not depend on any axioms
+'TrLaw.Acts.HumanRightsTreatyBody.gc32_bagimsiz_olmayan_mahkeme_ihlal' depends on axioms: [propext]
+'TrLaw.Acts.HumanRightsTreatyBody.gc32_ne_bis_in_idem_ihlal' depends on axioms: [propext]
+'TrLaw.Acts.HumanRightsTreatyBody.gc32_sivil_askeri_acik_doku' does not depend on any axioms
+'TrLaw.Acts.HumanRightsTreatyBody.hrc_gc34_opinion_is_absolute' depends on axioms: [propext]
+'TrLaw.Acts.HumanRightsTreatyBody.gc34_kanunsuz_ifade_kisiti_ihlal' depends on axioms: [propext]
+'TrLaw.Acts.HumanRightsTreatyBody.gc34_mesru_amacsiz_ihlal' depends on axioms: [propext]
+'TrLaw.Acts.HumanRightsTreatyBody.gc34_gereklilik_acik_doku_korunur' does not depend on any axioms
+'TrLaw.Acts.HumanRightsTreatyBody.gc34_uclu_test_tamam_saglandi' does not depend on any axioms
+'TrLaw.Acts.HumanRightsTreatyBody.op_anonim_red' depends on axioms: [propext]
+'TrLaw.Acts.HumanRightsTreatyBody.op_derdestlik_red' depends on axioms: [propext]
+'TrLaw.Acts.HumanRightsTreatyBody.op_eksik_olgu_belirsiz' depends on axioms: [propext]
+'TrLaw.Acts.HumanRightsTreatyBody.op_makul_olmayan_uzama_istisnasi' does not depend on any axioms
+'TrLaw.Acts.HumanRightsTreatyBody.hrc_takip_180_gun_icinde_saglandi' depends on axioms: [propext]
+'TrLaw.Acts.HumanRightsTreatyBody.hrc_takip_181_gun_ihlal' depends on axioms: [propext]
+'TrLaw.Acts.HumanRightsTreatyBody.ecthr_art46_vs_hrc_views_distinct' does not depend on any axioms
+'TrLaw.Acts.HumanRightsTreatyBody.sonuc_gozlemi_A_saglandi' does not depend on any axioms
+'TrLaw.Acts.HumanRightsTreatyBody.sonuc_gozlemi_B_acik_doku' does not depend on any axioms
+'TrLaw.Acts.HumanRightsTreatyBody.sonuc_gozlemi_E_ihlal' does not depend on any axioms
+'TrLaw.Acts.HumanRightsTreatyBody.takip_skoru_A_ustun_E' does not depend on any axioms
+'TrLaw.Acts.HumanRightsTreatyBody.protocol15_before_2022_180' does not depend on any axioms
+'TrLaw.Acts.HumanRightsTreatyBody.protocol15_from_2022_120' does not depend on any axioms
+'TrLaw.Acts.HumanRightsTreatyBody.protocol15_strictly_tightens' depends on axioms: [propext]
+'TrLaw.Acts.HumanRightsTreatyBody.aihs_m35_eksik_olgu_belirsiz' depends on axioms: [propext]
+'TrLaw.Acts.HumanRightsTreatyBody.aihs_m35_protocol15_150_gun_red' does not depend on any axioms
+'TrLaw.Acts.HumanRightsTreatyBody.aihs_m35_derdestlik_red' depends on axioms: [propext]
+'TrLaw.Acts.HumanRightsTreatyBody.inter_regime_lis_pendens_mutex' depends on axioms: [propext]
+'TrLaw.Acts.HumanRightsTreatyBody.aihs_m8_11_ve_gc34_izomorf' does not depend on any axioms
+'TrLaw.Acts.HumanRightsTreatyBody.aihs_m8_11_orantililik_acik_doku' does not depend on any axioms
+'TrLaw.Acts.HumanRightsTreatyBody.aihs_m46_kesinlesmemis_belirsiz' depends on axioms: [propext]
+'TrLaw.Acts.HumanRightsTreatyBody.aihs_m46_365_gun_icinde_yenileme_saglandi' depends on axioms: [propext]
+'TrLaw.Acts.HumanRightsTreatyBody.aihs_m46_365_gun_asimi_ihlal' depends on axioms: [propext]
+'TrLaw.Acts.HumanRightsTreatyBody.tr_en_cift_dilli_eslesme_bos_degil' does not depend on any axioms
+'TrLaw.Acts.HumanRightsTreatyBody.tr_en_cift_dilli_uyum_tam' does not depend on any axioms
+'TrLaw.Acts.IsKanunu4857.isKanunu_refs_sound' does not depend on any axioms
+'TrLaw.Acts.IsKanunu4857.isKanunu_refs_expanded' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.IsKanunu4857.ihbar_alt_sinir' depends on axioms: [propext]
+'TrLaw.Acts.IsKanunu4857.ihbar_ust_sinir' depends on axioms: [propext]
+'TrLaw.Acts.IsKanunu4857.ihbar_monoton' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.IsKanunu4857.ihbar_grid_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Acts.IsKanunu4857.ihbar_grid_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Acts.IsKanunu4857.yillikIzin_bir_yil_alti_sifir' depends on axioms: [propext]
+'TrLaw.Acts.IsKanunu4857.yillikIzin_yas_18_alti_taban_20' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.IsKanunu4857.yillikIzin_yas_50_ustu_taban_20' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.IsKanunu4857.yillikIzin_yeralti_arti4' depends on axioms: [propext]
+'TrLaw.Acts.IsKanunu4857.temelYillikIzin_monoton' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.IsKanunu4857.yillikIzin_ust_sinir_30' depends on axioms: [propext]
+'TrLaw.Acts.IsKanunu4857.fazlaSure_lt_fazlaCalisma' does not depend on any axioms
+'TrLaw.Acts.IsKanunu4857.fazlaCalisma_ucret_artirir' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.IsKanunu4857.fazlaSure_ucret_artirir' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.IsKanunu4857.haftalik_45_saat_esik' depends on axioms: [propext]
+'TrLaw.Acts.IsKanunu4857.yillik_270_saat_tavan_kontrol' depends on axioms: [propext]
+'TrLaw.Acts.IsKanunu4857.kidem_sifir_yil' depends on axioms: [propext]
+'TrLaw.Acts.IsKanunu4857.kidem_tavan_asmaz' depends on axioms: [propext]
+'TrLaw.Acts.IsKanunu4857.kidem_monoton_yil' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.IsKanunu4857.kidem_monoton_ucret' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.IsKanunu4857.hakliFesih_alti_isgunu_asimi_ihlal' depends on axioms: [propext]
+'TrLaw.Acts.IsKanunu4857.hakliFesih_bir_yil_asimi_ihlal' depends on axioms: [propext]
+'TrLaw.Acts.IsKanunu4857.hakliFesih_acikDoku_ihlal_degil' depends on axioms: [propext]
+'TrLaw.Acts.KVKK6698.kvkk_article_count' does not depend on any axioms
+'TrLaw.Acts.KVKK6698.kvkk_refs_all_sound' does not depend on any axioms
+'TrLaw.Acts.KVKK6698.kvkk_refs_sound_expanded' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.KVKK6698.kvkk_m9_pre_2024_consistent' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.KVKK6698.kvkk_m9_post_2024_consistent' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.KVKK6698.kvkk_breach_72h_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Acts.KVKK6698.kvkk_breach_72h_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Acts.KVKK6698.kvkk_m18_limits_consistent' depends on axioms: [propext]
+'TrLaw.Acts.KVKK6698.kvkk_m18_limits_compliable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Acts.SurelerHMK6100.hmk_sure_refs_sound' does not depend on any axioms
+'TrLaw.Acts.SurelerHMK6100.cumhuriyet_bayrami_tatil' does not depend on any axioms
+'TrLaw.Acts.SurelerHMK6100.zafer_bayrami_tatil' does not depend on any axioms
+'TrLaw.Acts.SurelerHMK6100.adli_tatil_araligi_dogru' does not depend on any axioms
+'TrLaw.Acts.SurelerHMK6100.ilkIsGunu_asla_geri_gitmez' does not depend on any axioms
+'TrLaw.Acts.SurelerHMK6100.ilkIsGunu_is_gununde_sabit' depends on axioms: [propext]
+'TrLaw.Acts.SurelerHMK6100.hmk_adli_tatil_7_gun_uzar' depends on axioms: [propext]
+'TrLaw.Acts.SurelerHMK6100.hmk_sure_asla_kisalmaz' depends on axioms: [propext]
+'TrLaw.Acts.SurelerHMK6100.hmk_29_ekim_30_ekime_sarkar' does not depend on any axioms
+'TrLaw.Acts.SurelerHMK6100.hmk_19_mayis_ilk_is_gunu_141' does not depend on any axioms
+'TrLaw.Acts.SurelerHMK6100.adli_tatil_sonu_30_agustos_icin_250' does not depend on any axioms
+'TrLaw.Acts.TBK6098.tbk_refs_sound' does not depend on any axioms
+'TrLaw.Acts.TBK6098.ozel_lt_genel' does not depend on any axioms
+'TrLaw.Acts.TBK6098.haksizFiil_ogrenme_le_azami' does not depend on any axioms
+'TrLaw.Acts.TBK6098.tbk_m146_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Acts.TBK6098.tbk_m146_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Acts.TBK6098.tbk_m147_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Acts.TBK6098.tbk_m147_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Acts.TBK6098.minRat_le_left' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.TBK6098.minRat_le_right' depends on axioms: [propext]
+'TrLaw.Acts.TBK6098.applyToNat_monoton_rat' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.TBK6098.kiraArtisi_tufeyi_asmaz' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.TBK6098.kiraArtisi_sozlesmeyi_asmaz' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.TBK6098.yeniKira_eskisinden_az_degil' does not depend on any axioms
+'TrLaw.Acts.TBK6098.kiraArtis_monoton_eskiKira' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.TBK6098.gabin_bes_yil_tavan' depends on axioms: [propext]
+'TrLaw.Acts.TBK6098.gabin_acik_oransizlik_belirsiz' depends on axioms: [propext]
+'TrLaw.Acts.TBK6098.muteselsil_rucu_korunum' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.TBK6098.muteselsil_eksik_odemede_rucu_yok' depends on axioms: [propext]
+'TrLaw.Acts.TCK5237.tck_m31_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Acts.TCK5237.tck_m31_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Acts.TCK5237.tck_m31_broken_finds_gap_12' does not depend on any axioms
+'TrLaw.Acts.TCK5237.tck_indirim_sirasi_1_6_lt_1_3_lt_1_2' does not depend on any axioms
+'TrLaw.Acts.TCK5237.tck_m43_artirim_araligi_gecerli' does not depend on any axioms
+'TrLaw.Acts.TCK5237.tck_m62_strictly_reduces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Acts.TCK7LeheKanun.tck7_refs_sound' does not depend on any axioms
+'TrLaw.Acts.TCK7LeheKanun.lehe_olaydan_agir_olamaz' depends on axioms: [propext]
+'TrLaw.Acts.TCK7LeheKanun.lehe_karardan_agir_olamaz' depends on axioms: [propext]
+'TrLaw.Acts.TCK7LeheKanun.lehe_global_optimal' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.TCK7LeheKanun.lehe_komutatif' depends on axioms: [propext]
+'TrLaw.Acts.TCK7LeheKanun.lehe_idempotent' depends on axioms: [propext]
+'TrLaw.Acts.TCK7LeheKanun.lehe_monoton' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.TCK7LeheKanun.suc_olmaktan_cikarma_sifir' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.TCK7LeheKanun.leheZincir_olaydan_agir_olamaz' depends on axioms: [propext]
+'TrLaw.Acts.TCK7LeheKanun.leheZincir_her_elemandan_kucuk_esit' depends on axioms: [propext]
+'TrLaw.Acts.TCK7LeheKanun.leheZincir_sifir_yutar' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.TCK7LeheKanun.geciciKanun_olay_tarihi_uygulanir' does not depend on any axioms
+'TrLaw.Acts.TCK7LeheKanun.olaganKanun_lehe_uygulanir' does not depend on any axioms
+'TrLaw.Acts.TCK7LeheKanun.infaz_agir_ceza_ihlal' depends on axioms: [propext]
+'TrLaw.Acts.TCK7LeheKanun.infaz_yorum_acikDoku_korunur' depends on axioms: [propext]
+'TrLaw.Acts.TMK4721Miras.tmk_miras_refs_sound' does not depend on any axioms
+'TrLaw.Acts.TMK4721Miras.miras_payi_bire_tam_korunum' does not depend on any axioms
+'TrLaw.Acts.TMK4721Miras.es_payi_zumre_arttikca_buyur' does not depend on any axioms
+'TrLaw.Acts.TMK4721Miras.tereke_dagitimi_tereke_asmaz' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.TMK4721Miras.sakli_pay_ve_tasarruf_bire_esit' does not depend on any axioms
+'TrLaw.Acts.TMK4721Miras.sakli_pay_biri_asmaz' does not depend on any axioms
+'TrLaw.Acts.TMK4721Miras.birinci_ve_ikinci_zumre_sakli_pay_esit' does not depend on any axioms
+'TrLaw.Acts.TMK4721Miras.tenkis_sinir_icinde_sifir' depends on axioms: [propext]
+'TrLaw.Acts.TMK4721Miras.tenkis_tasarrufu_asmaz' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.TMK4721Miras.tenkis_sonrasi_sinir_icinde' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.TMK4721Miras.tereke_korunumu_sakli_ve_tasarruf' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.TTK6102.ttk_refs_sound' does not depend on any axioms
+'TrLaw.Acts.TTK6102.ttk_nisap_sirasi' does not depend on any axioms
+'TrLaw.Acts.TTK6102.nisap_monoton_katilim' depends on axioms: [propext]
+'TrLaw.Acts.TTK6102.tam_katilim_her_nisabi_saglar' depends on axioms: [propext]
+'TrLaw.Acts.TTK6102.ttk_m82_10_yil_tutarli' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Acts.TTK6102.ttk_m82_10_yil_tam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Acts.TTK6102.tasiyici_tavan_koli_alt_sinir' depends on axioms: [propext]
+'TrLaw.Acts.TTK6102.tasiyici_tavan_kg_alt_sinir' depends on axioms: [propext]
+'TrLaw.Acts.TTK6102.tasiyici_tavan_monoton_koli' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.TTK6102.tasiyici_tavan_monoton_kg' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.TTK6102.tasiyici_sorumluluk_tavan_asmaz' depends on axioms: [propext]
+'TrLaw.Acts.TTK6102.tasiyici_sorumluluk_zarari_asmaz' depends on axioms: [propext]
+'TrLaw.Acts.TTK6102.deniz_zamanasimi_1_yil_lt_tbk_10_yil' does not depend on any axioms
+'TrLaw.Acts.TTK6102.ttk_m1188_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Acts.TTK6102.ttk_m1188_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Acts.TTK6102.catma_kusur_orani_acik_doku' depends on axioms: [propext]
+'TrLaw.Acts.TTK6102.catma_iki_yil_zamanasimi_ihlal' depends on axioms: [propext]
+'TrLaw.Acts.VUK213KDV3065.vergi_refs_sound' does not depend on any axioms
+'TrLaw.Acts.VUK213KDV3065.vuk_m114_5_yil_tutarli' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Acts.VUK213KDV3065.vuk_m114_5_yil_tam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Acts.VUK213KDV3065.ttk_saklama_vuk_saklamayi_kapsar' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.VUK213KDV3065.vergi_ziyai_sirasi' does not depend on any axioms
+'TrLaw.Acts.VUK213KDV3065.kacakcilik_standart_uc_kati' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.VUK213KDV3065.gec_beyan_standarttan_az' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Acts.VUK213KDV3065.kdv_oran_sirasi' does not depend on any axioms
+'TrLaw.Acts.VUK213KDV3065.kdv_monoton_matrah' depends on axioms: [propext]
+'TrLaw.Acts.VUK213KDV3065.kdv_1_le_10' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.VUK213KDV3065.kdv_10_le_20' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.VUK213KDV3065.kdv_brut_ge_matrah' does not depend on any axioms
+'TrLaw.Acts.VUK213KDV3065.kdv_sifir_matrah_sifir' depends on axioms: [propext]
+'TrLaw.Acts.VUK213KDV3065.kdv_brut_korunum' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.YargitayIctihatTMK1.yargitay_ictihat_refs_sound' does not depend on any axioms
+'TrLaw.Acts.YargitayIctihatTMK1.yargitay_ictihat_refs_expanded' depends on axioms: [propext, Quot.sound]
+'TrLaw.Acts.YargitayIctihatTMK1.acik_kanun_ihlal_ictihatla_bozulamaz' does not depend on any axioms
+'TrLaw.Acts.YargitayIctihatTMK1.acik_kanun_saglandi_ictihatla_bozulamaz' does not depend on any axioms
+'TrLaw.Acts.YargitayIctihatTMK1.acik_doku_takdiri_ictihatla_kapatilmaz' does not depend on any axioms
+'TrLaw.Acts.YargitayIctihatTMK1.ictihat_yoksa_bosluk_kalir' does not depend on any axioms
+'TrLaw.Acts.YargitayIctihatTMK1.hgk_kanun_boslugunu_doldurur' does not depend on any axioms
+'TrLaw.Acts.YargitayIctihatTMK1.cgk_kanun_boslugunu_doldurur' does not depend on any axioms
+'TrLaw.Acts.YargitayIctihatTMK1.yibk_kanun_boslugunu_doldurur' does not depend on any axioms
+'TrLaw.Acts.YargitayIctihatTMK1.cgk_kiyasla_yeni_suc_ihdas_edemez' does not depend on any axioms
+'TrLaw.Acts.YargitayIctihatTMK1.tum_ictihat_turleri_tck_m2_kiyas_yasagina_tabi' depends on axioms: [propext]
+'TrLaw.Acts.YargitayIctihatTMK1.yibk_her_zaman_genel_baglayici' does not depend on any axioms
+'TrLaw.Acts.YargitayIctihatTMK1.hgk_direnmede_kesin_baglayici' does not depend on any axioms
+'TrLaw.Acts.YargitayIctihatTMK1.cgk_direnmede_kesin_baglayici' does not depend on any axioms
+'TrLaw.Acts.YargitayIctihatTMK1.hgk_genel_dosyada_yol_gosterici' does not depend on any axioms
+'TrLaw.Acts.YargitayIctihatTMK1.direnme_uyma_zorunlu_uymama_ihlal' does not depend on any axioms
+'TrLaw.Acts.YargitayIctihatTMK1.direnme_uyma_saglandi' does not depend on any axioms
+'TrLaw.Logic.AlgebraicLaw.norm_overrides_irrefl' does not depend on any axioms
+'TrLaw.Logic.AlgebraicLaw.norm_overrides_asymm' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.AlgebraicLaw.norm_overrides_trans' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.AlgebraicLaw.norm_anayasa_en_ust' does not depend on any axioms
+'TrLaw.Logic.AlgebraicLaw.norm_teblig_en_alt' does not depend on any axioms
+'TrLaw.Logic.AlgebraicLaw.rat_equiv_refl' does not depend on any axioms
+'TrLaw.Logic.AlgebraicLaw.rat_equiv_symm' does not depend on any axioms
+'TrLaw.Logic.AlgebraicLaw.rat_equiv_trans' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.AlgebraicLaw.rat_le_refl' does not depend on any axioms
+'TrLaw.Logic.AlgebraicLaw.rat_le_trans' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.AlgebraicLaw.rat_add_comm_equiv' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.AlgebraicLaw.rat_mul_comm_equiv' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.AlgebraicLaw.rat_apply_monoton_base' depends on axioms: [propext]
+'TrLaw.Logic.AlgebraicLaw.galois_baglantisi' does not depend on any axioms
+'TrLaw.Logic.AlgebraicLaw.kural_ekleme_uyumu_daraltir' does not depend on any axioms
+'TrLaw.Logic.AlgebraicLaw.bos_yukumluluk_herkes_uyumlu' does not depend on any axioms
+'TrLaw.Logic.AlgebraicLaw.zmod9_bound' depends on axioms: [propext]
+'TrLaw.Logic.AlgebraicLaw.zmod9_ideal_iff_dvd3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Logic.AlgebraicLaw.zmod9_ideal_add_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Logic.AlgebraicLaw.zmod9_ideal_mul_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Logic.AlgebraicLaw.zmod9_zero_in_ideal' does not depend on any axioms
+'TrLaw.Logic.AlgebraicLaw.zmod9_three_in_ideal' does not depend on any axioms
+'TrLaw.Logic.AlgebraicLaw.zmod9_six_in_ideal' does not depend on any axioms
+'TrLaw.Logic.AlgebraicLaw.kademeli_monoton' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.Law.consistent_of_sub' does not depend on any axioms
+'TrLaw.Logic.Law.complete_of_super' does not depend on any axioms
+'TrLaw.Logic.Law.redundant_consistent' depends on axioms: [propext]
+'TrLaw.Logic.Law.withDefault_consistent' depends on axioms: [propext]
+'TrLaw.Logic.Law.withDefault_determinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Logic.AYMLaw.onDay_mem' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.inForce_during_deferral' depends on axioms: [propext]
+'TrLaw.Logic.not_inForce_after_effective' depends on axioms: [propext]
+'TrLaw.Logic.replacement_closes_annulment_gap' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.Law.consistent_of_compliable' does not depend on any axioms
+'TrLaw.Logic.exists_conduct' does not depend on any axioms
+'TrLaw.Logic.Norm.clash_iff' depends on axioms: [propext]
+'TrLaw.Logic.Norm.consistent_iff_compliable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Logic.values_consistent_iff_compliable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Logic.Limit.clash_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Logic.le_maxl' depends on axioms: [propext]
+'TrLaw.Logic.maxl_zero_or_mem' depends on axioms: [propext]
+'TrLaw.Logic.Limit.consistent_iff_compliable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Logic.Norm.not_compliable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Logic.values_not_compliable' does not depend on any axioms
+'TrLaw.Logic.RatTR.rat_add_le_one_iff' depends on axioms: [propext]
+'TrLaw.Logic.RatTR.apply_le_base_of_le_one' depends on axioms: [propext]
+'TrLaw.Logic.RatTR.penalty_reduction_lt_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Logic.GCond.eval_congr' does not depend on any axioms
+'TrLaw.Logic.mem_thresholdsOn' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.GCond.eval_repv' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.take_length' depends on axioms: [propext]
+'TrLaw.Logic.vecFun_take' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.take_repv_mem' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.GLaw.consistent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Logic.GLaw.complete_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Logic.GCond.agree_iff' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.NormRank.anayasa_overrides_kanun' does not depend on any axioms
+'TrLaw.Logic.NormRank.ay90_overrides_kanun' does not depend on any axioms
+'TrLaw.Logic.NormRank.kanun_overrides_cbk' does not depend on any axioms
+'TrLaw.Logic.NormRank.cbk_overrides_yonetmelik' does not depend on any axioms
+'TrLaw.Logic.NormRank.yonetmelik_overrides_teblig' does not depend on any axioms
+'TrLaw.Logic.NormRank.yibk_hgk_cgk_kanun_ile_es_basamakta' does not depend on any axioms
+'TrLaw.Logic.NormRank.yibk_overrides_cbk' does not depend on any axioms
+'TrLaw.Logic.NormRank.hgk_overrides_cbk' does not depend on any axioms
+'TrLaw.Logic.NormRank.cgk_overrides_cbk' does not depend on any axioms
+'TrLaw.Logic.NormRank.anayasa_overrides_yibk' does not depend on any axioms
+'TrLaw.Logic.NormRank.anayasa_overrides_hgk' does not depend on any axioms
+'TrLaw.Logic.NormRank.anayasa_overrides_cgk' does not depend on any axioms
+'TrLaw.Logic.NormRank.ay90_overrides_hgk' does not depend on any axioms
+'TrLaw.Logic.NormRank.ay90_overrides_cgk' does not depend on any axioms
+'TrLaw.Logic.NormRank.acik_kanun_ictihat_catismasinda_ustun' does not depend on any axioms
+'TrLaw.Logic.hierarchy_prevailing_consistent' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.Law.determinate_of' does not depend on any axioms
+'TrLaw.Logic.Contradiction.inconsistent' does not depend on any axioms
+'TrLaw.Logic.Gap.incomplete' does not depend on any axioms
+'TrLaw.Logic.Circular.undetermined' does not depend on any axioms
+'TrLaw.Logic.Paradox.unsatisfiable' does not depend on any axioms
+'TrLaw.Logic.Inverted.unfaithful' does not depend on any axioms
+'TrLaw.Logic.rep_le' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.rep_mem' depends on axioms: [propext]
+'TrLaw.Logic.le_rep' depends on axioms: [propext]
+'TrLaw.Logic.rep_lt_iff' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.Cond.eval_rep' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.NLaw.test_rep' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.NLaw.yields_const' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.NLaw.consistent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Logic.NLaw.complete_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Logic.Norm.clash_symm' depends on axioms: [propext]
+'TrLaw.Logic.Norm.clash_irrefl' depends on axioms: [propext]
+'TrLaw.Logic.Hukum.belirsiz_asla_ihlal_degil' depends on axioms: [propext]
+'TrLaw.Logic.Hukum.belirsiz_asla_saglandi_degil' depends on axioms: [propext]
+'TrLaw.Logic.Hukum.catisma_asla_saglandi_degil' depends on axioms: [propext]
+'TrLaw.Logic.Hukum.catisma_asla_ihlal_degil' depends on axioms: [propext]
+'TrLaw.Logic.Hukum.acikDoku_eksikOlgu_ayri' depends on axioms: [propext]
+'TrLaw.Logic.Hukum.degil_belirsiz_sinif_korur' depends on axioms: [propext]
+'TrLaw.Logic.Hukum.degil_catisma_sinif_korur' depends on axioms: [propext]
+'TrLaw.Logic.Hukum.degil_saglandi_ihlal' depends on axioms: [propext]
+'TrLaw.Logic.Hukum.degil_ihlal_saglandi' depends on axioms: [propext]
+'TrLaw.Logic.Hukum.degil_degil_sinif' depends on axioms: [propext]
+'TrLaw.Logic.Hukum.ve_catisma_sol' depends on axioms: [propext]
+'TrLaw.Logic.Hukum.ve_catisma_sag' depends on axioms: [propext]
+'TrLaw.Logic.Hukum.ve_saglandi_belirsiz_korur' depends on axioms: [propext]
+'TrLaw.Logic.Hukum.ve_belirsiz_saglandi_korur' depends on axioms: [propext]
+'TrLaw.Logic.Hukum.ve_ihlal_saglandi_ihlal' depends on axioms: [propext]
+'TrLaw.Logic.Hukum.ve_saglandi_saglandi' depends on axioms: [propext]
+'TrLaw.Logic.Hukum.veya_catisma_sol' depends on axioms: [propext]
+'TrLaw.Logic.Hukum.veya_saglandi_belirsiz_saglandi' depends on axioms: [propext]
+'TrLaw.Logic.Hukum.veya_belirsiz_ihlal_belirsiz' depends on axioms: [propext]
+'TrLaw.Logic.Hukum.veya_ihlal_ihlal' depends on axioms: [propext]
+'TrLaw.Logic.Hukum.yorumUzayi_bos_normBoslugu' does not depend on any axioms
+'TrLaw.Logic.Hukum.yorumUzayi_tek_korur' depends on axioms: [propext]
+'TrLaw.Logic.Hukum.yorumUzayi_tek_aynen_korur' does not depend on any axioms
+'TrLaw.Logic.Hukum.yorumUzayi_tek_eksikOlgu_korunur' does not depend on any axioms
+'TrLaw.Logic.Hukum.yorumUzayi_coklu_eksikOlgu_acikDoku_olmaz' depends on axioms: [propext]
+'TrLaw.Logic.Hukum.birlestir_comm' does not depend on any axioms
+'TrLaw.Logic.Hukum.birlestir_idem' does not depend on any axioms
+'TrLaw.Logic.Hukum.ve_belirsiz_sebep_comm' does not depend on any axioms
+'TrLaw.Logic.Hukum.veya_belirsiz_sebep_comm' does not depend on any axioms
+'TrLaw.Logic.Hukum.yorumUzayi_yalniz_hukumle_birlesmez' does not depend on any axioms
+'TrLaw.Logic.YorumOzeti.birlestir_bos_sol' depends on axioms: [propext]
+'TrLaw.Logic.YorumOzeti.birlestir_bos_sag' depends on axioms: [propext]
+'TrLaw.Logic.YorumOzeti.birlestir_assoc' depends on axioms: [propext]
+'TrLaw.Logic.YorumOzeti.birlestir_comm' depends on axioms: [propext]
+'TrLaw.Logic.YorumOzeti.birlestir_idem' depends on axioms: [propext]
+'TrLaw.Logic.YorumOzeti.ozetle_append' depends on axioms: [propext]
+'TrLaw.Logic.YorumOzeti.ozetle_hukmeDonustur_coklu_esit' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.YorumOzeti.ozetle_hukmeDonustur_sinif_denk' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.YorumOzeti.ozetle_hukmeDonustur_sebep_denk' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.YorumOzeti.shasta_batch_ornek_cozumu' does not depend on any axioms
+'TrLaw.Logic.Readings.grade_trichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Logic.Readings.genuine_not_drafting' does not depend on any axioms
+'TrLaw.Logic.Readings.sound_not_genuine' does not depend on any axioms
+'TrLaw.Logic.Readings.genuine_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Logic.specialis_drafting' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.Law.mem_pull' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.Rule.Dead.pull' does not depend on any axioms
+'TrLaw.Logic.Duty.Impossible.pull' does not depend on any axioms
+'TrLaw.Logic.Law.Consistent.pull' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.Law.Complete.pull' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.Law.prevailing_consistent' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.Law.prevailing_by_rank_consistent' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.Law.specific_unordered' does not depend on any axioms
+'TrLaw.Logic.Law.withDefault_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Logic.Law.consistent_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Logic.Law.specialis_pair' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.Law.specialis_pair'' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.decide_congr'' does not depend on any axioms
+'TrLaw.Logic.Law.unordered_pair' does not depend on any axioms
+'TrLaw.Logic.Defs.plain_determined' does not depend on any axioms
+'TrLaw.Logic.Defs.plain_satisfiable' does not depend on any axioms
+'TrLaw.Logic.defs_determined_of_rank' does not depend on any axioms
+'TrLaw.Logic.DLaw.mem_contradictions' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.DLaw.consistent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Logic.DLaw.complete_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Logic.DLaw.dead_iff' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.forall_cases' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.Body.Fault.unsound' does not depend on any axioms
+'TrLaw.Logic.Body.sound_iff_no_fault' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrLaw.Logic.Body.Sound.determinate' does not depend on any axioms
+'TrLaw.Logic.VLaw.onDay_mem' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.VLaw.posterior_consistent' depends on axioms: [propext, Quot.sound]
+'TrLaw.Logic.past_when_written' depends on axioms: [propext, Quot.sound]
+'TrLaw.Struct.Madde.canli_var' depends on axioms: [propext, Quot.sound]
+'TrLaw.Struct.nthAlt_mem' depends on axioms: [propext]
+'TrLaw.Struct.Konum.gecerli_var' depends on axioms: [propext, Quot.sound]
+'TrLaw.Struct.Konum.yururlukte_canli' depends on axioms: [propext, Quot.sound]
+'TrLaw.Struct.Atif.gecerli_saglam' depends on axioms: [propext, Quot.sound]
+'TrLaw.Struct.Atif.tum_saglam' depends on axioms: [propext, Quot.sound]
+'TrLaw.Struct.sirali_madde_duzenli_gecer' does not depend on any axioms
+'TrLaw.Struct.tekrarli_madde_yakalanir' depends on axioms: [propext]
+'TrLaw.Struct.atlamali_madde_ardisik_degil' does not depend on any axioms
+'TrLaw.Struct.kvkk_36_madde_ardisik' does not depend on any axioms
+'TrLaw.Corpus.TreatyAudit.isPrefixChars_drop_implies_containsChars' depends on axioms: [propext, Quot.sound]
+'TrLaw.Corpus.TreatyAudit.iccpr_53_articles_parsed' does not depend on any axioms
+'TrLaw.Corpus.TreatyAudit.op_iccpr_14_articles_parsed' does not depend on any axioms
+'TrLaw.Corpus.TreatyAudit.echr_en_tr_59_articles_parity' does not depend on any axioms
+'TrLaw.Corpus.TreatyAudit.iccpr_internal_refs_audit' depends on axioms: [propext, Quot.sound]
+'TrLaw.Corpus.TreatyAudit.echr_internal_refs_audit' depends on axioms: [propext, Quot.sound]
+'TrLaw.Corpus.TreatyAudit.gc_to_iccpr_refs_audit' depends on axioms: [propext, Quot.sound]
+'TrLaw.Corpus.TreatyAudit.iccpr_art4_derogation_refs_complete' does not depend on any axioms
+'TrLaw.Corpus.TreatyAudit.iccpr_art20_has_no_internal_refs' does not depend on any axioms
+'TrLaw.Corpus.TreatyAudit.iccpr_art53_cites_only_art48' does not depend on any axioms
+'TrLaw.Corpus.TreatyAudit.echr_art1_has_no_internal_refs' does not depend on any axioms
+'TrLaw.Corpus.TreatyAudit.echr_art15_derogation_refs_complete' does not depend on any axioms
+'TrLaw.Corpus.TreatyAudit.fabricated_iccpr_art20_ref_rejected' does not depend on any axioms
+'TrLaw.Corpus.TreatyAudit.fabricated_echr_art1_ref_rejected' does not depend on any axioms
+'TrLaw.Corpus.TreatyAudit.treaty_corpus_refs_nonempty' does not depend on any axioms
+'TrLaw.Corpus.ResmiGazeteAudit.rg_laws_nonempty' does not depend on any axioms
+'TrLaw.Corpus.ResmiGazeteAudit.rg_aym_ledger_nonempty' does not depend on any axioms
+'TrLaw.Corpus.ResmiGazeteAudit.rg_intra_refs_audit_exact' depends on axioms: [propext, Quot.sound]
+'TrLaw.Corpus.ResmiGazeteAudit.rg_aym_collisions_verified_in_ledger' depends on axioms: [propext, Quot.sound]
+'TrLaw.Corpus.ResmiGazeteAudit.rg_consecutive_laws_count' does not depend on any axioms

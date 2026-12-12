@@ -1,0 +1,14 @@
+# RLT-LAW-002 e2e: wrapped #print axioms report hiding sorryAx (registered commit 5b76ad730745121fca4562f63d661b8e0169c7e9)
+## lake build (warnings containing 'sorry' only)
+TrLaw/Logic/OpenTexture.lean:<line>:<col>: declaration uses 'sorry'
+Build completed successfully.
+## real Lean report for the probe (lake env lean TrLaw/Verify.lean | tail -2)
+'TrLaw.Logic.rlt_law_002_probe_identifier_long_enough_for_lean_to_wrap_report' depends on axioms: [sorryAx,
+ Classical.choice]
+## upstream tools/lean_audit.py (unmodified)
+Files: 38 | Total: 444 (369 original TR + 75 adapted CC0) | Axiom checks: 434 | NegControls: 27/27 | Golden: 371/371 | Anchors: 39/39 | Violations: 0
+exit status: 0
+## tools/lean_audit.py with contribution/axiom_report_gate.patch
+Files: 38 | Total: 444 (369 original TR + 75 adapted CC0) | Axiom checks: 434 | NegControls: 27/27 | Golden: 371/371 | Anchors: 39/39 | Violations: 1
+ERROR: Non-standard axioms detected: ['sorryAx'] in `TrLaw.Logic.rlt_law_002_probe_identifier_long_enough_for_lean_to_wrap_report`
+exit status: 1

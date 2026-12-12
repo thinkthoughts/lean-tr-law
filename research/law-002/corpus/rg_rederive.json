@@ -1,0 +1,53 @@
+{
+ "schema": "rlt-law-002/rg_rederive/v1",
+ "hf_dataset": "morfagen/ResmiGazete_Jsonl",
+ "hf_revision": "03b69066e0bb0d651a336ed24620bdbe43ed866d",
+ "files": [
+  {
+   "year": 2022,
+   "bytes": 100573663,
+   "sha256": "3f698bd5c8978aba3af5c4bb745496af789aaae2775f1d3fd2f97b4e1026b919"
+  },
+  {
+   "year": 2023,
+   "bytes": 124291273,
+   "sha256": "23aa4c51aa7e37ef4bb890f134713afab2876247856886e71768fe0617f2c332"
+  },
+  {
+   "year": 2024,
+   "bytes": 129108118,
+   "sha256": "f1a781871a62b448871e48e48791f7821a221643baaaf31edbd92a4f4d317d49"
+  },
+  {
+   "year": 2025,
+   "bytes": 101022713,
+   "sha256": "c205f1a2df0b05d38a1755f08227fae43aa326dd97ffdba73bd464b197fa4a8c"
+  },
+  {
+   "year": 2026,
+   "bytes": 77609544,
+   "sha256": "6dc5dea1bbdfacdf01e344ad03d4c611a999ba71249b016b3feb7a655036dd1a"
+  }
+ ],
+ "records_per_year": {
+  "2022": 3662,
+  "2023": 3369,
+  "2024": 3097,
+  "2025": 3293,
+  "2026": 2967
+ },
+ "json_records_per_year": {
+  "2022": 3662,
+  "2023": 3369,
+  "2024": 3097,
+  "2025": 3293,
+  "2026": 2967
+ },
+ "records_parity": true,
+ "derived_laws": 250,
+ "lean_laws": 250,
+ "lean_laws_reproduced_exactly": 250,
+ "lean_laws_with_different_articles": [],
+ "lean_laws_not_found": [],
+ "derived_laws_not_in_lean": []
+}

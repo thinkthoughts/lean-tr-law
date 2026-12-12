@@ -1,0 +1,679 @@
+{
+ "schema": "rlt-law-002/source_registration/v1",
+ "registered_commit": "5b76ad730745121fca4562f63d661b8e0169c7e9",
+ "registered_subject": "feat(OpenTexture): prove Shasta batch non-compositionality & O(1) 6-bit YorumOzeti monoid homomorphism",
+ "registered_commit_date": "2026-12-12T17:32:07+03:00",
+ "prior_rlt_law_001_source": "f4612836a857dbeb182e958987fbe898bc8335a9",
+ "package_version": {
+  "lakefile.toml": "0.3.3",
+  "CITATION.cff": "0.4.1"
+ },
+ "lean_toolchain": "leanprover/lean4:v4.21.0",
+ "lake_packages": [],
+ "lake_packages_prior": [],
+ "tracked_files": 110,
+ "tracked_tree_sha256": "1ecd7e0c932cb87793d55aa9e5450596e07dc2de8c836fbb240221117bce6488",
+ "history_since_prior": [
+  {
+   "commit": "6f30067c130cde8b4dd65a820387475fbf900db4",
+   "author": "pCwOrM",
+   "date": "2026-12-12T11:41:53+03:00",
+   "subject": "fix(OpenTexture): preserve singleton & multi-reading BelirsizlikSebebi (credit @promptitative) + dedicated mfurkanakinci card",
+   "files_changed": 18,
+   "lean_modules": [
+    "M\tTrLaw/Eval.lean",
+    "M\tTrLaw/Logic/OpenTexture.lean",
+    "M\tTrLaw/Verify.lean"
+   ]
+  },
+  {
+   "commit": "c857db75cf0d4df708748dc0617b5479ed98264c",
+   "author": "pCwOrM",
+   "date": "2026-12-12T11:51:32+03:00",
+   "subject": "fix(OpenTexture,Yargitay): commutative BelirsizlikSebebi join + universal TCK m.2/3 analogy bar",
+   "files_changed": 19,
+   "lean_modules": [
+    "M\tTrLaw/Acts/YargitayIctihatTMK1.lean",
+    "M\tTrLaw/Eval.lean",
+    "M\tTrLaw/Logic/OpenTexture.lean",
+    "M\tTrLaw/Verify.lean"
+   ]
+  },
+  {
+   "commit": "106b1b4470c440e94c69a4711ae4a88ad5324d1d",
+   "author": "pCwOrM",
+   "date": "2026-12-12T12:33:19+03:00",
+   "subject": "docs: remove self-rating rubric labels and state hand-written provision scope plainly",
+   "files_changed": 10,
+   "lean_modules": []
+  },
+  {
+   "commit": "a19730d9ed8c33f43d387ec81c2f500c73eb77e5",
+   "author": "pCwOrM",
+   "date": "2026-12-12T12:59:19+03:00",
+   "subject": "feat(v0.4.0): real ResmiGazete_Jsonl (2022-2026) & UN/ECHR treaty PDF corpus parsing + Lean 4 audits",
+   "files_changed": 27,
+   "lean_modules": [
+    "M\tTrLaw.lean",
+    "A\tTrLaw/Corpus/ResmiGazeteAudit.lean",
+    "A\tTrLaw/Corpus/TreatyAudit.lean",
+    "M\tTrLaw/Verify.lean"
+   ]
+  },
+  {
+   "commit": "3f50a2b404b812ac3823dd234e28be41275faa28",
+   "author": "pCwOrM",
+   "date": "2026-12-12T13:23:08+03:00",
+   "subject": "fix(v0.4.0): separate standalone/amendment RG laws, norm-review AYM E/K, and remove techniques_evidenced",
+   "files_changed": 8,
+   "lean_modules": [
+    "M\tTrLaw/Corpus/ResmiGazeteAudit.lean"
+   ]
+  },
+  {
+   "commit": "82f03397d380e68ac8e800d092e992092981f8b5",
+   "author": "pCwOrM",
+   "date": "2026-12-12T14:30:10+03:00",
+   "subject": "docs: add 1200x630 Open Graph and Twitter summary_large_image card for GitHub Pages",
+   "files_changed": 6,
+   "lean_modules": []
+  },
+  {
+   "commit": "03da2499ca50f15eea4e03c7bde7300990b9b7c7",
+   "author": "pCwOrM",
+   "date": "2026-12-12T14:56:40+03:00",
+   "subject": "fix(TreatyAudit): source-grounded treaty cross-references & strict PDF slicing (v0.4.1, closes #1)",
+   "files_changed": 23,
+   "lean_modules": [
+    "A\tNegativeControls/NC26_TreatyFakeIccprRefFalse.lean",
+    "A\tNegativeControls/NC27_TreatyFakeEchrRefFalse.lean",
+    "M\tTrLaw/Corpus/TreatyAudit.lean",
+    "M\tTrLaw/Verify.lean"
+   ]
+  },
+  {
+   "commit": "99a9d4b523e7cc051b700719aefc1a6e5d35d62b",
+   "author": "pCwOrM",
+   "date": "2026-12-12T15:21:08+03:00",
+   "subject": "chore(audit): 100% public axiom coverage (422/422), 250-law RG parity, 4-channel catalog & ecosystem sync",
+   "files_changed": 20,
+   "lean_modules": [
+    "M\tTrLaw/Corpus/ResmiGazeteAudit.lean",
+    "M\tTrLaw/Logic/OpenTexture.lean",
+    "M\tTrLaw/Verify.lean"
+   ]
+  },
+  {
+   "commit": "5b76ad730745121fca4562f63d661b8e0169c7e9",
+   "author": "pCwOrM",
+   "date": "2026-12-12T17:32:07+03:00",
+   "subject": "feat(OpenTexture): prove Shasta batch non-compositionality & O(1) 6-bit YorumOzeti monoid homomorphism",
+   "files_changed": 18,
+   "lean_modules": [
+    "M\tTrLaw/Logic/OpenTexture.lean",
+    "M\tTrLaw/Verify.lean"
+   ]
+  }
+ ],
+ "changed_trlaw_modules": [
+  {
+   "status": "M",
+   "path": "TrLaw/Acts/YargitayIctihatTMK1.lean"
+  },
+  {
+   "status": "A",
+   "path": "TrLaw/Corpus/ResmiGazeteAudit.lean"
+  },
+  {
+   "status": "A",
+   "path": "TrLaw/Corpus/TreatyAudit.lean"
+  },
+  {
+   "status": "M",
+   "path": "TrLaw/Eval.lean"
+  },
+  {
+   "status": "M",
+   "path": "TrLaw/Logic/OpenTexture.lean"
+  },
+  {
+   "status": "M",
+   "path": "TrLaw/Verify.lean"
+  }
+ ],
+ "changed_verification_infrastructure": [
+  {
+   "status": "A",
+   "path": "NegativeControls/NC26_TreatyFakeIccprRefFalse.lean"
+  },
+  {
+   "status": "A",
+   "path": "NegativeControls/NC27_TreatyFakeEchrRefFalse.lean"
+  },
+  {
+   "status": "M",
+   "path": "REPRODUCE.md"
+  },
+  {
+   "status": "M",
+   "path": "TrLaw/Eval.lean"
+  },
+  {
+   "status": "M",
+   "path": "TrLaw/Verify.lean"
+  },
+  {
+   "status": "M",
+   "path": "tests/test_lean_tr_law.py"
+  },
+  {
+   "status": "M",
+   "path": "tests/test_ui_e2e.py"
+  },
+  {
+   "status": "A",
+   "path": "tools/build_rg_corpus_audit.py"
+  },
+  {
+   "status": "A",
+   "path": "tools/build_treaty_corpus.py"
+  },
+  {
+   "status": "M",
+   "path": "tools/data_connectors.py"
+  },
+  {
+   "status": "M",
+   "path": "tools/lean_audit.py"
+  },
+  {
+   "status": "M",
+   "path": "tools/verify_golden.py"
+  }
+ ],
+ "python_third_party_imports": [
+  "gunes_tr_law_parser",
+  "playwright",
+  "pypdf",
+  "pytest"
+ ],
+ "python_third_party_imports_new": [
+  "pypdf"
+ ],
+ "issue_references": [
+  "1"
+ ],
+ "source_manifest": [
+  {
+   "path": ".github/workflows/ci.yml",
+   "sha256": "e10de2288f5dbce7be7f5aef8c8fa51240b0465e53e6cb0751c966d9b1c7fa23"
+  },
+  {
+   "path": ".gitignore",
+   "sha256": "37d7c810c29d24f0d066ab1b8ad2d484a6151a94be11283ac0cd134bca5350ce"
+  },
+  {
+   "path": "CITATION.cff",
+   "sha256": "5115c11e09646fc73fda3cfbf73f1d173a4d5e66c6cadf38a12b4336410b71a0"
+  },
+  {
+   "path": "LICENSE",
+   "sha256": "af85751dd68b2ac83adbedbb14c265460fd4f02beb679e3fd5b649acf12aadda"
+  },
+  {
+   "path": "NOTICE",
+   "sha256": "9b43347401b1bb62d5fe62c74387527e2f0aa5940fc552065c4cb4579d81a3f6"
+  },
+  {
+   "path": "NegativeControls/NC01_TckUnder12Liable.lean",
+   "sha256": "92882aa7c74351ed11aa386306e60b4409d195e96bfcc825bf646985db6a5bcf"
+  },
+  {
+   "path": "NegativeControls/NC02_CbkOverridesKanun.lean",
+   "sha256": "1394c99e7fdcdbfa520f7ae7566b7fef5a68191d32a61f24e1fc9714642f3ef8"
+  },
+  {
+   "path": "NegativeControls/NC03_KanunOverridesAy90.lean",
+   "sha256": "7778ae8a38c4e1ce5218049fcd4656bd5d1211e3e8870b0e8df961f4ac928090"
+  },
+  {
+   "path": "NegativeControls/NC04_AymDeferral367Days.lean",
+   "sha256": "3b6a4c001884b3b29a31987fc6a60bb17c12e8f5917d870c503d6914cdb49a1a"
+  },
+  {
+   "path": "NegativeControls/NC05_OpenTextureCollapsedToViolation.lean",
+   "sha256": "9073d7da4127db4a93d021fb2e6ffc11f751b531a2186cae49ec579604b385ba"
+  },
+  {
+   "path": "NegativeControls/NC06_IsKanunuAge50Floor14Days.lean",
+   "sha256": "25e28bbbae54973e55fc112b95861aa257c230200e33155bad66f734e677b21c"
+  },
+  {
+   "path": "NegativeControls/NC07_IsKanunu40MonthsNotice14Days.lean",
+   "sha256": "9edb4365dc53a407736264ccbfee49523d8594e97ba8c83364d4aa64d2695491"
+  },
+  {
+   "path": "NegativeControls/NC08_OvertimeReducesWage.lean",
+   "sha256": "2043a9d7b449bf8f12b7068b82b1291bb6af134a9e271f710657b72503d0158f"
+  },
+  {
+   "path": "NegativeControls/NC09_TbkLeaseExceedsTufe.lean",
+   "sha256": "dadcd416ae0311e88f305c73d24169f6c28f0e947dc895e8cee3e5f002ddfeea"
+  },
+  {
+   "path": "NegativeControls/NC10_Vuk5YearsSatisfiesTtk10Years.lean",
+   "sha256": "94474cde0adfe9d94df97482531fc263bc82d08f060ffd26e42399faec977011"
+  },
+  {
+   "path": "NegativeControls/NC11_Kdv20LessThan10.lean",
+   "sha256": "8d8e0590665e6232209015c8c9f83d38bd29a028dca6a28678ef6e3c4870750a"
+  },
+  {
+   "path": "NegativeControls/NC12_TkhkWithdrawalDeniedDay10.lean",
+   "sha256": "9d332c13b092185a383cbc1ab48e9f1af55db13bb09c12cc8b368d28e0ddd0e6"
+  },
+  {
+   "path": "NegativeControls/NC13_MirasShareSumNotOne.lean",
+   "sha256": "815de3f38ef24366d385d35667ff959373a14ff1235542d7f95f0e8ac6d08687"
+  },
+  {
+   "path": "NegativeControls/NC14_Tck7HarsherLawPicked.lean",
+   "sha256": "2831a54a6c863d795e900c676bacec5d4254932b016547147a71a9a2117f7a8b"
+  },
+  {
+   "path": "NegativeControls/NC15_AnayasaM90ActiveIn2000.lean",
+   "sha256": "36f6218c3f5edc8a70fc2e16a5a12406d1ac493144666d349a5db9f5393f2ebb"
+  },
+  {
+   "path": "NegativeControls/NC16_HmkOct29NoRollover.lean",
+   "sha256": "be1df43cb0d2829280e259e1b6655fe3fce3a868c4a492312e878a45f51af07d"
+  },
+  {
+   "path": "NegativeControls/NC17_OpinionDerogationFalse.lean",
+   "sha256": "1ce58ad1e8ba73277dd5305e542503eba90bfb5a21a3eb390e7294fa7729d3ad"
+  },
+  {
+   "path": "NegativeControls/NC18_Protocol15SixMonthAfter2022False.lean",
+   "sha256": "a58c743d43d8389f59bf50d03db74aafbf88c482326aca42a1872e6cb34b56f5"
+  },
+  {
+   "path": "NegativeControls/NC19_GC29NonDerogableSubsetReversedFalse.lean",
+   "sha256": "d2b815cdb8df8e3d250aa09c6e91b729f8d99bd280f913f8e7c3c0f791dcf324"
+  },
+  {
+   "path": "NegativeControls/NC20_Art8ProportionalityCollapsedToViolationFalse.lean",
+   "sha256": "c32ace057fcdf0fef4022266d0838931d72e72aef1e5261be8174a3f0a3e4e15"
+  },
+  {
+   "path": "NegativeControls/NC21_HgkOverridesAnayasaFalse.lean",
+   "sha256": "2b79bfa5d8548ebdd055438a67cf1894e0efbea08aaf6e576a071011f328fa02"
+  },
+  {
+   "path": "NegativeControls/NC22_CbkOverridesHgkFalse.lean",
+   "sha256": "a68602e06cd29ac286ad20ec1fc40c01a89d83a7e7a10188f5f4454cfaba6c70"
+  },
+  {
+   "path": "NegativeControls/NC23_CgkCreatesCrimeByAnalogyFalse.lean",
+   "sha256": "2e8b83c2e99eb19a36686dc914ebf92763a5c97779619f4dc580ff33a14215db"
+  },
+  {
+   "path": "NegativeControls/NC24_HgkOverridesExplicitStatuteFalse.lean",
+   "sha256": "509d37671605d01ca984f5879247a95fdc873a46bf3c7358f5821918bdafe4d6"
+  },
+  {
+   "path": "NegativeControls/NC25_DuplicateArticleNumberingFalse.lean",
+   "sha256": "db4f10b2cdb4ab07c1708aa4feb8164e0374ec37b2c55fd12461a04ba2091991"
+  },
+  {
+   "path": "NegativeControls/NC26_TreatyFakeIccprRefFalse.lean",
+   "sha256": "9fb167a950ad34ded860c55dc56e6f43dfeedddebced9d6b3e597ea493b75c89"
+  },
+  {
+   "path": "NegativeControls/NC27_TreatyFakeEchrRefFalse.lean",
+   "sha256": "32524994d5e4fe00c346e3fdbd840f5cb235d236345dd5070347fb5cc97f68d1"
+  },
+  {
+   "path": "README.md",
+   "sha256": "00a61094cd93b56a2ae3e5e0a4b1da642fbccb081bc51edf4a7d76f3da1ef143"
+  },
+  {
+   "path": "README_TR.md",
+   "sha256": "73750da80651f1790d8efdbebdea57a7282b49eaa4577ab6cfd11f3271625ca1"
+  },
+  {
+   "path": "REPRODUCE.md",
+   "sha256": "91b4936e07c66bcf66fdb8d303343e9b2ca8f8037cc23a3b4b8efea514a90ed3"
+  },
+  {
+   "path": "SECURITY.md",
+   "sha256": "ace37cdee5a48f35e0d141eb57a7ca7887f3d9464ee46b5e145b2877eba166a1"
+  },
+  {
+   "path": "TrLaw.lean",
+   "sha256": "2a80be7afc8e983cf0a3b6b621aad026f334af7b7090c1bed8c8d5b4d64a92ab"
+  },
+  {
+   "path": "TrLaw/Acts/Anayasa1982.lean",
+   "sha256": "0f52b0bb3a2d5be12a7f200fdd75f06ba80cc602812ba6ead6fababb53ccc4b7"
+  },
+  {
+   "path": "TrLaw/Acts/AnayasaM90AIHS.lean",
+   "sha256": "877602dc061be3bb987080fd32b35a9fa8fc1a3b9bf438443ed855e9b9b61d18"
+  },
+  {
+   "path": "TrLaw/Acts/AnayasaReplay.lean",
+   "sha256": "f969bbdeec0f85ccecc41285ef8c60455da367bca52e9314363e744a47c6e47b"
+  },
+  {
+   "path": "TrLaw/Acts/FSEK5846TKHK6502.lean",
+   "sha256": "76293c90c6b9979eca3ddcdf8557f50189d5f3b4a3938dc9f249cd5bb0688401"
+  },
+  {
+   "path": "TrLaw/Acts/HumanRightsTreatyBody.lean",
+   "sha256": "0a042f294db54f8628fd68e9371404b33deed04fe96ecf9f1748e1b564213967"
+  },
+  {
+   "path": "TrLaw/Acts/IsKanunu4857.lean",
+   "sha256": "fead433cbc4cd6ac974aa34016d07d919ebcfdd51d5a638906fea394238f78eb"
+  },
+  {
+   "path": "TrLaw/Acts/KVKK6698.lean",
+   "sha256": "1473bee395b6f11056e76eb216eef19d2ebd3e54e4145e6d23e8b7e096f24ebd"
+  },
+  {
+   "path": "TrLaw/Acts/SurelerHMK6100.lean",
+   "sha256": "393f05c525399bd6f048ad05119520fe4dbd87343686e1b522b73a0f32c3213c"
+  },
+  {
+   "path": "TrLaw/Acts/TBK6098.lean",
+   "sha256": "ca42877bad5467af96abe10570baa6ec24a5ec38c1697489056b28de0911fac7"
+  },
+  {
+   "path": "TrLaw/Acts/TCK5237.lean",
+   "sha256": "4d83ed11b1bfc8c6e1e03888679eb267786007b83b03e98f994d413cb0915459"
+  },
+  {
+   "path": "TrLaw/Acts/TCK7LeheKanun.lean",
+   "sha256": "8910c324baea62c5c0c39923804d2a84dafa71ed9ee4920a7eba81adf0e070b1"
+  },
+  {
+   "path": "TrLaw/Acts/TMK4721Miras.lean",
+   "sha256": "0ea31ed2f4abc55cf585f8c6c66242a4388a3a92ce04df46289a58671a7d73ff"
+  },
+  {
+   "path": "TrLaw/Acts/TTK6102.lean",
+   "sha256": "487490e78891ab21a55464c4d88f2df0b02d65a3192575acd3fc10ea1f39c89d"
+  },
+  {
+   "path": "TrLaw/Acts/VUK213KDV3065.lean",
+   "sha256": "c6284f4bcd986922b0dc1406e133f680e599920a9c0fa32dba7e71be2d0cfc4e"
+  },
+  {
+   "path": "TrLaw/Acts/YargitayIctihatTMK1.lean",
+   "sha256": "36de46e9f2488d8fc26f69f9bd64e3b7980f17293bd3960c27f84056c63a305c"
+  },
+  {
+   "path": "TrLaw/Corpus/ResmiGazeteAudit.lean",
+   "sha256": "3f27446cb8861b2a70827916908548290a7b046fb3fd2a6fbb951bacc17871c6"
+  },
+  {
+   "path": "TrLaw/Corpus/TreatyAudit.lean",
+   "sha256": "bcae8eb0b3ac3ec8f795775432fa22802bcc39879b63846210d121c17d908ffc"
+  },
+  {
+   "path": "TrLaw/Eval.lean",
+   "sha256": "6aa91d82a3285930b988a486389f2181d6ca44371a66fccf8e65bc963576085c"
+  },
+  {
+   "path": "TrLaw/Logic/AYM.lean",
+   "sha256": "8429f3d1402fa9c22a9bd54d2e047e2aeb68517728cde284169f46c7bf5463d3"
+  },
+  {
+   "path": "TrLaw/Logic/AlgebraicLaw.lean",
+   "sha256": "25e308e76479304f43bf687bcab511067cc48a502d843a52453ff853a2e001c9"
+  },
+  {
+   "path": "TrLaw/Logic/Amend.lean",
+   "sha256": "1afcbc65ed9a02748ac5b3cf7019232b49d5223504c3307055202ea1b48b485a"
+  },
+  {
+   "path": "TrLaw/Logic/Comply.lean",
+   "sha256": "8044ab1ab8dac29924052556d15eaed0b5b3d2bb8d250e439750008f5592410f"
+  },
+  {
+   "path": "TrLaw/Logic/DeonticTR.lean",
+   "sha256": "1c5ca1ce4715a76ebbae8981d4df79bc02a6888e1135832bb1c8f5a09a73aab9"
+  },
+  {
+   "path": "TrLaw/Logic/Grid.lean",
+   "sha256": "c2f7ad692ec3ef96c523194a25caeb15c37ebbe2dc0393c0e0d62aa72ea8806c"
+  },
+  {
+   "path": "TrLaw/Logic/Hierarchy.lean",
+   "sha256": "b1106dca2bcde693cf543f1fb99084776bb1736897eed4b20cd78e573dd69cf5"
+  },
+  {
+   "path": "TrLaw/Logic/Law.lean",
+   "sha256": "ef9fb1ee1c7aa13005e510fabfce35cfd39daa8b6da491e0a38d4cef289fa093"
+  },
+  {
+   "path": "TrLaw/Logic/Measure.lean",
+   "sha256": "8754b45cde7c76644fdf39ff207aafcc602071315d8a7289f6110fd75dad60b5"
+  },
+  {
+   "path": "TrLaw/Logic/Norm.lean",
+   "sha256": "94582af113afa8b8692e60dc153158428199f15687d0f0a94fac2307a84b9133"
+  },
+  {
+   "path": "TrLaw/Logic/OpenTexture.lean",
+   "sha256": "742677c0020f82b0aea97d32e41ee8a64d3b8ee1f2308c9268dda12e85a4d10a"
+  },
+  {
+   "path": "TrLaw/Logic/Reading.lean",
+   "sha256": "22bc287635511c66b7b9014116f8cc4e2e62f9b6f257aa697642458132c76898"
+  },
+  {
+   "path": "TrLaw/Logic/Refine.lean",
+   "sha256": "03e9061618bd4f2467cfdff8b8d6a610e8bd04d89c52bddc9d68b37d194667a8"
+  },
+  {
+   "path": "TrLaw/Logic/Resolution.lean",
+   "sha256": "aea30e83faeaedfd66605b61000d94857b940e06cb0268d4cce872190ad0b31f"
+  },
+  {
+   "path": "TrLaw/Logic/Search.lean",
+   "sha256": "d5021c48ebdcc66e34b5f5ba7cdef9ae86b5be344f3f471f73fbadd394c59efa"
+  },
+  {
+   "path": "TrLaw/Logic/Sound.lean",
+   "sha256": "6ee2a9196d778a1c700d25134289207ebaf657a09b9990aeb951d47e420d6f7e"
+  },
+  {
+   "path": "TrLaw/Logic/Time.lean",
+   "sha256": "24cf2cdfe1b1cae6135d1c545f6aa7b670cf6a0fd6e5e7436883209626fb86b0"
+  },
+  {
+   "path": "TrLaw/Logic/Unify.lean",
+   "sha256": "85b40a14182201cdfcc85df1903769d31348c96cec795dfc3312ff7506169814"
+  },
+  {
+   "path": "TrLaw/Struct/Basic.lean",
+   "sha256": "c98a6273c26373542a4cda47f4ff66d8dca3350d49e35458867183bcccf54a8f"
+  },
+  {
+   "path": "TrLaw/Verify.lean",
+   "sha256": "badfcd5f5329fa2ed7132f63ad9cf797fcb01b4abca2660a471d368bfd3b1306"
+  },
+  {
+   "path": "WHAT_LEAN_PROVES.md",
+   "sha256": "a3de1e5c09cc51fb7ff7049917ffdcb130020fd94ab7bbdba9b222cb8cc66abe"
+  },
+  {
+   "path": "data/rg_corpus_audit.json",
+   "sha256": "344fbd0d4e167a004ffdc45557d197cd6208901f2e36b481d77fb56cc3e7b966"
+  },
+  {
+   "path": "data/source_anchors.json",
+   "sha256": "50a6f961bffefeef1e8f657b6feb87c2cb70d005efff1ad9fb5984ff526df5a9"
+  },
+  {
+   "path": "data/treaty_corpus_audit.json",
+   "sha256": "bd59f9e324008248c8ced27d040a9a04f1d49884983eff901a9c67b9966c63b8"
+  },
+  {
+   "path": "docs/LEAN4_ECOSYSTEM_PROOFS.md",
+   "sha256": "e6ae6e46a133032b1dc7f0f724f44bece60f1757f70ff331bd2ed404121ecaf8"
+  },
+  {
+   "path": "docs/assets/og-card.png",
+   "sha256": "0c4c6bd7dab5f2a3ed9f1e8825c21ff99c83872224542c2b6aad72d70bb38831"
+  },
+  {
+   "path": "docs/css/portal.css",
+   "sha256": "c8b81582a66253ab5dfc983a8815587ea869d5039fa02d18c0cf0770645ea8be"
+  },
+  {
+   "path": "docs/ecosystem.html",
+   "sha256": "c5991332b5f05fe97ae999ed5a8f3b22ca9695df44c1a1e75df3c4c56b51076e"
+  },
+  {
+   "path": "docs/golden_vectors_report.json",
+   "sha256": "cb42bb536ae09ba384eb995aa64f624c8dd5ec3540c7cae462bce929dfa0deae"
+  },
+  {
+   "path": "docs/halk-dili.html",
+   "sha256": "5c5007b7dac77c306ccd0c065bf5bf77295dd510496b7f0e04065c40eb950af3"
+  },
+  {
+   "path": "docs/index.html",
+   "sha256": "1b5549b56124956028f0516d6abed7daa24e544fd37cd9a23088835a9c714f22"
+  },
+  {
+   "path": "docs/js/nav.js",
+   "sha256": "3280a343cf77eb5248c0a4f3d694388c850602883eae0f2a3f8995be3623f047"
+  },
+  {
+   "path": "docs/js/studio.js",
+   "sha256": "208ea76966458ba73b7f1c0ea9ebfcf3836b9d403710c33763ea114053bff209"
+  },
+  {
+   "path": "docs/js/system2_router.js",
+   "sha256": "88a2d79eb99f9a883c9fa53b53931098b2f5a7f66a677499c27001d67c6785ad"
+  },
+  {
+   "path": "docs/kilavuz.html",
+   "sha256": "7b61445b7609f4efaa50ddbfbbcd5c081d90c6be81d99db96665b28e6de4dc70"
+  },
+  {
+   "path": "docs/lean4_theorem_registry.json",
+   "sha256": "222eb97253e9de399cef013d3aa047ad5b27ad589e927412ed5279f1fa1115a4"
+  },
+  {
+   "path": "docs/rg_corpus_audit.json",
+   "sha256": "344fbd0d4e167a004ffdc45557d197cd6208901f2e36b481d77fb56cc3e7b966"
+  },
+  {
+   "path": "docs/source_anchors.json",
+   "sha256": "50a6f961bffefeef1e8f657b6feb87c2cb70d005efff1ad9fb5984ff526df5a9"
+  },
+  {
+   "path": "docs/teknoloji.html",
+   "sha256": "d5f0138fc0cb93a0521548bcb1e4639d1c616d478682d1b6ad63201c5cb60a2b"
+  },
+  {
+   "path": "docs/theorem_catalog.json",
+   "sha256": "31073e65cf3c6eee2be7f428383fb730859bace367028dc5515ffe167229fe23"
+  },
+  {
+   "path": "docs/treaty_corpus_audit.json",
+   "sha256": "bd59f9e324008248c8ced27d040a9a04f1d49884983eff901a9c67b9966c63b8"
+  },
+  {
+   "path": "docs/verified_metrics.json",
+   "sha256": "a1ad886b0bb448fa069dc97b9dd93764a89d6d022e79225bbbac993c8133ff8f"
+  },
+  {
+   "path": "lake-manifest.json",
+   "sha256": "baefb9348148b297d9bf2f7b90cb14ed300a75dbd4f09566036e8826c727edb0"
+  },
+  {
+   "path": "lakefile.toml",
+   "sha256": "7a1a7a69a432be5579e48de493280f804b47e83070baf6fb319c7f2547b4bbe3"
+  },
+  {
+   "path": "lean-toolchain",
+   "sha256": "d24fed434d3b13adfaab57724a0a7f270ea8bf1c818b5ae5cf25cbce24dd685c"
+  },
+  {
+   "path": "tests/test_lean_tr_law.py",
+   "sha256": "8aa616317abd5e5a5f11c10f2678e861941fdfe8afcf13085afed85f52ef158d"
+  },
+  {
+   "path": "tests/test_security.py",
+   "sha256": "8b8c65d6f9c4d90ff3efe34184f26abccb03980dffbac7b8f8777a56c9fb18ed"
+  },
+  {
+   "path": "tests/test_ui_e2e.py",
+   "sha256": "a4dcf1e9c6ff454b1162e30a7915c9218d96dd42921c0feedb1be532bd0d5565"
+  },
+  {
+   "path": "tools/build_rg_corpus_audit.py",
+   "sha256": "d3e120e02af16e1dcad76f9ea6c4d8097f838edcb1ebcbf668c7d14bdc4b80fd"
+  },
+  {
+   "path": "tools/build_treaty_corpus.py",
+   "sha256": "28de099ac18f28b2b88c4214794c90ff6d108f17619233b5b6f5eed21fa77c5c"
+  },
+  {
+   "path": "tools/data_connectors.py",
+   "sha256": "503c2e2363bfcc056f66be8efefeac9105ce12829bd248d571b6956464f63e6f"
+  },
+  {
+   "path": "tools/gunes_tr_law_parser.py",
+   "sha256": "8c3cca31c58eb07f03c6b6c027d5989a882efb2938a7a5826c932df81d8b234d"
+  },
+  {
+   "path": "tools/lean_audit.py",
+   "sha256": "16ecaefd2386617803715acce679da8be6ab822674739410e74fd322fcbbe0a7"
+  },
+  {
+   "path": "tools/system2_router.py",
+   "sha256": "0860dc34a0b252d8d119d4c1f29a5332fa8ddcd16020946e74bfae5b3ce694bb"
+  },
+  {
+   "path": "tools/verify_golden.py",
+   "sha256": "36028da69cfb23bf888607abd0c879704a368ff99336afb3bfce803f2fe55a0a"
+  }
+ ],
+ "post_registration_upstream": {
+  "commit": "8e1c4e2361b85a8fb7eba60155f03964e198734a",
+  "commits_after_registered": [
+   "8e1c4e2 fix(TreatyAudit): strip UNTS/ECHR page chrome, add kernel text-hygiene proofs & OCR errata ledger"
+  ],
+  "files_changed": [
+   "NOTICE",
+   "README.md",
+   "README_TR.md",
+   "REPRODUCE.md",
+   "TrLaw/Corpus/TreatyAudit.lean",
+   "TrLaw/Verify.lean",
+   "WHAT_LEAN_PROVES.md",
+   "data/treaty_corpus_audit.json",
+   "docs/LEAN4_ECOSYSTEM_PROOFS.md",
+   "docs/assets/og-card.png",
+   "docs/ecosystem.html",
+   "docs/index.html",
+   "docs/kilavuz.html",
+   "docs/lean4_theorem_registry.json",
+   "docs/teknoloji.html",
+   "docs/theorem_catalog.json",
+   "docs/treaty_corpus_audit.json",
+   "docs/verified_metrics.json",
+   "tests/test_lean_tr_law.py",
+   "tests/test_ui_e2e.py",
+   "tools/build_treaty_corpus.py",
+   "tools/lean_audit.py"
+  ],
+  "axiom_report_code_changed": false
+ }
+}

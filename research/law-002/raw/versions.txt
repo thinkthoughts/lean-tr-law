@@ -1,0 +1,4 @@
+Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)
+Python 3.10.12
+Lake version 5.0.0-6741444 (Lean version 4.21.0)
+pdftotext version 24.02.0

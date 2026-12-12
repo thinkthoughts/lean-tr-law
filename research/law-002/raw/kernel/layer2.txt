@@ -1,0 +1,3 @@
+lean4checker_imports PASS 38 modules
+lean4checker_fresh PASS
+lean4checker_canary PASS(rejected)

@@ -1,0 +1,1240 @@
+{
+ "schema": "rlt-law-001b/axiom_inventory/v1",
+ "allowed_axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "environment_channel": {
+  "channel": "environment(collectAxioms+indepAxioms)",
+  "user_theorems": 443,
+  "collectors_disagree": [],
+  "unexpected_axioms": [],
+  "axiom_set_histogram": {
+   "<none>": 166,
+   "Classical.choice|Quot.sound|propext": 44,
+   "Quot.sound|propext": 90,
+   "propext": 143
+  },
+  "status": "PASS"
+ },
+ "exhaustive_channel": {
+  "channel": "exhaustive(AllAxioms.lean)",
+  "report_lines": 443,
+  "unique_names": 443,
+  "parse_errors": [],
+  "duplicates": [],
+  "unknown_names": [],
+  "missing_user_theorems": [],
+  "missing_count": 0,
+  "unexpected_axioms": [],
+  "env_mismatch": [],
+  "failures": [],
+  "status": "PASS"
+ },
+ "upstream_channel": {
+  "channel": "upstream(Verify.lean)",
+  "report_lines": 433,
+  "unique_names": 433,
+  "parse_errors": [],
+  "duplicates": [],
+  "unknown_names": [],
+  "missing_user_theorems": null,
+  "missing_count": 10,
+  "unexpected_axioms": [],
+  "env_mismatch": [],
+  "failures": [],
+  "status": "PASS",
+  "note": "coverage not required of upstream; missing_count shows its gap"
+ },
+ "upstream_baseline_histogram": {
+  "<none>": 165,
+  "Classical.choice|Quot.sound|propext": 44,
+  "Quot.sound|propext": 87,
+  "propext": 137
+ },
+ "exhaustive_histogram": {
+  "<none>": 166,
+  "Classical.choice|Quot.sound|propext": 44,
+  "Quot.sound|propext": 90,
+  "propext": 143
+ },
+ "per_theorem_axioms": {
+  "TrLaw.Acts.Anayasa1982.anayasa_m11_over_kanun": [],
+  "TrLaw.Acts.Anayasa1982.anayasa_m90_5_over_kanun": [],
+  "TrLaw.Acts.Anayasa1982.aym_270_repaired_complete": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.Anayasa1982.aym_270_still_active_day_1269": [
+   "propext"
+  ],
+  "TrLaw.Acts.Anayasa1982.cbk_vs_kanun_resolved_consistent": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.Anayasa1982.core_refs_sound": [],
+  "TrLaw.Acts.Anayasa1982.kanun_over_cbk_m104_17": [],
+  "TrLaw.Acts.AnayasaM90AIHS.aihs_cekirdek_iccpr_icinde": [
+   "propext"
+  ],
+  "TrLaw.Acts.AnayasaM90AIHS.ay90_5_aihs_kanunu_yener": [],
+  "TrLaw.Acts.AnayasaM90AIHS.ay90_5_anayasa_altinda": [],
+  "TrLaw.Acts.AnayasaM90AIHS.ay90_5_catisma_tutarli": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.AnayasaM90AIHS.geriye_yurumezlik_uc_belgede_dokunulmaz": [],
+  "TrLaw.Acts.AnayasaM90AIHS.ifade_ohal_sinirli_askiya_alinabilir": [],
+  "TrLaw.Acts.AnayasaM90AIHS.iskence_uc_belgede_dokunulmaz": [],
+  "TrLaw.Acts.AnayasaM90AIHS.m148_30_gun_asimi_ihlal": [
+   "propext"
+  ],
+  "TrLaw.Acts.AnayasaM90AIHS.m148_acik_doku_asla_ihlal_degil": [
+   "propext"
+  ],
+  "TrLaw.Acts.AnayasaM90AIHS.m148_eksik_olgu_ihlal_olmaz": [
+   "propext"
+  ],
+  "TrLaw.Acts.AnayasaM90AIHS.m148_ic_hukuk_tukenmezse_ihlal": [
+   "propext"
+  ],
+  "TrLaw.Acts.AnayasaM90AIHS.m148_olcululuk_acik_doku_korunur": [
+   "propext"
+  ],
+  "TrLaw.Acts.AnayasaM90AIHS.m148_sure_grid_complete": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.AnayasaM90AIHS.m148_sure_grid_consistent": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.AnayasaM90AIHS.m148_suresinde_ve_acik_saglandi": [
+   "propext"
+  ],
+  "TrLaw.Acts.AnayasaM90AIHS.m90_aihs_refs_expanded": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.AnayasaM90AIHS.m90_aihs_refs_sound": [],
+  "TrLaw.Acts.AnayasaM90AIHS.m90_okuma_temel_hak_disi_belirsiz": [
+   "propext"
+  ],
+  "TrLaw.Acts.AnayasaM90AIHS.m90_okuma_usul_eksik_ihlal": [
+   "propext"
+  ],
+  "TrLaw.Acts.AnayasaM90AIHS.m90_okuma_uyumlu_daima_saglandi": [
+   "propext"
+  ],
+  "TrLaw.Acts.AnayasaM90AIHS.m90_okuma_uzayi_16_hucre": [],
+  "TrLaw.Acts.AnayasaM90AIHS.m90_okuma_uzayi_catisma_uretir": [],
+  "TrLaw.Acts.AnayasaM90AIHS.ortak_cekirdek_ay_ve_aihs_korur": [
+   "propext"
+  ],
+  "TrLaw.Acts.AnayasaM90AIHS.yasam_uc_belgede_dokunulmaz": [],
+  "TrLaw.Acts.AnayasaReplay.anayasa_1982_yalniz_cekirdek_aktif": [],
+  "TrLaw.Acts.AnayasaReplay.anayasa_2026_tum_kurumlar_aktif": [],
+  "TrLaw.Acts.AnayasaReplay.anayasa_replay_monoton": [
+   "propext"
+  ],
+  "TrLaw.Acts.AnayasaReplay.ay90_5_bireysel_basvurudan_once_geldi": [],
+  "TrLaw.Acts.AnayasaReplay.bireysel_basvuru_cbk_oncesi_geldi": [],
+  "TrLaw.Acts.AnayasaReplay.ilk_dort_madde_1982den_beri_degismez": [
+   "propext"
+  ],
+  "TrLaw.Acts.AnayasaReplay.m104_17_2017_oncesi_yok": [
+   "propext"
+  ],
+  "TrLaw.Acts.AnayasaReplay.m104_17_2017_ve_sonrasi_aktif": [
+   "propext"
+  ],
+  "TrLaw.Acts.AnayasaReplay.m148_3_2010_oncesi_yok": [
+   "propext"
+  ],
+  "TrLaw.Acts.AnayasaReplay.m148_3_2010_ve_sonrasi_aktif": [
+   "propext"
+  ],
+  "TrLaw.Acts.AnayasaReplay.m90_5_2004_oncesi_yok": [
+   "propext"
+  ],
+  "TrLaw.Acts.AnayasaReplay.m90_5_2004_ve_sonrasi_aktif": [
+   "propext"
+  ],
+  "TrLaw.Acts.FSEK5846TKHK6502.cayma_14_gun_ici_saglandi": [
+   "propext"
+  ],
+  "TrLaw.Acts.FSEK5846TKHK6502.cayma_14_gun_sonrasi_bilgilendirmeli_ihlal": [
+   "propext"
+  ],
+  "TrLaw.Acts.FSEK5846TKHK6502.cayma_365_gun_sonrasi_ihlal": [
+   "propext"
+  ],
+  "TrLaw.Acts.FSEK5846TKHK6502.cayma_bilgilendirme_yoksa_365_gun": [
+   "propext"
+  ],
+  "TrLaw.Acts.FSEK5846TKHK6502.cayma_suresi_bilgilendirmesiz_uzar": [
+   "propext"
+  ],
+  "TrLaw.Acts.FSEK5846TKHK6502.fsek_m27_70_yil_icinde_korunur": [
+   "propext"
+  ],
+  "TrLaw.Acts.FSEK5846TKHK6502.fsek_m27_70_yil_sonrasi_kamu_mali": [
+   "propext"
+  ],
+  "TrLaw.Acts.FSEK5846TKHK6502.fsek_m27_grid_complete": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.FSEK5846TKHK6502.fsek_m27_grid_consistent": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.FSEK5846TKHK6502.fsek_m31_resmi_mevzuat_daima_serbest": [
+   "propext"
+  ],
+  "TrLaw.Acts.FSEK5846TKHK6502.fsek_tkhk_refs_sound": [],
+  "TrLaw.Acts.FSEK5846TKHK6502.tkhk_alti_ay_karine_saglandi": [
+   "propext"
+  ],
+  "TrLaw.Acts.FSEK5846TKHK6502.tkhk_tasinmaz_tasinirdan_uzun": [],
+  "TrLaw.Acts.HumanRightsTreatyBody.aihs_m35_derdestlik_red": [
+   "propext"
+  ],
+  "TrLaw.Acts.HumanRightsTreatyBody.aihs_m35_eksik_olgu_belirsiz": [
+   "propext"
+  ],
+  "TrLaw.Acts.HumanRightsTreatyBody.aihs_m35_protocol15_150_gun_red": [],
+  "TrLaw.Acts.HumanRightsTreatyBody.aihs_m46_365_gun_asimi_ihlal": [
+   "propext"
+  ],
+  "TrLaw.Acts.HumanRightsTreatyBody.aihs_m46_365_gun_icinde_yenileme_saglandi": [
+   "propext"
+  ],
+  "TrLaw.Acts.HumanRightsTreatyBody.aihs_m46_kesinlesmemis_belirsiz": [
+   "propext"
+  ],
+  "TrLaw.Acts.HumanRightsTreatyBody.aihs_m8_11_orantililik_acik_doku": [],
+  "TrLaw.Acts.HumanRightsTreatyBody.aihs_m8_11_ve_gc34_izomorf": [],
+  "TrLaw.Acts.HumanRightsTreatyBody.aihs_subset_iccpr_subset_gc29": [
+   "propext"
+  ],
+  "TrLaw.Acts.HumanRightsTreatyBody.ecthr_art46_vs_hrc_views_distinct": [],
+  "TrLaw.Acts.HumanRightsTreatyBody.gc29_ayrimcilik_ihlal": [
+   "propext"
+  ],
+  "TrLaw.Acts.HumanRightsTreatyBody.gc29_bm_bildirimsiz_ihlal": [
+   "propext"
+  ],
+  "TrLaw.Acts.HumanRightsTreatyBody.gc29_mutlak_hak_asla_askiya_alinamaz": [
+   "propext"
+  ],
+  "TrLaw.Acts.HumanRightsTreatyBody.gc29_olcululuk_acik_doku": [],
+  "TrLaw.Acts.HumanRightsTreatyBody.gc29_strictly_wider_than_iccpr": [],
+  "TrLaw.Acts.HumanRightsTreatyBody.gc32_bagimsiz_olmayan_mahkeme_ihlal": [
+   "propext"
+  ],
+  "TrLaw.Acts.HumanRightsTreatyBody.gc32_ne_bis_in_idem_ihlal": [
+   "propext"
+  ],
+  "TrLaw.Acts.HumanRightsTreatyBody.gc32_sivil_askeri_acik_doku": [],
+  "TrLaw.Acts.HumanRightsTreatyBody.gc34_gereklilik_acik_doku_korunur": [],
+  "TrLaw.Acts.HumanRightsTreatyBody.gc34_kanunsuz_ifade_kisiti_ihlal": [
+   "propext"
+  ],
+  "TrLaw.Acts.HumanRightsTreatyBody.gc34_mesru_amacsiz_ihlal": [
+   "propext"
+  ],
+  "TrLaw.Acts.HumanRightsTreatyBody.gc34_uclu_test_tamam_saglandi": [],
+  "TrLaw.Acts.HumanRightsTreatyBody.hrc_gc34_opinion_is_absolute": [
+   "propext"
+  ],
+  "TrLaw.Acts.HumanRightsTreatyBody.hrc_takip_180_gun_icinde_saglandi": [
+   "propext"
+  ],
+  "TrLaw.Acts.HumanRightsTreatyBody.hrc_takip_181_gun_ihlal": [
+   "propext"
+  ],
+  "TrLaw.Acts.HumanRightsTreatyBody.iccpr_subset_gc29": [
+   "propext"
+  ],
+  "TrLaw.Acts.HumanRightsTreatyBody.inter_regime_lis_pendens_mutex": [
+   "propext"
+  ],
+  "TrLaw.Acts.HumanRightsTreatyBody.op_anonim_red": [
+   "propext"
+  ],
+  "TrLaw.Acts.HumanRightsTreatyBody.op_derdestlik_red": [
+   "propext"
+  ],
+  "TrLaw.Acts.HumanRightsTreatyBody.op_eksik_olgu_belirsiz": [
+   "propext"
+  ],
+  "TrLaw.Acts.HumanRightsTreatyBody.op_makul_olmayan_uzama_istisnasi": [],
+  "TrLaw.Acts.HumanRightsTreatyBody.protocol15_before_2022_180": [],
+  "TrLaw.Acts.HumanRightsTreatyBody.protocol15_from_2022_120": [],
+  "TrLaw.Acts.HumanRightsTreatyBody.protocol15_strictly_tightens": [
+   "propext"
+  ],
+  "TrLaw.Acts.HumanRightsTreatyBody.sonuc_gozlemi_A_saglandi": [],
+  "TrLaw.Acts.HumanRightsTreatyBody.sonuc_gozlemi_B_acik_doku": [],
+  "TrLaw.Acts.HumanRightsTreatyBody.sonuc_gozlemi_E_ihlal": [],
+  "TrLaw.Acts.HumanRightsTreatyBody.takip_skoru_A_ustun_E": [],
+  "TrLaw.Acts.HumanRightsTreatyBody.tr_en_cift_dilli_eslesme_bos_degil": [],
+  "TrLaw.Acts.HumanRightsTreatyBody.tr_en_cift_dilli_uyum_tam": [],
+  "TrLaw.Acts.HumanRightsTreatyBody.treaty_body_refs_expanded": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.HumanRightsTreatyBody.treaty_body_refs_sound": [],
+  "TrLaw.Acts.IsKanunu4857.fazlaCalisma_ucret_artirir": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.IsKanunu4857.fazlaSure_lt_fazlaCalisma": [],
+  "TrLaw.Acts.IsKanunu4857.fazlaSure_ucret_artirir": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.IsKanunu4857.haftalik_45_saat_esik": [
+   "propext"
+  ],
+  "TrLaw.Acts.IsKanunu4857.hakliFesih_acikDoku_ihlal_degil": [
+   "propext"
+  ],
+  "TrLaw.Acts.IsKanunu4857.hakliFesih_alti_isgunu_asimi_ihlal": [
+   "propext"
+  ],
+  "TrLaw.Acts.IsKanunu4857.hakliFesih_bir_yil_asimi_ihlal": [
+   "propext"
+  ],
+  "TrLaw.Acts.IsKanunu4857.ihbar_alt_sinir": [
+   "propext"
+  ],
+  "TrLaw.Acts.IsKanunu4857.ihbar_grid_complete": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.IsKanunu4857.ihbar_grid_consistent": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.IsKanunu4857.ihbar_monoton": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.IsKanunu4857.ihbar_ust_sinir": [
+   "propext"
+  ],
+  "TrLaw.Acts.IsKanunu4857.isKanunu_refs_expanded": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.IsKanunu4857.isKanunu_refs_sound": [],
+  "TrLaw.Acts.IsKanunu4857.kidem_monoton_ucret": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.IsKanunu4857.kidem_monoton_yil": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.IsKanunu4857.kidem_sifir_yil": [
+   "propext"
+  ],
+  "TrLaw.Acts.IsKanunu4857.kidem_tavan_asmaz": [
+   "propext"
+  ],
+  "TrLaw.Acts.IsKanunu4857.temelYillikIzin_monoton": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.IsKanunu4857.yillikIzin_bir_yil_alti_sifir": [
+   "propext"
+  ],
+  "TrLaw.Acts.IsKanunu4857.yillikIzin_ust_sinir_30": [
+   "propext"
+  ],
+  "TrLaw.Acts.IsKanunu4857.yillikIzin_yas_18_alti_taban_20": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.IsKanunu4857.yillikIzin_yas_50_ustu_taban_20": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.IsKanunu4857.yillikIzin_yeralti_arti4": [
+   "propext"
+  ],
+  "TrLaw.Acts.IsKanunu4857.yillik_270_saat_tavan_kontrol": [
+   "propext"
+  ],
+  "TrLaw.Acts.KVKK6698.kvkk_article_count": [],
+  "TrLaw.Acts.KVKK6698.kvkk_breach_72h_complete": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.KVKK6698.kvkk_breach_72h_consistent": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.KVKK6698.kvkk_m18_limits_compliable": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.KVKK6698.kvkk_m18_limits_consistent": [
+   "propext"
+  ],
+  "TrLaw.Acts.KVKK6698.kvkk_m9_post_2024_consistent": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.KVKK6698.kvkk_m9_pre_2024_consistent": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.KVKK6698.kvkk_refs_all_sound": [],
+  "TrLaw.Acts.KVKK6698.kvkk_refs_sound_expanded": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.SurelerHMK6100.adli_tatil_araligi_dogru": [],
+  "TrLaw.Acts.SurelerHMK6100.adli_tatil_sonu_30_agustos_icin_250": [],
+  "TrLaw.Acts.SurelerHMK6100.cumhuriyet_bayrami_tatil": [],
+  "TrLaw.Acts.SurelerHMK6100.hmk_19_mayis_ilk_is_gunu_141": [],
+  "TrLaw.Acts.SurelerHMK6100.hmk_29_ekim_30_ekime_sarkar": [],
+  "TrLaw.Acts.SurelerHMK6100.hmk_adli_tatil_7_gun_uzar": [
+   "propext"
+  ],
+  "TrLaw.Acts.SurelerHMK6100.hmk_sure_asla_kisalmaz": [
+   "propext"
+  ],
+  "TrLaw.Acts.SurelerHMK6100.hmk_sure_refs_sound": [],
+  "TrLaw.Acts.SurelerHMK6100.ilkIsGunu_asla_geri_gitmez": [],
+  "TrLaw.Acts.SurelerHMK6100.ilkIsGunu_is_gununde_sabit": [
+   "propext"
+  ],
+  "TrLaw.Acts.SurelerHMK6100.zafer_bayrami_tatil": [],
+  "TrLaw.Acts.TBK6098.applyToNat_monoton_rat": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.TBK6098.gabin_acik_oransizlik_belirsiz": [
+   "propext"
+  ],
+  "TrLaw.Acts.TBK6098.gabin_bes_yil_tavan": [
+   "propext"
+  ],
+  "TrLaw.Acts.TBK6098.haksizFiil_ogrenme_le_azami": [],
+  "TrLaw.Acts.TBK6098.kiraArtis_monoton_eskiKira": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.TBK6098.kiraArtisi_sozlesmeyi_asmaz": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.TBK6098.kiraArtisi_tufeyi_asmaz": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.TBK6098.minRat_le_left": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.TBK6098.minRat_le_right": [
+   "propext"
+  ],
+  "TrLaw.Acts.TBK6098.muteselsil_eksik_odemede_rucu_yok": [
+   "propext"
+  ],
+  "TrLaw.Acts.TBK6098.muteselsil_rucu_korunum": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.TBK6098.ozel_lt_genel": [],
+  "TrLaw.Acts.TBK6098.tbk_m146_complete": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.TBK6098.tbk_m146_consistent": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.TBK6098.tbk_m147_complete": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.TBK6098.tbk_m147_consistent": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.TBK6098.tbk_refs_sound": [],
+  "TrLaw.Acts.TBK6098.yeniKira_eskisinden_az_degil": [],
+  "TrLaw.Acts.TCK5237.tck_indirim_sirasi_1_6_lt_1_3_lt_1_2": [],
+  "TrLaw.Acts.TCK5237.tck_m31_broken_finds_gap_12": [],
+  "TrLaw.Acts.TCK5237.tck_m31_complete": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.TCK5237.tck_m31_consistent": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.TCK5237.tck_m43_artirim_araligi_gecerli": [],
+  "TrLaw.Acts.TCK5237.tck_m62_strictly_reduces": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.TCK7LeheKanun.geciciKanun_olay_tarihi_uygulanir": [],
+  "TrLaw.Acts.TCK7LeheKanun.infaz_agir_ceza_ihlal": [
+   "propext"
+  ],
+  "TrLaw.Acts.TCK7LeheKanun.infaz_yorum_acikDoku_korunur": [
+   "propext"
+  ],
+  "TrLaw.Acts.TCK7LeheKanun.leheZincir_her_elemandan_kucuk_esit": [
+   "propext"
+  ],
+  "TrLaw.Acts.TCK7LeheKanun.leheZincir_olaydan_agir_olamaz": [
+   "propext"
+  ],
+  "TrLaw.Acts.TCK7LeheKanun.leheZincir_sifir_yutar": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.TCK7LeheKanun.lehe_global_optimal": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.TCK7LeheKanun.lehe_idempotent": [
+   "propext"
+  ],
+  "TrLaw.Acts.TCK7LeheKanun.lehe_karardan_agir_olamaz": [
+   "propext"
+  ],
+  "TrLaw.Acts.TCK7LeheKanun.lehe_komutatif": [
+   "propext"
+  ],
+  "TrLaw.Acts.TCK7LeheKanun.lehe_monoton": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.TCK7LeheKanun.lehe_olaydan_agir_olamaz": [
+   "propext"
+  ],
+  "TrLaw.Acts.TCK7LeheKanun.olaganKanun_lehe_uygulanir": [],
+  "TrLaw.Acts.TCK7LeheKanun.suc_olmaktan_cikarma_sifir": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.TCK7LeheKanun.tck7_refs_sound": [],
+  "TrLaw.Acts.TMK4721Miras.birinci_ve_ikinci_zumre_sakli_pay_esit": [],
+  "TrLaw.Acts.TMK4721Miras.es_payi_zumre_arttikca_buyur": [],
+  "TrLaw.Acts.TMK4721Miras.miras_payi_bire_tam_korunum": [],
+  "TrLaw.Acts.TMK4721Miras.sakli_pay_biri_asmaz": [],
+  "TrLaw.Acts.TMK4721Miras.sakli_pay_ve_tasarruf_bire_esit": [],
+  "TrLaw.Acts.TMK4721Miras.tenkis_sinir_icinde_sifir": [
+   "propext"
+  ],
+  "TrLaw.Acts.TMK4721Miras.tenkis_sonrasi_sinir_icinde": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.TMK4721Miras.tenkis_tasarrufu_asmaz": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.TMK4721Miras.tereke_dagitimi_tereke_asmaz": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.TMK4721Miras.tereke_korunumu_sakli_ve_tasarruf": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.TMK4721Miras.tmk_miras_refs_sound": [],
+  "TrLaw.Acts.TTK6102.catma_iki_yil_zamanasimi_ihlal": [
+   "propext"
+  ],
+  "TrLaw.Acts.TTK6102.catma_kusur_orani_acik_doku": [
+   "propext"
+  ],
+  "TrLaw.Acts.TTK6102.deniz_zamanasimi_1_yil_lt_tbk_10_yil": [],
+  "TrLaw.Acts.TTK6102.nisap_monoton_katilim": [
+   "propext"
+  ],
+  "TrLaw.Acts.TTK6102.tam_katilim_her_nisabi_saglar": [
+   "propext"
+  ],
+  "TrLaw.Acts.TTK6102.tasiyici_sorumluluk_tavan_asmaz": [
+   "propext"
+  ],
+  "TrLaw.Acts.TTK6102.tasiyici_sorumluluk_zarari_asmaz": [
+   "propext"
+  ],
+  "TrLaw.Acts.TTK6102.tasiyici_tavan_kg_alt_sinir": [
+   "propext"
+  ],
+  "TrLaw.Acts.TTK6102.tasiyici_tavan_koli_alt_sinir": [
+   "propext"
+  ],
+  "TrLaw.Acts.TTK6102.tasiyici_tavan_monoton_kg": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.TTK6102.tasiyici_tavan_monoton_koli": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.TTK6102.ttk_m1188_complete": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.TTK6102.ttk_m1188_consistent": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.TTK6102.ttk_m82_10_yil_tam": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.TTK6102.ttk_m82_10_yil_tutarli": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.TTK6102.ttk_nisap_sirasi": [],
+  "TrLaw.Acts.TTK6102.ttk_refs_sound": [],
+  "TrLaw.Acts.VUK213KDV3065.gec_beyan_standarttan_az": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.VUK213KDV3065.kacakcilik_standart_uc_kati": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.VUK213KDV3065.kdv_10_le_20": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.VUK213KDV3065.kdv_1_le_10": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.VUK213KDV3065.kdv_brut_ge_matrah": [],
+  "TrLaw.Acts.VUK213KDV3065.kdv_brut_korunum": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.VUK213KDV3065.kdv_monoton_matrah": [
+   "propext"
+  ],
+  "TrLaw.Acts.VUK213KDV3065.kdv_oran_sirasi": [],
+  "TrLaw.Acts.VUK213KDV3065.kdv_sifir_matrah_sifir": [
+   "propext"
+  ],
+  "TrLaw.Acts.VUK213KDV3065.ttk_saklama_vuk_saklamayi_kapsar": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.VUK213KDV3065.vergi_refs_sound": [],
+  "TrLaw.Acts.VUK213KDV3065.vergi_ziyai_sirasi": [],
+  "TrLaw.Acts.VUK213KDV3065.vuk_m114_5_yil_tam": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.VUK213KDV3065.vuk_m114_5_yil_tutarli": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.YargitayIctihatTMK1.acik_doku_takdiri_ictihatla_kapatilmaz": [],
+  "TrLaw.Acts.YargitayIctihatTMK1.acik_kanun_ihlal_ictihatla_bozulamaz": [],
+  "TrLaw.Acts.YargitayIctihatTMK1.acik_kanun_saglandi_ictihatla_bozulamaz": [],
+  "TrLaw.Acts.YargitayIctihatTMK1.cgk_direnmede_kesin_baglayici": [],
+  "TrLaw.Acts.YargitayIctihatTMK1.cgk_kanun_boslugunu_doldurur": [],
+  "TrLaw.Acts.YargitayIctihatTMK1.cgk_kiyasla_yeni_suc_ihdas_edemez": [],
+  "TrLaw.Acts.YargitayIctihatTMK1.direnme_uyma_saglandi": [],
+  "TrLaw.Acts.YargitayIctihatTMK1.direnme_uyma_zorunlu_uymama_ihlal": [],
+  "TrLaw.Acts.YargitayIctihatTMK1.hgk_direnmede_kesin_baglayici": [],
+  "TrLaw.Acts.YargitayIctihatTMK1.hgk_genel_dosyada_yol_gosterici": [],
+  "TrLaw.Acts.YargitayIctihatTMK1.hgk_kanun_boslugunu_doldurur": [],
+  "TrLaw.Acts.YargitayIctihatTMK1.ictihat_yoksa_bosluk_kalir": [],
+  "TrLaw.Acts.YargitayIctihatTMK1.tum_ictihat_turleri_tck_m2_kiyas_yasagina_tabi": [
+   "propext"
+  ],
+  "TrLaw.Acts.YargitayIctihatTMK1.yargitay_ictihat_refs_expanded": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Acts.YargitayIctihatTMK1.yargitay_ictihat_refs_sound": [],
+  "TrLaw.Acts.YargitayIctihatTMK1.yibk_her_zaman_genel_baglayici": [],
+  "TrLaw.Acts.YargitayIctihatTMK1.yibk_kanun_boslugunu_doldurur": [],
+  "TrLaw.Corpus.ResmiGazeteAudit.rg_aym_collisions_verified_in_ledger": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Corpus.ResmiGazeteAudit.rg_aym_ledger_nonempty": [],
+  "TrLaw.Corpus.ResmiGazeteAudit.rg_consecutive_laws_count": [],
+  "TrLaw.Corpus.ResmiGazeteAudit.rg_intra_refs_audit_exact": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Corpus.ResmiGazeteAudit.rg_laws_nonempty": [],
+  "TrLaw.Corpus.TreatyAudit.echr_art15_derogation_refs_complete": [],
+  "TrLaw.Corpus.TreatyAudit.echr_art1_has_no_internal_refs": [],
+  "TrLaw.Corpus.TreatyAudit.echr_en_tr_59_articles_parity": [],
+  "TrLaw.Corpus.TreatyAudit.echr_internal_refs_audit": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Corpus.TreatyAudit.fabricated_echr_art1_ref_rejected": [],
+  "TrLaw.Corpus.TreatyAudit.fabricated_iccpr_art20_ref_rejected": [],
+  "TrLaw.Corpus.TreatyAudit.gc_to_iccpr_refs_audit": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Corpus.TreatyAudit.iccpr_53_articles_parsed": [],
+  "TrLaw.Corpus.TreatyAudit.iccpr_art20_has_no_internal_refs": [],
+  "TrLaw.Corpus.TreatyAudit.iccpr_art4_derogation_refs_complete": [],
+  "TrLaw.Corpus.TreatyAudit.iccpr_art53_cites_only_art48": [],
+  "TrLaw.Corpus.TreatyAudit.iccpr_internal_refs_audit": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Corpus.TreatyAudit.isPrefixChars_drop_implies_containsChars": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Corpus.TreatyAudit.op_iccpr_14_articles_parsed": [],
+  "TrLaw.Corpus.TreatyAudit.treaty_corpus_refs_nonempty": [],
+  "TrLaw.Logic.AYMLaw.onDay_mem": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.AlgebraicLaw.bos_yukumluluk_herkes_uyumlu": [],
+  "TrLaw.Logic.AlgebraicLaw.galois_baglantisi": [],
+  "TrLaw.Logic.AlgebraicLaw.kademeli_monoton": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.AlgebraicLaw.kural_ekleme_uyumu_daraltir": [],
+  "TrLaw.Logic.AlgebraicLaw.norm_anayasa_en_ust": [],
+  "TrLaw.Logic.AlgebraicLaw.norm_overrides_asymm": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.AlgebraicLaw.norm_overrides_irrefl": [],
+  "TrLaw.Logic.AlgebraicLaw.norm_overrides_trans": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.AlgebraicLaw.norm_teblig_en_alt": [],
+  "TrLaw.Logic.AlgebraicLaw.rat_add_comm_equiv": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.AlgebraicLaw.rat_apply_monoton_base": [
+   "propext"
+  ],
+  "TrLaw.Logic.AlgebraicLaw.rat_equiv_refl": [],
+  "TrLaw.Logic.AlgebraicLaw.rat_equiv_symm": [],
+  "TrLaw.Logic.AlgebraicLaw.rat_equiv_trans": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.AlgebraicLaw.rat_le_refl": [],
+  "TrLaw.Logic.AlgebraicLaw.rat_le_trans": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.AlgebraicLaw.rat_mul_comm_equiv": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.AlgebraicLaw.zmod9_bound": [
+   "propext"
+  ],
+  "TrLaw.Logic.AlgebraicLaw.zmod9_ideal_add_closed": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.AlgebraicLaw.zmod9_ideal_iff_dvd3": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.AlgebraicLaw.zmod9_ideal_mul_closed": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.AlgebraicLaw.zmod9_six_in_ideal": [],
+  "TrLaw.Logic.AlgebraicLaw.zmod9_three_in_ideal": [],
+  "TrLaw.Logic.AlgebraicLaw.zmod9_zero_in_ideal": [],
+  "TrLaw.Logic.Body.Fault.unsound": [],
+  "TrLaw.Logic.Body.Sound.determinate": [],
+  "TrLaw.Logic.Body.sound_iff_no_fault": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.Circular.undetermined": [],
+  "TrLaw.Logic.Cond.eval_rep": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.Contradiction.inconsistent": [],
+  "TrLaw.Logic.DLaw.complete_iff": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.DLaw.consistent_iff": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.DLaw.dead_iff": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.DLaw.mem_contradictions": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.Defs.plain_determined": [],
+  "TrLaw.Logic.Defs.plain_satisfiable": [],
+  "TrLaw.Logic.Duty.Impossible.pull": [],
+  "TrLaw.Logic.GCond.agree_iff": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.GCond.eval_congr": [],
+  "TrLaw.Logic.GCond.eval_repv": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.GLaw.complete_iff": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.GLaw.consistent_iff": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.Gap.incomplete": [],
+  "TrLaw.Logic.Hukum.acikDoku_eksikOlgu_ayri": [
+   "propext"
+  ],
+  "TrLaw.Logic.Hukum.belirsiz_asla_ihlal_degil": [
+   "propext"
+  ],
+  "TrLaw.Logic.Hukum.belirsiz_asla_saglandi_degil": [
+   "propext"
+  ],
+  "TrLaw.Logic.Hukum.birlestir_comm": [],
+  "TrLaw.Logic.Hukum.birlestir_idem": [],
+  "TrLaw.Logic.Hukum.catisma_asla_ihlal_degil": [
+   "propext"
+  ],
+  "TrLaw.Logic.Hukum.catisma_asla_saglandi_degil": [
+   "propext"
+  ],
+  "TrLaw.Logic.Hukum.degil_belirsiz_sinif_korur": [
+   "propext"
+  ],
+  "TrLaw.Logic.Hukum.degil_catisma_sinif_korur": [
+   "propext"
+  ],
+  "TrLaw.Logic.Hukum.degil_degil_sinif": [
+   "propext"
+  ],
+  "TrLaw.Logic.Hukum.degil_ihlal_saglandi": [
+   "propext"
+  ],
+  "TrLaw.Logic.Hukum.degil_saglandi_ihlal": [
+   "propext"
+  ],
+  "TrLaw.Logic.Hukum.ve_belirsiz_saglandi_korur": [
+   "propext"
+  ],
+  "TrLaw.Logic.Hukum.ve_belirsiz_sebep_comm": [],
+  "TrLaw.Logic.Hukum.ve_catisma_sag": [
+   "propext"
+  ],
+  "TrLaw.Logic.Hukum.ve_catisma_sol": [
+   "propext"
+  ],
+  "TrLaw.Logic.Hukum.ve_ihlal_saglandi_ihlal": [
+   "propext"
+  ],
+  "TrLaw.Logic.Hukum.ve_saglandi_belirsiz_korur": [
+   "propext"
+  ],
+  "TrLaw.Logic.Hukum.ve_saglandi_saglandi": [
+   "propext"
+  ],
+  "TrLaw.Logic.Hukum.veya_belirsiz_ihlal_belirsiz": [
+   "propext"
+  ],
+  "TrLaw.Logic.Hukum.veya_belirsiz_sebep_comm": [],
+  "TrLaw.Logic.Hukum.veya_catisma_sol": [
+   "propext"
+  ],
+  "TrLaw.Logic.Hukum.veya_ihlal_ihlal": [
+   "propext"
+  ],
+  "TrLaw.Logic.Hukum.veya_saglandi_belirsiz_saglandi": [
+   "propext"
+  ],
+  "TrLaw.Logic.Hukum.yorumUzayi_bos_normBoslugu": [],
+  "TrLaw.Logic.Hukum.yorumUzayi_coklu_eksikOlgu_acikDoku_olmaz": [
+   "propext"
+  ],
+  "TrLaw.Logic.Hukum.yorumUzayi_tek_aynen_korur": [],
+  "TrLaw.Logic.Hukum.yorumUzayi_tek_eksikOlgu_korunur": [],
+  "TrLaw.Logic.Hukum.yorumUzayi_tek_korur": [
+   "propext"
+  ],
+  "TrLaw.Logic.Hukum.yorumUzayi_yalniz_hukumle_birlesmez": [],
+  "TrLaw.Logic.Inverted.unfaithful": [],
+  "TrLaw.Logic.Law.Complete.pull": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.Law.Consistent.pull": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.Law.complete_of_super": [],
+  "TrLaw.Logic.Law.consistent_of_compliable": [],
+  "TrLaw.Logic.Law.consistent_of_sub": [],
+  "TrLaw.Logic.Law.consistent_unique": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.Law.determinate_of": [],
+  "TrLaw.Logic.Law.mem_pull": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.Law.prevailing_by_rank_consistent": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.Law.prevailing_consistent": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.Law.redundant_consistent": [
+   "propext"
+  ],
+  "TrLaw.Logic.Law.specialis_pair": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.Law.specialis_pair'": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.Law.specific_unordered": [],
+  "TrLaw.Logic.Law.unordered_pair": [],
+  "TrLaw.Logic.Law.withDefault_complete": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.Law.withDefault_consistent": [
+   "propext"
+  ],
+  "TrLaw.Logic.Law.withDefault_determinate": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.Limit.clash_iff": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.Limit.consistent_iff_compliable": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.NLaw.complete_iff": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.NLaw.consistent_iff": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.NLaw.test_rep": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.NLaw.yields_const": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.Norm.clash_iff": [
+   "propext"
+  ],
+  "TrLaw.Logic.Norm.clash_irrefl": [
+   "propext"
+  ],
+  "TrLaw.Logic.Norm.clash_symm": [
+   "propext"
+  ],
+  "TrLaw.Logic.Norm.consistent_iff_compliable": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.Norm.not_compliable": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.NormRank.acik_kanun_ictihat_catismasinda_ustun": [],
+  "TrLaw.Logic.NormRank.anayasa_overrides_cgk": [],
+  "TrLaw.Logic.NormRank.anayasa_overrides_hgk": [],
+  "TrLaw.Logic.NormRank.anayasa_overrides_kanun": [],
+  "TrLaw.Logic.NormRank.anayasa_overrides_yibk": [],
+  "TrLaw.Logic.NormRank.ay90_overrides_cgk": [],
+  "TrLaw.Logic.NormRank.ay90_overrides_hgk": [],
+  "TrLaw.Logic.NormRank.ay90_overrides_kanun": [],
+  "TrLaw.Logic.NormRank.cbk_overrides_yonetmelik": [],
+  "TrLaw.Logic.NormRank.cgk_overrides_cbk": [],
+  "TrLaw.Logic.NormRank.hgk_overrides_cbk": [],
+  "TrLaw.Logic.NormRank.kanun_overrides_cbk": [],
+  "TrLaw.Logic.NormRank.yibk_hgk_cgk_kanun_ile_es_basamakta": [],
+  "TrLaw.Logic.NormRank.yibk_overrides_cbk": [],
+  "TrLaw.Logic.NormRank.yonetmelik_overrides_teblig": [],
+  "TrLaw.Logic.Paradox.unsatisfiable": [],
+  "TrLaw.Logic.RatTR.apply_le_base_of_le_one": [
+   "propext"
+  ],
+  "TrLaw.Logic.RatTR.penalty_reduction_lt_base": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.RatTR.rat_add_le_one_iff": [
+   "propext"
+  ],
+  "TrLaw.Logic.Readings.genuine_iff": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.Readings.genuine_not_drafting": [],
+  "TrLaw.Logic.Readings.grade_trichotomy": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.Readings.sound_not_genuine": [],
+  "TrLaw.Logic.Rule.Dead.pull": [],
+  "TrLaw.Logic.VLaw.onDay_mem": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.VLaw.posterior_consistent": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.YorumOzeti.birlestir_assoc": [
+   "propext"
+  ],
+  "TrLaw.Logic.YorumOzeti.birlestir_bos_sag": [
+   "propext"
+  ],
+  "TrLaw.Logic.YorumOzeti.birlestir_bos_sol": [
+   "propext"
+  ],
+  "TrLaw.Logic.YorumOzeti.birlestir_comm": [
+   "propext"
+  ],
+  "TrLaw.Logic.YorumOzeti.birlestir_idem": [
+   "propext"
+  ],
+  "TrLaw.Logic.YorumOzeti.ozetle_append": [
+   "propext"
+  ],
+  "TrLaw.Logic.YorumOzeti.ozetle_hukmeDonustur_coklu_esit": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.YorumOzeti.ozetle_hukmeDonustur_sebep_denk": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.YorumOzeti.ozetle_hukmeDonustur_sinif_denk": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.YorumOzeti.shasta_batch_ornek_cozumu": [],
+  "TrLaw.Logic.decide_congr'": [],
+  "TrLaw.Logic.defs_determined_of_rank": [],
+  "TrLaw.Logic.exists_conduct": [],
+  "TrLaw.Logic.forall_cases": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.hierarchy_prevailing_consistent": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.inForce_during_deferral": [
+   "propext"
+  ],
+  "TrLaw.Logic.le_maxl": [
+   "propext"
+  ],
+  "TrLaw.Logic.le_rep": [
+   "propext"
+  ],
+  "TrLaw.Logic.maxl_zero_or_mem": [
+   "propext"
+  ],
+  "TrLaw.Logic.mem_thresholdsOn": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.not_inForce_after_effective": [
+   "propext"
+  ],
+  "TrLaw.Logic.past_when_written": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.rep_le": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.rep_lt_iff": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.rep_mem": [
+   "propext"
+  ],
+  "TrLaw.Logic.replacement_closes_annulment_gap": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.specialis_drafting": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.take_length": [
+   "propext"
+  ],
+  "TrLaw.Logic.take_repv_mem": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.values_consistent_iff_compliable": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Logic.values_not_compliable": [],
+  "TrLaw.Logic.vecFun_take": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Struct.Atif.gecerli_saglam": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Struct.Atif.tum_saglam": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Struct.Konum.gecerli_var": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Struct.Konum.yururlukte_canli": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Struct.Madde.canli_var": [
+   "Quot.sound",
+   "propext"
+  ],
+  "TrLaw.Struct.atlamali_madde_ardisik_degil": [],
+  "TrLaw.Struct.kvkk_36_madde_ardisik": [],
+  "TrLaw.Struct.nthAlt_mem": [
+   "propext"
+  ],
+  "TrLaw.Struct.sirali_madde_duzenli_gecer": [],
+  "TrLaw.Struct.tekrarli_madde_yakalanir": [
+   "propext"
+  ],
+  "_private.TrLaw.Acts.TCK7LeheKanun.0.TrLaw.Acts.TCK7LeheKanun.foldl_min_le_init": [
+   "propext"
+  ],
+  "_private.TrLaw.Acts.TCK7LeheKanun.0.TrLaw.Acts.TCK7LeheKanun.foldl_min_le_mem": [
+   "propext"
+  ],
+  "_private.TrLaw.Logic.OpenTexture.0.TrLaw.Logic.YorumOzeti.hukmeDonustur_eq_multi_branch": [],
+  "_private.TrLaw.Logic.OpenTexture.0.TrLaw.Logic.YorumOzeti.ozetle_nonempty_flag": [
+   "propext"
+  ],
+  "_private.TrLaw.Logic.OpenTexture.0.TrLaw.Logic.YorumOzeti.ozetle_varAcikDoku": [
+   "propext"
+  ],
+  "_private.TrLaw.Logic.OpenTexture.0.TrLaw.Logic.YorumOzeti.ozetle_varBelirsiz_iff": [
+   "propext"
+  ],
+  "_private.TrLaw.Logic.OpenTexture.0.TrLaw.Logic.YorumOzeti.ozetle_varCatisma": [
+   "Quot.sound",
+   "propext"
+  ],
+  "_private.TrLaw.Logic.OpenTexture.0.TrLaw.Logic.YorumOzeti.ozetle_varEksikOlgu": [
+   "propext"
+  ],
+  "_private.TrLaw.Logic.OpenTexture.0.TrLaw.Logic.YorumOzeti.ozetle_varIhlal": [
+   "Quot.sound",
+   "propext"
+  ],
+  "_private.TrLaw.Logic.OpenTexture.0.TrLaw.Logic.YorumOzeti.ozetle_varSaglandi": [
+   "Quot.sound",
+   "propext"
+  ]
+ },
+ "gate_status": "PASS"
+}
