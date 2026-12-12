@@ -47,6 +47,100 @@ FORBIDDEN_PATTERNS = [
 
 THEOREM_RE = re.compile(r"^\s*(?:private\s+|protected\s+)?(?:theorem|lemma)\s+([A-Za-z0-9_.']+)", re.MULTILINE)
 ALLOWED_AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
+VERIFY_LEAN = TRLAW_DIR / "Verify.lean"
+
+# `#print axioms X` output. Lean 4 quotes the constant name with ASCII apostrophes (names may
+# themselves end in `'`) and wraps long axiom lists across several lines, e.g.
+#   'TrLaw.M.some_long_name' depends on axioms: [Classical.choice,
+#    propext,
+#    sorryAx]
+_PRINT_AXIOMS_CMD = re.compile(r"^#print\s+axioms\s+(\S+)\s*$", re.MULTILINE)
+_REPORT_START = re.compile(
+    r"^(?:\S+\.lean:\d+:\d+:\s*(?:info|warning):\s*)?"
+    r"'(?P<name>.+?)' (?P<rest>(?:depends on axioms:|does not depend on any axioms).*)$"
+)
+_NO_AXIOMS = "does not depend on any axioms"
+_AXIOM_LIST = re.compile(r"^depends on axioms:\s*\[(?P<body>[^\[\]]*)\]$")
+_AXIOM_IDENT = re.compile(r"^[^\s,\[\]']+$")
+
+
+def expected_axiom_report_names(verify_src: str) -> List[str]:
+    """Constant names named by `#print axioms` commands in Verify.lean, in source order."""
+    return _PRINT_AXIOMS_CMD.findall(strip_comments(verify_src))
+
+
+def parse_axiom_reports(stdout: str):
+    """Strictly parse `#print axioms` output. Returns (reports, errors).
+
+    Each report is (name, frozenset_of_axioms). Multiline axiom lists are joined up to the
+    closing bracket. Any non-blank line that is neither a report nor a continuation, any
+    list that never closes, and any text after `does not depend on any axioms` is an error.
+    """
+    reports: List[Any] = []
+    errors: List[str] = []
+    lines = stdout.splitlines()
+    i = 0
+    while i < len(lines):
+        line = lines[i].rstrip()
+        i += 1
+        if not line.strip():
+            continue
+        m = _REPORT_START.match(line)
+        if not m:
+            errors.append(f"unrecognised #print axioms output line {i}: {line[:160]!r}")
+            continue
+        name, rest = m.group("name"), m.group("rest")
+        if rest.startswith(_NO_AXIOMS):
+            if rest != _NO_AXIOMS:
+                errors.append(f"malformed axiom-free report for `{name}`: {line[:160]!r}")
+            else:
+                reports.append((name, frozenset()))
+            continue
+        while "]" not in rest and i < len(lines) and lines[i].strip() and not _REPORT_START.match(lines[i].rstrip()):
+            rest += " " + lines[i].strip()
+            i += 1
+        am = _AXIOM_LIST.match(rest.strip())
+        if not am:
+            errors.append(f"malformed or truncated axiom list for `{name}`: {rest[:160]!r}")
+            continue
+        items = [a.strip() for a in am.group("body").split(",")]
+        if not all(_AXIOM_IDENT.match(a) for a in items):
+            errors.append(f"malformed axiom identifier in report for `{name}`: {rest[:160]!r}")
+            continue
+        reports.append((name, frozenset(items)))
+    return reports, errors
+
+
+def check_axiom_reports(stdout: str, expected: List[str]):
+    """Reconcile `#print axioms` output against the commands that produced it.
+
+    Returns (reports, violations). Violations cover parse errors, non-standard axioms
+    (including inside wrapped lists), duplicate commands or reports, reports for
+    undeclared identities, and commands that produced no report.
+    """
+    violations: List[str] = []
+    reports, errors = parse_axiom_reports(stdout)
+    violations.extend(f"AxiomReport: {e}" for e in errors)
+    exp_seen: Dict[str, int] = {}
+    for n in expected:
+        exp_seen[n] = exp_seen.get(n, 0) + 1
+    for n, c in sorted(exp_seen.items()):
+        if c > 1:
+            violations.append(f"AxiomReport: `{n}` is checked {c} times in Verify.lean")
+    got_seen: Dict[str, int] = {}
+    for name, axioms in reports:
+        got_seen[name] = got_seen.get(name, 0) + 1
+        extra = axioms - ALLOWED_AXIOMS
+        if extra:
+            violations.append(f"Non-standard axioms detected: {sorted(extra)} in `{name}`")
+    for n, c in sorted(got_seen.items()):
+        if c > 1 and exp_seen.get(n, 0) < c:
+            violations.append(f"AxiomReport: duplicate report for `{n}`")
+        if n not in exp_seen:
+            violations.append(f"AxiomReport: report for `{n}`, which Verify.lean does not check")
+    for n in sorted(set(exp_seen) - set(got_seen)):
+        violations.append(f"AxiomReport: no report for `{n}`")
+    return reports, violations
 ORIGINAL_TRLAW_MARKERS = (
     "Hierarchy.lean",
     "AYM.lean",
@@ -180,14 +274,9 @@ def audit_lean_files(run_expensive_checks: bool = True) -> Dict[str, Any]:
     if verify_out.returncode != 0:
         violations.append(f"Verify.lean failed (rc={verify_out.returncode}): {verify_out.stderr}")
 
-    axiom_lines = [l.strip() for l in verify_out.stdout.splitlines() if "depends on axioms" in l or "does not depend on any axioms" in l]
-    for line in axiom_lines:
-        m = re.search(r"depends on axioms:\s*\[([^\]]+)\]", line)
-        if m:
-            used = {a.strip() for a in m.group(1).split(",") if a.strip()}
-            extra = used - ALLOWED_AXIOMS
-            if extra:
-                violations.append(f"Non-standard axioms detected: {extra} in `{line}`")
+    expected_reports = expected_axiom_report_names(VERIFY_LEAN.read_text(encoding="utf-8"))
+    axiom_lines, report_violations = check_axiom_reports(verify_out.stdout, expected_reports)
+    violations.extend(report_violations)
 
     anchor_res = verify_source_anchors()
     for err in anchor_res["errors"]:
