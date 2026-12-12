@@ -1,0 +1,120 @@
+schema: rlt-law-001b/manifest/v1
+task: RLT-LAW-001B — independent computational law verification
+repository: https://github.com/thinkthoughts/lean-tr-law
+upstream: https://github.com/pCwOrM/lean-tr-law
+branch: rlt-law-001
+pinned_source_commit: f4612836a857dbeb182e958987fbe898bc8335a9
+package_version: 0.3.3
+toolchain: leanprover/lean4:v4.21.0   # 6741444a63eec253a7eae7a83f1beb3de015023d, not upgraded
+python: 3.10.12
+seed: 20261211
+date: 2026-12-11
+replay: "PYTHON=python3.10 research/law-001/replay.sh --check [WORK_DIR]"
+upstream_files_modified: none   # verified by audit/preservation.py
+
+external_tools:            # see kernel/tools.lock for binary digests
+  lean4checker: {url: https://github.com/leanprover/lean4checker, tag: v4.21.0, commit: ad292fe49208e0cbacf3c75533fdf81f42754f3f, role: replay compiled declarations through the Lean C++ kernel}
+  lean4export:  {url: https://github.com/leanprover/lean4export, tag: v4.21.0, commit: c77b4f275cb7e7f43bf015f90ff56d721ac3ddd5, role: NDJSON 3.1.0 export for external kernels}
+  nanoda_lib:   {url: https://github.com/ammkrn/nanoda_lib, commit: 7aa17cf6d5aca6a298db935f5a317076db2d1e25, version: 0.4.33, role: separately implemented kernel (Rust)}
+  nanoda_patched: {base: nanoda_lib@7aa17cf, patch: kernel/nanoda_string_mk.patch, role: EXPLORATORY ONLY, gates: none}
+  lexifina_lean_us_law: {url: https://github.com/lexifina/lean-us-law, commit: 07d1dc154aefdea4e156a0fdb794ed8ac71d43cc, role: attribution context only}
+
+trusted_computing_base:
+  B03.1: [Lean 4.21.0 elaborator, Lean C++ kernel, Lake]
+  B03.2: [Lean C++ kernel (same as B03.1), lean4checker replay driver, .olean files produced by lake build]
+  B03.3: [lean4export (Lean metaprogram, same toolchain), nanoda type checker (Rust, independent implementation), rustc 1.97.0]
+  B02:   [Lean.collectAxioms, independent worklist collector in audit/Inventory.lean, Python parser in audit/axiom_gate.py]
+  B04:   [Lean elaborator (decide), Environment.addDeclCore → C++ kernel]
+  B05:   [Python fractions/datetime oracle in differential/oracle.py, auditor's statutory reading]
+
+gates:
+  S0_build_and_verify_replay: PASS
+  B01_inventory_reconciliation: PASS
+  B01_upstream_documentation_consistency: FAIL
+  B02_independent_exhaustive_axiom_gate: PASS
+  B02_upstream_verify_coverage: FAIL
+  B03_1_elaboration_and_kernel_acceptance: PASS
+  B03_2_lean4checker_recheck: PASS
+  B03_3_separately_implemented_kernel: BLOCKED
+  B04_upstream_controls_attribution: FAIL
+  B04_kernel_vs_tactic_separation_and_positive_controls: PASS
+  B04_new_adversarial_cases: PASS
+  B05_golden_vector_replay: PASS
+  B05_golden_vector_independence: FAIL
+  B05_oracle_exact_arithmetic_thresholds: PASS
+  B05_oracle_temporal_applicability: FAIL
+  B06_integrity: PASS
+  B06_lean_presence: PASS
+  B06_provenance_record: FAIL
+  B06_official_authentication: BLOCKED
+  B06_meaning_to_proposition: NOT_RUN
+  B07_semantic_pilot_documentation: PASS
+  B07_expert_legal_validation: NOT_RUN
+  B08_source_preservation: PASS
+  B08_deterministic_replay: PASS
+
+counts:
+  trlaw_constants: 5920
+  theorem_kind_constants: 1232
+  user_theorems: 396
+  user_theorems_original_trlaw: 321
+  user_theorems_adapted_cc0: 75
+  user_theorems_private: 2
+  auto_derived_theorems: 811
+  structure_field_projections: 25
+  axiom_free: 143
+  propext_only: 131
+  propext_quot_sound: 78
+  propext_choice_quot_sound: 44
+  upstream_verify_report_lines: 393
+  upstream_verify_distinct_names: 392
+  upstream_verify_missing: 4
+  lean4checker_modules: 36
+  nanoda_pinned_accepted_public_theorems: 363
+  nanoda_pinned_rejected_public_theorems: 31
+  controls_upstream: 25
+  controls_upstream_attributed: 24
+  controls_new: 18
+  controls_new_rejected_as_intended: 16
+  controls_new_model_divergence: 2
+  positive_controls_passed: 43
+  golden_vectors_replayed: 365
+  golden_vectors_literal_expectations: 103
+  differential_cases: 8203
+  source_anchors: 39
+  source_anchors_digest_ok: 39
+  regression_tests: 36
+
+artifacts:
+  ASSESSMENT.md: findings, gate table, limitations
+  MANIFEST.yaml: this file
+  SHA256SUMS: digests of every file under research/law-001 (except itself)
+  replay.sh: end-to-end deterministic replay; --check verifies SHA256SUMS
+  theorem_inventory.json: B01 environment-derived inventory of all 1,232 theorem-kind constants with class, attribution, elaborated type, axioms
+  axiom_inventory.json: B02 exhaustive gate, per-theorem axiom sets, upstream comparison
+  negative_control_results.tsv: B04 43 cases × elaborator / kernel / refutation / positive channels
+  differential_results.json: B05 oracle comparison (9 domains, 8,203 cases) + embedded golden audit
+  source_correspondence.tsv: B06 per-anchor integrity / location / provenance / verbatim status
+  correspondence/README.md: B07 semantic correspondence pilot (5 domains)
+  correspondence/anchor_review.json: B06 auditor annotations (amendments, spot checks)
+  correspondence/anchors.py: B06 audit script
+  audit/Inventory.lean: B01/B02 environment dump + independent axiom collector
+  audit/inventory.py: B01 reconciliation
+  audit/axiom_gate.py: B02 parser and gate
+  audit/gen_all_axioms.py: B02 generator for audit/AllAxioms.lean
+  audit/AllAxioms.lean: B02 generated exhaustive `#print axioms` file (396 entries)
+  audit/preservation.py: B08 tracked-source preservation check
+  kernel/run_kernel_checks.sh: B03 lean4checker + lean4export + nanoda driver
+  kernel/LawFreshRoot.lean: B03 root module for lean4checker --fresh
+  kernel/LawTamperCanary.lean: B03 forged-theorem sensitivity canary
+  kernel/tools.lock: B03 tool provenance and binary digests
+  kernel/nanoda_string_mk.patch: B03 exploratory patch (non-gating)
+  controls/run_controls.py: B04 harness (generates controls/generated/*.lean)
+  controls/generated/: B04 43 generated Lean companion / adversarial files
+  differential/oracle.py: B05 independent reference oracle
+  differential/run_differential.py: B05 case generator, Lean probe generator, comparator
+  differential/golden_audit.py: B05 read-only golden-vector replay and provenance audit
+  differential/golden_audit.json: B05 golden audit output
+  differential/generated/DiffProbe.lean: B05 generated Lean probe
+  tests/: 36 stdlib unittest regression tests
+  raw/: captured tool outputs (upstream Verify, exhaustive axioms, environment dump, kernel logs, preservation, versions)

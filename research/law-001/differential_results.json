@@ -1,0 +1,716 @@
+{
+ "schema": "rlt-law-001b/differential/v1",
+ "python": "3.10.12",
+ "seed": 20261211,
+ "probe_sha256": "d6535b33335dfa58bed41edf4b61e00265462d7e7d24f655344aa89564a69e57",
+ "total_cases": 8203,
+ "domains": {
+  "isk_m17_ihbar": {
+   "cases": 121,
+   "classes": {
+    "MATCH": 119,
+    "MATCH_READING_B_ONLY": 2
+   },
+   "note": "Readings differ only at 18 and 36 months ('…e kadar' inclusive vs exclusive); tenure is modelled in whole months, so day-level tenure is outside the model.",
+   "oracle": "İşK m.17/2",
+   "examples": [
+    {
+     "in": 18,
+     "lean": 42,
+     "oracle_A": 28,
+     "oracle_B": 42,
+     "class": "MATCH_READING_B_ONLY"
+    },
+    {
+     "in": 36,
+     "lean": 56,
+     "oracle_A": 42,
+     "oracle_B": 56,
+     "class": "MATCH_READING_B_ONLY"
+    }
+   ]
+  },
+  "isk_m53_izin": {
+   "cases": 820,
+   "classes": {
+    "MATCH": 820
+   },
+   "note": "",
+   "oracle": "İşK m.53",
+   "examples": []
+  },
+  "tbk_m344_kira": {
+   "cases": 604,
+   "classes": {
+    "MATCH": 14,
+    "ROUNDING_ONLY": 516,
+    "TEMPORAL_CAP_NOT_MODELLED": 74
+   },
+   "note": "Model takes no renewal date or lease type, so TBK geçici m.1/7456 25% residential cap (11.06.2022–01.07.2024) cannot be represented; model floors to whole TL (rounding policy is not in the statute).",
+   "oracle": "TBK m.344; 7409 m.4 (geçici m.1); 7456",
+   "examples": [
+    {
+     "in": {
+      "old": 32682,
+      "contract": "18/100",
+      "cpi": "1697/10000",
+      "renewal": "2022-08-16",
+      "residential": true
+     },
+     "lean": 38228,
+     "oracle_exact": "191140677/5000",
+     "class": "ROUNDING_ONLY"
+    },
+    {
+     "in": {
+      "old": 27317,
+      "contract": "80/100",
+      "cpi": "6737/10000",
+      "renewal": "2021-09-16",
+      "residential": false
+     },
+     "lean": 45720,
+     "oracle_exact": "457204629/10000",
+     "class": "ROUNDING_ONLY"
+    },
+    {
+     "in": {
+      "old": 14917,
+      "contract": "55/100",
+      "cpi": "3374/10000",
+      "renewal": "2023-09-17",
+      "residential": true
+     },
+     "lean": 19949,
+     "oracle_exact": "74585/4",
+     "class": "TEMPORAL_CAP_NOT_MODELLED"
+    },
+    {
+     "in": {
+      "old": 49272,
+      "contract": "91/100",
+      "cpi": "5531/10000",
+      "renewal": "2025-02-08",
+      "residential": false
+     },
+     "lean": 76524,
+     "oracle_exact": "95655429/1250",
+     "class": "ROUNDING_ONLY"
+    },
+    {
+     "in": {
+      "old": 33410,
+      "contract": "45/100",
+      "cpi": "2342/10000",
+      "renewal": "2026-03-08",
+      "residential": true
+     },
+     "lean": 41234,
+     "oracle_exact": "20617311/500",
+     "class": "ROUNDING_ONLY"
+    },
+    {
+     "in": {
+      "old": 57351,
+      "contract": "96/100",
+      "cpi": "1232/10000",
+      "renewal": "2022-09-13",
+      "residential": true
+     },
+     "lean": 64416,
+     "oracle_exact": "40260402/625",
+     "class": "ROUNDING_ONLY"
+    },
+    {
+     "in": {
+      "old": 52595,
+      "contract": "45/100",
+      "cpi": "4775/10000",
+      "renewal": "2021-04-08",
+      "residential": true
+     },
+     "lean": 76262,
+     "oracle_exact": "305051/4",
+     "class": "ROUNDING_ONLY"
+    },
+    {
+     "in": {
+      "old": 50414,
+      "contract": "37/100",
+      "cpi": "2851/10000",
+      "renewal": "2026-04-12",
+      "residential": false
+     },
+     "lean": 64787,
+     "oracle_exact": "323935157/5000",
+     "class": "ROUNDING_ONLY"
+    }
+   ]
+  },
+  "kdv_rates": {
+   "cases": 304,
+   "classes": {
+    "MATCH": 15,
+    "ROUNDING_ONLY": 197,
+    "TEMPORAL_RATE_NOT_MODELLED": 92
+   },
+   "note": "Model rates are the post-10.07.2023 rates with no supply date; pre-change supplies at 18%/8% diverge.",
+   "oracle": "KDV 3065 m.28; CBK 7346 (RG 07.07.2023, in force 10.07.2023)",
+   "examples": [
+    {
+     "in": [
+      92762,
+      "reduced",
+      "2025-09-01"
+     ],
+     "lean": 9276,
+     "oracle_exact": "46381/5",
+     "class": "ROUNDING_ONLY"
+    },
+    {
+     "in": [
+      98796,
+      "general",
+      "2023-12-07"
+     ],
+     "lean": 19759,
+     "oracle_exact": "98796/5",
+     "class": "ROUNDING_ONLY"
+    },
+    {
+     "in": [
+      67445,
+      "reduced1",
+      "2024-10-31"
+     ],
+     "lean": 674,
+     "oracle_exact": "13489/20",
+     "class": "ROUNDING_ONLY"
+    },
+    {
+     "in": [
+      40326,
+      "general",
+      "2022-04-11"
+     ],
+     "lean": 8065,
+     "oracle_exact": "181467/25",
+     "class": "TEMPORAL_RATE_NOT_MODELLED"
+    },
+    {
+     "in": [
+      19332,
+      "reduced1",
+      "2025-04-23"
+     ],
+     "lean": 193,
+     "oracle_exact": "4833/25",
+     "class": "ROUNDING_ONLY"
+    },
+    {
+     "in": [
+      48611,
+      "general",
+      "2024-12-06"
+     ],
+     "lean": 9722,
+     "oracle_exact": "48611/5",
+     "class": "ROUNDING_ONLY"
+    },
+    {
+     "in": [
+      38937,
+      "reduced",
+      "2023-05-13"
+     ],
+     "lean": 3893,
+     "oracle_exact": "77874/25",
+     "class": "TEMPORAL_RATE_NOT_MODELLED"
+    },
+    {
+     "in": [
+      31769,
+      "reduced1",
+      "2023-09-26"
+     ],
+     "lean": 317,
+     "oracle_exact": "31769/100",
+     "class": "ROUNDING_ONLY"
+    }
+   ]
+  },
+  "tmk_tenkis": {
+   "cases": 400,
+   "classes": {
+    "MATCH": 190,
+    "ROUNDING_ONLY": 210
+   },
+   "note": "Second-class value assumes both parents survive and inherit; other family configurations (one parent, siblings by representation) change the reserved share and are outside the model.",
+   "oracle": "TMK m.499, m.505, m.506",
+   "examples": [
+    {
+     "in": [
+      4073558,
+      3678575,
+      "birinci"
+     ],
+     "lean": 2150991,
+     "oracle_exact": "8603963/4",
+     "class": "ROUNDING_ONLY"
+    },
+    {
+     "in": [
+      1187519,
+      1152187,
+      "birinci"
+     ],
+     "lean": 706868,
+     "oracle_exact": "5654939/8",
+     "class": "ROUNDING_ONLY"
+    },
+    {
+     "in": [
+      2269697,
+      1185516,
+      "ucuncu"
+     ],
+     "lean": 192524,
+     "oracle_exact": "3080377/16",
+     "class": "ROUNDING_ONLY"
+    },
+    {
+     "in": [
+      4104855,
+      3689679,
+      "ikinci"
+     ],
+     "lean": 2150359,
+     "oracle_exact": "17202867/8",
+     "class": "ROUNDING_ONLY"
+    },
+    {
+     "in": [
+      3314839,
+      1705128,
+      "ucuncu"
+     ],
+     "lean": 254886,
+     "oracle_exact": "4078175/16",
+     "class": "ROUNDING_ONLY"
+    },
+    {
+     "in": [
+      2432326,
+      2280313,
+      "yalniz"
+     ],
+     "lean": 1672232,
+     "oracle_exact": "3344463/2",
+     "class": "ROUNDING_ONLY"
+    },
+    {
+     "in": [
+      4578082,
+      2090440,
+      "ikinci"
+     ],
+     "lean": 373660,
+     "oracle_exact": "1494637/4",
+     "class": "ROUNDING_ONLY"
+    },
+    {
+     "in": [
+      2402251,
+      1978456,
+      "yalniz"
+     ],
+     "lean": 1377894,
+     "oracle_exact": "5511573/4",
+     "class": "ROUNDING_ONLY"
+    }
+   ]
+  },
+  "hmk_rollover_calendar": {
+   "cases": 4615,
+   "classes": {
+    "MATCH": 2730,
+    "MISMATCH": 1885
+   },
+   "note": "Model has no year: weekends are `doy % 7 ∈ {0,6}` and holidays are fixed day numbers, i.e. a non-leap year starting on Monday (e.g. 2018). Religious holidays are excluded by both sides. Mismatches per year: {2018: 0, 2019: 150, 2020: 208, 2021: 204, 2022: 201, 2023: 146, 2024: 15, 2025: 201, 2026: 201, 2027: 204, 2028: 205, 2029: 0, 2030: 150}",
+   "oracle": "Law 2429 m.1–2; HMK m.93",
+   "examples": [
+    {
+     "in": [
+      2019,
+      5
+     ],
+     "lean": 5,
+     "oracle": 7,
+     "class": "MISMATCH"
+    },
+    {
+     "in": [
+      2019,
+      6
+     ],
+     "lean": 8,
+     "oracle": 7,
+     "class": "MISMATCH"
+    },
+    {
+     "in": [
+      2019,
+      7
+     ],
+     "lean": 8,
+     "oracle": 7,
+     "class": "MISMATCH"
+    },
+    {
+     "in": [
+      2019,
+      12
+     ],
+     "lean": 12,
+     "oracle": 14,
+     "class": "MISMATCH"
+    },
+    {
+     "in": [
+      2019,
+      13
+     ],
+     "lean": 15,
+     "oracle": 14,
+     "class": "MISMATCH"
+    },
+    {
+     "in": [
+      2019,
+      14
+     ],
+     "lean": 15,
+     "oracle": 14,
+     "class": "MISMATCH"
+    },
+    {
+     "in": [
+      2019,
+      19
+     ],
+     "lean": 19,
+     "oracle": 21,
+     "class": "MISMATCH"
+    },
+    {
+     "in": [
+      2019,
+      20
+     ],
+     "lean": 22,
+     "oracle": 21,
+     "class": "MISMATCH"
+    }
+   ]
+  },
+  "echr_art35_time_limit": {
+   "cases": 506,
+   "classes": {
+    "MATCH": 491,
+    "MISMATCH": 15
+   },
+   "note": "Assumes model argument `tarih` = date of final domestic decision and `gunFarki` = days to lodging. Model uses 180/120 fixed days; the Convention counts 6/4 calendar months.",
+   "oracle": "ECHR Art. 35(1); Protocol 15 Art. 4, 8(3)",
+   "examples": [
+    {
+     "in": [
+      "2024-01-16",
+      "2024-05-16"
+     ],
+     "lean": "ihlal",
+     "oracle": "saglandi",
+     "class": "MISMATCH"
+    },
+    {
+     "in": [
+      "2023-05-01",
+      "2023-08-30"
+     ],
+     "lean": "ihlal",
+     "oracle": "saglandi",
+     "class": "MISMATCH"
+    },
+    {
+     "in": [
+      "2022-07-20",
+      "2022-11-18"
+     ],
+     "lean": "ihlal",
+     "oracle": "saglandi",
+     "class": "MISMATCH"
+    },
+    {
+     "in": [
+      "2022-10-27",
+      "2023-02-26"
+     ],
+     "lean": "ihlal",
+     "oracle": "saglandi",
+     "class": "MISMATCH"
+    },
+    {
+     "in": [
+      "2022-01-18",
+      "2022-07-18"
+     ],
+     "lean": "ihlal",
+     "oracle": "saglandi",
+     "class": "MISMATCH"
+    },
+    {
+     "in": [
+      "2021-04-21",
+      "2021-10-20"
+     ],
+     "lean": "ihlal",
+     "oracle": "saglandi",
+     "class": "MISMATCH"
+    },
+    {
+     "in": [
+      "2023-10-16",
+      "2024-02-14"
+     ],
+     "lean": "ihlal",
+     "oracle": "saglandi",
+     "class": "MISMATCH"
+    },
+    {
+     "in": [
+      "2021-07-29",
+      "2022-01-26"
+     ],
+     "lean": "ihlal",
+     "oracle": "saglandi",
+     "class": "MISMATCH"
+    }
+   ]
+  },
+  "tkhk_m48_cayma": {
+   "cases": 802,
+   "classes": {
+    "MATCH": 788,
+    "MISMATCH": 14
+   },
+   "note": "Oracle: uninformed consumer's right ends one year after the end of the 14-day period (Mesafeli Sözleşmeler Yönetmeliği); model ends it 365 days after delivery. Day counting convention (start day excluded) is an assumption shared by both.",
+   "oracle": "TKHK m.48/4; Mesafeli Sözleşmeler Yönetmeliği",
+   "examples": [
+    {
+     "in": [
+      false,
+      366
+     ],
+     "lean": "ihlal",
+     "oracle": "saglandi",
+     "class": "MISMATCH"
+    },
+    {
+     "in": [
+      false,
+      367
+     ],
+     "lean": "ihlal",
+     "oracle": "saglandi",
+     "class": "MISMATCH"
+    },
+    {
+     "in": [
+      false,
+      368
+     ],
+     "lean": "ihlal",
+     "oracle": "saglandi",
+     "class": "MISMATCH"
+    },
+    {
+     "in": [
+      false,
+      369
+     ],
+     "lean": "ihlal",
+     "oracle": "saglandi",
+     "class": "MISMATCH"
+    },
+    {
+     "in": [
+      false,
+      370
+     ],
+     "lean": "ihlal",
+     "oracle": "saglandi",
+     "class": "MISMATCH"
+    },
+    {
+     "in": [
+      false,
+      371
+     ],
+     "lean": "ihlal",
+     "oracle": "saglandi",
+     "class": "MISMATCH"
+    },
+    {
+     "in": [
+      false,
+      372
+     ],
+     "lean": "ihlal",
+     "oracle": "saglandi",
+     "class": "MISMATCH"
+    },
+    {
+     "in": [
+      false,
+      373
+     ],
+     "lean": "ihlal",
+     "oracle": "saglandi",
+     "class": "MISMATCH"
+    }
+   ]
+  },
+  "tck_m31_age": {
+   "cases": 31,
+   "classes": {
+    "MATCH": 31
+   },
+   "note": "",
+   "oracle": "TCK m.31",
+   "examples": []
+  }
+ },
+ "upstream_golden": {
+  "schema": "rlt-law-001b/golden_audit/v1",
+  "total_expected": 365,
+  "lean_vectors": 365,
+  "passed": 365,
+  "mismatches": [],
+  "extra_ids": [],
+  "provenance_counts": {
+   "literal": 103,
+   "py_function": 244,
+   "inline_expr": 18
+  },
+  "provenance_by_family": {
+   "age": {
+    "py_function": 26
+   },
+   "alg": {
+    "inline_expr": 1,
+    "literal": 3
+   },
+   "aym": {
+    "literal": 2
+   },
+   "fsek": {
+    "literal": 3
+   },
+   "hi": {
+    "literal": 2
+   },
+   "hmk": {
+    "literal": 3
+   },
+   "hmkb": {
+    "py_function": 30
+   },
+   "hr": {
+    "literal": 24
+   },
+   "ihbar": {
+    "py_function": 48
+   },
+   "isk": {
+    "py_function": 7,
+    "inline_expr": 2,
+    "literal": 1
+   },
+   "izin": {
+    "py_function": 36
+   },
+   "kdv": {
+    "inline_expr": 4
+   },
+   "m90": {
+    "literal": 7
+   },
+   "m90grid": {
+    "py_function": 16
+   },
+   "miras": {
+    "py_function": 20
+   },
+   "ot": {
+    "literal": 6
+   },
+   "rep": {
+    "literal": 3,
+    "py_function": 45
+   },
+   "tb": {
+    "literal": 12
+   },
+   "tbk": {
+    "py_function": 16,
+    "literal": 3,
+    "inline_expr": 1
+   },
+   "tck7": {
+    "literal": 4
+   },
+   "tkhk": {
+    "literal": 3
+   },
+   "tmk": {
+    "inline_expr": 5,
+    "literal": 1
+   },
+   "ttk": {
+    "literal": 4,
+    "inline_expr": 3
+   },
+   "vuk": {
+    "inline_expr": 2
+   },
+   "yg": {
+    "literal": 22
+   }
+  },
+  "docstring_claims": [
+   "84"
+  ],
+  "shared_assumptions": [
+   {
+    "family": "age_00..age_25",
+    "evidence": "TrLaw/Eval.lean ageVectors computes `if age < 12 … (36*1)/2 … (afterAge*5)/6` inline; it references no TrLaw definition (library call found: True). verify_golden.py repeats the same formula. The 26 vectors therefore compare two transcriptions of one formula and exercise no proved definition."
+   },
+   {
+    "family": "hmkb_00..hmkb_29",
+    "evidence": "verify_golden.py py_hmk copies the model's fixed day-of-year holiday set (1,113,121,139,196,242,302) and the `d % 7 in (0,6)` weekend rule, so it shares the calendar assumption shown wrong for 11 of 13 years by the independent calendar oracle."
+   },
+   {
+    "family": "miras_00..miras_19",
+    "evidence": "verify_golden.py hard-codes the reserved-share fractions (5/8,5/8,9/16,3/4), the same constants as TMK4721Miras.sakliPayOrani; agreement does not test their derivation (the independent oracle re-derives them from TMK m.499/m.506 and agrees)."
+   },
+   {
+    "family": "m90grid_00..m90grid_15",
+    "evidence": "Python re-encodes the decision table of m90OkumaDegerlendir as nested ifs; it is a transcription of the Lean case split, not an independent legal source."
+   },
+   {
+    "family": "literal families (ot, m90, tb, hr, yg, …)",
+    "evidence": "expected value is a literal string chosen by the authors; parity shows the Lean evaluator reproduces those literals, i.e. a regression snapshot, not a differential test."
+   }
+  ]
+ },
+ "note": "Runtime differential results; NOT theorem counts."
+}

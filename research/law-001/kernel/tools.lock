@@ -1,0 +1,11 @@
+# RLT-LAW-001B/B03 pinned external tools (all built with leanprover/lean4:v4.21.0 or rustc as noted)
+lean      leanprover/lean4 v4.21.0 commit 6741444a63eec253a7eae7a83f1beb3de015023d (elan toolchain; Release build)
+lean4checker  https://github.com/leanprover/lean4checker tag v4.21.0 commit ad292fe49208e0cbacf3c75533fdf81f42754f3f
+lean4export   https://github.com/leanprover/lean4export  tag v4.21.0 commit c77b4f275cb7e7f43bf015f90ff56d721ac3ddd5 (NDJSON format 3.1.0)
+nanoda_lib    https://github.com/ammkrn/nanoda_lib       master commit 7aa17cf6d5aca6a298db935f5a317076db2d1e25 (crate v0.4.33; rustc 1.97.0 (2d8144b78 2026-07-07))
+nanoda_patched  = nanoda_lib@7aa17cf + kernel/nanoda_string_mk.patch (EXPLORATORY ONLY; never gates)
+lexifina/lean-us-law https://github.com/lexifina/lean-us-law commit 07d1dc154aefdea4e156a0fdb794ed8ac71d43cc (attribution comparison only)
+binary_sha256 03928a1be4c927a32164da3871528ab50af458ce746305c888c0905b19a38e4b  /tmp/ext/lean4checker/.lake/build/bin/lean4checker
+binary_sha256 084ac49e8ac37daca9127225c78877d75d107b5da46c5368b84c7b5e1b52c312  /tmp/ext/lean4export/.lake/build/bin/lean4export
+binary_sha256 800313838f0d3b9594895ed58a1c2e742250408e2c155a1b250668ccc571b7c6  /tmp/ext/nanoda_lib/target/release/nanoda_bin
+binary_sha256 9d7664aa41ce369420dceb72ba5a83a8ead35b2b0fe3cb0a3f3d3dd8ec445b39  /tmp/ext/nanoda_patched/target/release/nanoda_bin

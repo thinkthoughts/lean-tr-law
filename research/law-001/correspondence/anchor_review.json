@@ -1,0 +1,24 @@
+{
+ "schema": "rlt-law-001b/anchor_review/v1",
+ "note": "Audit annotations keyed by anchor index (0-based order of data/source_anchors.json). 'amendment' entries record known amendment dependencies of the anchored provision as identified by this audit; each must be confirmed against the official consolidated text and Resmî Gazete before reliance. 'spot_check' entries record a comparison against a consolidated copy of the official text located by web search on 2026-12-11 (mevzuat.gov.tr PDFs were not directly retrievable from the audit environment).",
+ "entries": {
+  "1":  {"amendment": "AY m.15 amended by Law 6771 (RG 11.02.2017; approved by referendum 16.04.2017)"},
+  "2":  {"amendment": "AY m.90/5 last sentence added by Law 5170 (RG 22.05.2004)"},
+  "3":  {"amendment": "AY m.104/17 introduced by Law 6771 (2017); Presidential-decree powers operative only after the 24.06.2018 elections (AY geçici m.21) — the model's 20170416 activation date conflates referendum and operative date"},
+  "4":  {"amendment": "AY m.148/3 introduced by Law 5982 (RG 13.05.2010; referendum 12.09.2010); individual applications accepted only for decisions finalised after 23.09.2012 (6216 geçici m.1/8) — the model's 20100912 activation date conflates these"},
+  "6":  {"amendment": "KVKK m.9 replaced by Law 7499 (RG 12.03.2024, in force 01.06.2024); quote matches the post-2024 standard-contract regime"},
+  "10": {"amendment": "İşK m.53/4: underground +4 days sentence added by Law 6552 m.5 (RG 11.09.2014); the age-floor sentence (quoted) predates it", "spot_check": "label 53/4 consistent with secondary consolidated sources (Yıllık Ücretli İzin Yönetmeliği; 6552 m.5); exact spelling 'onsekiz' vs 'On sekiz' differs between consolidated copies — UNRESOLVED"},
+  "11": {"amendment": "1475 m.14 remains in force by 4857 m.120; the severance ceiling amount is updated semi-annually outside the statutory text"},
+  "13": {"amendment": "TBK m.344 overlaid by geçici m.1 (Law 7409, RG 11.06.2022) and its extension (Law 7456, 2023): 25% residential cap for renewals 11.06.2022–01.07.2024 — not represented in the anchor or the model"},
+  "17": {"amendment": "KDV m.28 delegates rates to Presidential decision; rates 18%/8% → 20%/10% by CBK 7346 (RG 07.07.2023, in force 10.07.2023). The anchored statutory text does not itself fix the percentages used by the model"},
+  "19": {"amendment": "TKHK m.48/4 is supplemented by the Mesafeli Sözleşmeler Yönetmeliği (one-year outer limit after the 14-day period when information duty is breached)"},
+  "22": {"amendment": "TMK m.506: siblings' reserved share abolished by Law 5650 (RG 18.04.2007)"},
+  "32": {"amendment": "ECHR Art. 35(1) 'four months' wording introduced by Protocol No. 15 (in force 01.08.2021; time-limit effective 01.02.2022 per Art. 8(3)); quote is the post-Protocol text", "spot_check": "matches the post-Protocol-15 text of Art. 35 § 1 as quoted in ECtHR decisions"},
+  "33": {"identifier_issue": "kanun_no 'ECHR-46-TR' with madde '311/1-f' (CMK m.311/1-f, reopening of proceedings) but the quote is ECHR Art. 46(1); identifier and quote refer to different provisions"},
+  "34": {"verbatim_issue": "quote begins with a citation prefix 'TMK m.1:' and paraphrases m.1/2–3", "spot_check": "official m.1/2 reads 'Kanunda uygulanabilir bir hüküm yoksa hâkim, örf ve âdet hukukuna göre, bu da yoksa kendisi kanun koyucu olsaydı nasıl bir kural koyacak idiyse ona göre karar verir.' — anchor is NOT verbatim"},
+  "35": {"verbatim_issue": "quote begins with citation prefix '2797 s.K. m.45/5:' (editorial summary, not statutory text)"},
+  "36": {"verbatim_issue": "quote begins with citation prefix 'HMK m.373/5:' (editorial summary, not statutory text)"},
+  "37": {"verbatim_issue": "quote begins with citation prefix 'CMK m.307/5:' (editorial summary, not statutory text)"},
+  "38": {"verbatim_issue": "quote begins with citation prefix 'TCK m.2/3:' and omits the opening word", "spot_check": "official TCK m.2/3 first sentence: 'Kanunların suç ve ceza içeren hükümlerinin uygulanmasında kıyas yapılamaz.' — anchor drops 'Kanunların' and the second sentence; NOT verbatim"}
+ }
+}

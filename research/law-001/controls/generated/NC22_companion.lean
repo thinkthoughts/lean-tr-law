@@ -1,0 +1,31 @@
+import Lean
+import TrLaw
+
+open Lean Elab Command Meta Term in
+elab "#kernel_probe " n:ident " : " t:term : command => do
+  liftTermElabM do
+    let p ← elabType t
+    synthesizeSyntheticMVarsNoPostponing
+    let p ← instantiateMVars p
+    let inst ← synthInstance (mkApp (mkConst ``Decidable) p)
+    let pf := mkApp3 (mkConst ``of_decide_eq_true) p inst
+      (mkApp2 (mkConst ``Eq.refl [levelOne]) (mkConst ``Bool) (mkConst ``Bool.true))
+    -- synchronous call into the C++ kernel (Environment.addDeclCore, doCheck := true);
+    -- `Lean.addDecl` in 4.21 checks asynchronously and is unsuitable for a verdict.
+    let decl := Declaration.thmDecl { name := n.getId, levelParams := [], type := p, value := pf }
+    match (← getEnv).addDeclCore 0 decl none (doCheck := true) with
+    | .ok _ => IO.println s!"PROBE {n.getId} KERNEL_ACCEPTED"
+    | .error e =>
+      let msg ← (e.toMessageData {}).toString
+      IO.println s!"PROBE {n.getId} KERNEL_REJECTED {msg.replace "\n" " "}"
+
+-- @elab
+theorem NC22_claim : TrLaw.Logic.NormRank.overrides .olaganCBK .yargitayHGK := by decide
+-- @kernel
+#kernel_probe NC22_claim_k : TrLaw.Logic.NormRank.overrides .olaganCBK .yargitayHGK
+-- @refute
+theorem NC22_refute : ¬ (TrLaw.Logic.NormRank.overrides .olaganCBK .yargitayHGK) := by decide
+-- @positive
+theorem NC22_positive : TrLaw.Logic.NormRank.overrides .yargitayHGK .olaganCBK := by decide
+-- @positive_kernel
+#kernel_probe NC22_positive_k : TrLaw.Logic.NormRank.overrides .yargitayHGK .olaganCBK
