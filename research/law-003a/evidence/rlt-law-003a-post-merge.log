@@ -1,0 +1,126 @@
+Cloning into 'rlt-law-003a'...
+HEAD is now at 6f2800e Merge pull request #2 from thinkthoughts/rlt-law-pr-001-axiom-gate
+=== RLT-LAW-003A SOURCE IDENTITY ===
+6f2800eaedcb357cfad46483c7d7acad625b707d
+6f2800e Merge pull request #2 from thinkthoughts/rlt-law-pr-001-axiom-gate
+leanprover/lean4:v4.21.0
+Lean (version 4.21.0, x86_64-unknown-linux-gnu, commit 6741444a63ee, Release)
+Python 3.10.12
+=== CONTRIBUTION CORRESPONDENCE ===
+From https://github.com/thinkthoughts/lean-tr-law
+ * branch            rlt-law-pr-001-axiom-gate -> FETCH_HEAD
+CONTRIBUTION CORRESPONDENCE: PASS
+=== LEAN LIBRARY BUILD ===
+✔ [2/41] Built TrLaw.Logic.Law
+✔ [3/41] Built TrLaw.Logic.Resolution
+✔ [4/41] Built TrLaw.Logic.Refine
+✔ [5/41] Built TrLaw.Logic.Search
+✔ [6/41] Built TrLaw.Struct.Basic
+✔ [7/41] Built TrLaw.Logic.Norm
+✔ [8/41] Built TrLaw.Logic.Sound
+✔ [9/41] Built TrLaw.Logic.Time
+✔ [10/41] Built TrLaw.Acts.SurelerHMK6100
+✔ [11/41] Built TrLaw.Logic.Amend
+✔ [12/41] Built TrLaw.Logic.Reading
+✔ [13/41] Built TrLaw.Logic.Measure
+✔ [14/41] Built TrLaw.Logic.Hierarchy
+✔ [15/41] Built TrLaw.Logic.Comply
+✔ [16/41] Built TrLaw.Logic.DeonticTR
+✔ [17/41] Built TrLaw.Corpus.ResmiGazeteAudit
+✔ [18/41] Built TrLaw.Logic.AYM
+✔ [19/41] Built TrLaw.Logic.Unify
+✔ [20/41] Built TrLaw.Acts.AnayasaReplay
+✔ [21/41] Built TrLaw.Logic.Grid
+✔ [22/41] Built TrLaw.Acts.Anayasa1982
+✔ [23/41] Built TrLaw.Acts.KVKK6698
+✔ [24/41] Built TrLaw.Logic.AlgebraicLaw
+✔ [25/41] Built TrLaw.Acts.TCK5237
+✔ [26/41] Built TrLaw.Acts.VUK213KDV3065
+✔ [27/41] Built TrLaw.Acts.TMK4721Miras
+✔ [28/41] Built TrLaw.Logic.OpenTexture
+✔ [29/41] Built TrLaw.Acts.FSEK5846TKHK6502
+✔ [30/41] Built TrLaw.Acts.TTK6102
+✔ [31/41] Built TrLaw.Acts.TBK6098
+✔ [32/41] Built TrLaw.Acts.AnayasaM90AIHS
+✔ [33/41] Built TrLaw.Acts.IsKanunu4857
+✔ [34/41] Built TrLaw.Corpus.MevzuatAtifAudit
+✔ [35/41] Built TrLaw.Acts.YargitayIctihatTMK1
+✔ [36/41] Built TrLaw.Acts.TCK7LeheKanun
+✔ [37/41] Built TrLaw.Acts.HumanRightsTreatyBody
+✔ [38/41] Built TrLaw.Acts.TTK6102Deniz
+✔ [39/41] Built TrLaw.Corpus.TreatyAudit
+✔ [40/41] Built TrLaw
+Build completed successfully.
+=== EVALUATOR BUILD ===
+✔ [41/82] Built TrLaw.Eval
+✔ [42/82] Built TrLaw.Logic.Law:c.o
+✔ [43/82] Built TrLaw.Logic.Norm:c.o
+✔ [44/82] Built TrLaw.Logic.Sound:c.o
+✔ [45/82] Built TrLaw.Logic.Comply:c.o
+✔ [46/82] Built TrLaw.Logic.Resolution:c.o
+✔ [47/82] Built TrLaw.Logic.Amend:c.o
+✔ [48/82] Built TrLaw.Logic.Time:c.o
+✔ [49/82] Built TrLaw.Logic.Unify:c.o
+✔ [50/82] Built TrLaw.Logic.Reading:c.o
+✔ [51/82] Built TrLaw.Logic.Refine:c.o
+✔ [52/82] Built TrLaw.Logic.Search:c.o
+✔ [53/82] Built TrLaw.Logic.Measure:c.o
+✔ [54/82] Built TrLaw.Logic.Hierarchy:c.o
+✔ [55/82] Built TrLaw.Logic.Grid:c.o
+✔ [56/82] Built TrLaw.Logic.AYM:c.o
+✔ [57/82] Built TrLaw.Logic.DeonticTR:c.o
+✔ [58/82] Built TrLaw.Logic.AlgebraicLaw:c.o
+✔ [59/82] Built TrLaw.Acts.Anayasa1982:c.o
+✔ [60/82] Built TrLaw.Struct.Basic:c.o
+✔ [61/82] Built TrLaw.Acts.AnayasaM90AIHS:c.o
+✔ [62/82] Built TrLaw.Acts.AnayasaReplay:c.o
+✔ [63/82] Built TrLaw.Acts.TCK5237:c.o
+✔ [64/82] Built TrLaw.Acts.HumanRightsTreatyBody:c.o
+✔ [65/82] Built TrLaw.Acts.TCK7LeheKanun:c.o
+✔ [66/82] Built TrLaw.Acts.KVKK6698:c.o
+✔ [67/82] Built TrLaw.Acts.TBK6098:c.o
+✔ [68/82] Built TrLaw.Logic.OpenTexture:c.o
+✔ [69/82] Built TrLaw.Acts.IsKanunu4857:c.o
+✔ [70/82] Built TrLaw.Acts.TMK4721Miras:c.o
+✔ [71/82] Built TrLaw.Acts.TTK6102:c.o
+✔ [72/82] Built TrLaw.Acts.VUK213KDV3065:c.o
+✔ [73/82] Built TrLaw.Acts.FSEK5846TKHK6502:c.o
+✔ [74/82] Built TrLaw.Acts.SurelerHMK6100:c.o
+✔ [75/82] Built TrLaw.Acts.TTK6102Deniz:c.o
+✔ [76/82] Built TrLaw.Acts.YargitayIctihatTMK1:c.o
+✔ [77/82] Built TrLaw:c.o
+✔ [78/82] Built TrLaw.Corpus.MevzuatAtifAudit:c.o
+✔ [79/82] Built TrLaw.Eval:c.o
+✔ [80/82] Built TrLaw.Corpus.TreatyAudit:c.o
+✔ [81/82] Built TrLaw.Corpus.ResmiGazeteAudit:c.o
+✔ [82/82] Built trlaw_eval
+Build completed successfully.
+=== TARGETED REGRESSION TESTS ===
+..................                                                       [100%]
+18 passed in 0.90s
+=== COMPLETE PYTHON TEST SUITE ===
+
+==================================== ERRORS ====================================
+___________________ ERROR collecting tests/test_security.py ____________________
+ImportError while importing test module '/home/dan/rlt-law-003a/tests/test_security.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.10/importlib/__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests/test_security.py:24: in <module>
+    from playwright.sync_api import sync_playwright
+E   ModuleNotFoundError: No module named 'playwright'
+____________________ ERROR collecting tests/test_ui_e2e.py _____________________
+ImportError while importing test module '/home/dan/rlt-law-003a/tests/test_ui_e2e.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.10/importlib/__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests/test_ui_e2e.py:14: in <module>
+    from playwright.sync_api import sync_playwright
+E   ModuleNotFoundError: No module named 'playwright'
+=========================== short test summary info ============================
+ERROR tests/test_security.py
+ERROR tests/test_ui_e2e.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 2 errors during collection !!!!!!!!!!!!!!!!!!!!
+2 errors in 0.33s

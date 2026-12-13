@@ -1,0 +1,2 @@
+Files: 40 | Total: 516 (441 original TR + 75 adapted CC0) | Axiom checks: 495 | NegControls: 28/28 | Golden: 387/387 | Anchors: 42/42 | Violations: 0
+SHA-256: 5ba9e2699e166d52e6b231fb8695d62d4bb8313333ed09e84f36aacdbbf7657f

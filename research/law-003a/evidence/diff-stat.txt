@@ -1,0 +1,3 @@
+ docs/theorem_catalog.json  | 56 +++++++++++++++++++++++-----------------------
+ docs/verified_metrics.json |  4 ++--
+ 2 files changed, 30 insertions(+), 30 deletions(-)

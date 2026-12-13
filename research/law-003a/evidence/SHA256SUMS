@@ -1,0 +1,9 @@
+0a8e8f108469432a1585b4686827607f2c84abd07f3bc9bff06241177eb32ece  ./audit-metrics.txt
+80a21402d9eb59ae046da2e80e3373f43566277ed8eda146027f4af1f415dcb5  ./diff-stat.txt
+5f1c0da1c3e023d416e6c732c5ecaf044ad32e2566b28492c70fb7e8e3b921a9  ./generated-docs.diff
+833fdbb1fc629a03a95fb4ed3eb79e4879c4b494043e37bc6ba89502d764e796  ./regression-results.txt
+7b2afc4a39dcffd0e3cac86e6583fbad0e66a21459ca1bb74ad9b7ba7f60f901  ./rlt-law-003a-post-merge.log
+3db6d512bf8a0f50fbaffa69b6b4e18602de3ea4158abf8582bf50c9c59dbbf7  ./rlt-law-003a-resume.log
+408daf5cc46272b540f2f5e04c1276475223ec23420c5a7ea4e87af9b4e15d11  ./source-commit.txt
+c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431  ./source-preservation.txt
+137e4be3e5a8171e9bc689af010f06c4298e5c4161127ba18886e5ad315ea056  ./worktree-status.txt

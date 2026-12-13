@@ -1,0 +1,2 @@
+ M docs/theorem_catalog.json
+ M docs/verified_metrics.json

@@ -1,0 +1,96 @@
+diff --git a/docs/theorem_catalog.json b/docs/theorem_catalog.json
+index eacae35..72c7ffa 100644
+--- a/docs/theorem_catalog.json
++++ b/docs/theorem_catalog.json
+@@ -2083,6 +2083,34 @@
+       "line": 659,
+       "origin": "original_trlaw"
+     },
++    {
++      "name": "onDay_mem",
++      "module": "TrLaw.Logic.AYM",
++      "file": "TrLaw/Logic/AYM.lean",
++      "line": 46,
++      "origin": "original_trlaw"
++    },
++    {
++      "name": "inForce_during_deferral",
++      "module": "TrLaw.Logic.AYM",
++      "file": "TrLaw/Logic/AYM.lean",
++      "line": 55,
++      "origin": "original_trlaw"
++    },
++    {
++      "name": "not_inForce_after_effective",
++      "module": "TrLaw.Logic.AYM",
++      "file": "TrLaw/Logic/AYM.lean",
++      "line": 63,
++      "origin": "original_trlaw"
++    },
++    {
++      "name": "replacement_closes_annulment_gap",
++      "module": "TrLaw.Logic.AYM",
++      "file": "TrLaw/Logic/AYM.lean",
++      "line": 84,
++      "origin": "original_trlaw"
++    },
+     {
+       "name": "norm_overrides_irrefl",
+       "module": "TrLaw.Logic.AlgebraicLaw",
+@@ -2286,34 +2314,6 @@
+       "line": 61,
+       "origin": "adapted_cc0"
+     },
+-    {
+-      "name": "onDay_mem",
+-      "module": "TrLaw.Logic.AYM",
+-      "file": "TrLaw/Logic/AYM.lean",
+-      "line": 46,
+-      "origin": "original_trlaw"
+-    },
+-    {
+-      "name": "inForce_during_deferral",
+-      "module": "TrLaw.Logic.AYM",
+-      "file": "TrLaw/Logic/AYM.lean",
+-      "line": 55,
+-      "origin": "original_trlaw"
+-    },
+-    {
+-      "name": "not_inForce_after_effective",
+-      "module": "TrLaw.Logic.AYM",
+-      "file": "TrLaw/Logic/AYM.lean",
+-      "line": 63,
+-      "origin": "original_trlaw"
+-    },
+-    {
+-      "name": "replacement_closes_annulment_gap",
+-      "module": "TrLaw.Logic.AYM",
+-      "file": "TrLaw/Logic/AYM.lean",
+-      "line": 84,
+-      "origin": "original_trlaw"
+-    },
+     {
+       "name": "consistent_of_compliable",
+       "module": "TrLaw.Logic.Comply",
+diff --git a/docs/verified_metrics.json b/docs/verified_metrics.json
+index d1c9e13..6d69d8e 100644
+--- a/docs/verified_metrics.json
++++ b/docs/verified_metrics.json
+@@ -859,9 +859,9 @@
+     "TrLaw/Corpus/ResmiGazeteAudit.lean": 5,
+     "TrLaw/Corpus/TreatyAudit.lean": 18,
+     "TrLaw/Eval.lean": 0,
++    "TrLaw/Logic/AYM.lean": 4,
+     "TrLaw/Logic/AlgebraicLaw.lean": 24,
+     "TrLaw/Logic/Amend.lean": 5,
+-    "TrLaw/Logic/AYM.lean": 4,
+     "TrLaw/Logic/Comply.lean": 11,
+     "TrLaw/Logic/DeonticTR.lean": 3,
+     "TrLaw/Logic/Grid.lean": 10,
+@@ -880,5 +880,5 @@
+     "TrLaw/Struct/Basic.lean": 10,
+     "TrLaw/Verify.lean": 0
+   },
+-  "corpus_sha256": "d85f2f6fa1726e75827be85e0cd1f1dac20277891e41f5de9f3ebe0fad6b2a92"
++  "corpus_sha256": "5ba9e2699e166d52e6b231fb8695d62d4bb8313333ed09e84f36aacdbbf7657f"
+ }
